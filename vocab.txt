@@ -1,0 +1,976 @@
+# section | english | german | example sentence ({} marks the word for the gap)
+@Here we go
+Here we go. | Los geht's. / Jetzt geht's los. | {Here we go}! The game starts now.
+Hello. | Hallo. / Guten Tag. | {Hello}, my name is Kinan.
+I'm a seal. (= I am a seal.) | Ich bin eine Robbe. | Hello! I'm a {seal} and I live in the sea.
+a seal | eine Robbe | I can see a {seal} in the water.
+My name is Silky. | Ich heiße Silky. | Hi! {My name is} Silky.
+I'm two years old. | Ich bin zwei Jahre alt. | My cat is small. It's two {years old}.
+one | eins | I have {one} brother.
+two | zwei | I have {two} cats.
+three | drei | There are {three} boys in the park.
+four | vier | A dog has {four} legs.
+five | fünf | I have {five} fingers on my hand.
+six | sechs | I get up at {six} o'clock.
+seven | sieben | A week has {seven} days.
+eight | acht | A spider has {eight} legs.
+nine | neun | My sister is {nine} years old.
+ten | zehn | I can count to {ten}.
+eleven | elf | A football team has {eleven} players.
+twelve | zwölf | A year has {twelve} months.
+thirteen | dreizehn | My cousin is {thirteen} years old.
+fourteen | vierzehn | There are {fourteen} pencils in my bag.
+I'm from Plymouth. | Ich bin aus Plymouth. / Ich komme aus Plymouth. | Hi, I'm Ava. I'm {from} Plymouth.
+in England | in England | Plymouth is a town {in England}.
+What about you? | Und du? / Und was ist mit dir? / Und ihr? / Und was ist mit euch? | I'm eleven. {What about you}?
+what? | was? | {What} is your favourite colour?
+Silky's questions | Silkys Fragen | Can you answer Silky's {questions}?
+What's your name? | Wie heißt du? / Wie heißt ihr? | Hello! {What's your name}?
+your | dein/e; euer/eure; Ihr/e | Is this {your} bag?
+Are you ...? | Bist du ...? | {Are you} a boy or a girl?
+boy | Junge | Jake is a {boy}.
+or | oder | Do you like tea {or} milk?
+girl | Mädchen | Ava is a {girl}.
+How old are you? | Wie alt bist du? | {How old are you}? – I'm eleven.
+Where are you from? | Woher kommst du? | {Where are you from}? – I'm from Germany.
+where? | wo? / wohin? | {Where} is my pencil?
+Meet your classmates. | Triff deine Mitschüler/innen. / Lerne deine Mitschüler/innen kennen. | Come to school and {meet} your classmates.
+classmate | Mitschüler/in, Klassenkamerad/in | Jake is my {classmate}.
+card (to) | Karte (an) | I write a {card} to my grandma.
+and | und | I have a cat {and} a dog.
+I like ... | Ich mag ... | {I like} pizza.
+the | der, die, das; die | {The} dog is in the garden.
+colour | Farbe | Red is my favourite {colour}.
+red | rot | I like the colour {red}.
+tip | Tipp | Here is a {tip} for you: learn new words every day.
+Let's go to England. | Lass(t) uns nach England gehen / fahren. | {Let's} go to England!
+to | zu, nach | We go {to} school by bus.
+(to) go | gehen; fahren | I {go} to school every day.
+(to) come | kommen | Can you {come} to my party?
+(to) see | sehen; besuchen | I can {see} a boat on the river.
+hometown | Heimatstadt | Plymouth is Ava's {hometown}.
+town | Stadt | I live in a small {town}.
+@Welcome to Plymouth
+Welcome to Plymouth. | Willkommen in Plymouth. | {Welcome} to Plymouth!
+Silky's tour of Plymouth | Silkys Rundgang / Rundfahrt / Reise durch Plymouth | Let's go on a {tour} of the town.
+river | Fluss | There is a boat on the {river}.
+castle | Burg, Schloss | The king lives in a big {castle}.
+(swimming) pool | Schwimmbad, Schwimmbecken | We swim in the {pool}.
+tower | Turm | The castle has a tall {tower}.
+hill | Hügel | The castle is on a {hill}.
+boat | Boot | We go on a {boat} on the sea.
+sea | Meer | I can swim in the {sea}.
+big wheel | Riesenrad | We can see the town from the {big wheel}.
+big | groß | An elephant is very {big}.
+can | können | I {can} swim.
+on the map | auf der Landkarte; auf dem Stadtplan | I can see a river {on the map}.
+Silky's song | Silkys Lied, Silkys Song | We sing a {song} in the music lesson.
+Is it Monday? | Ist es Montag? | {Is it} Monday today? – No, it's Tuesday.
+Monday | Montag | On {Monday} I go to school.
+Tuesday | Dienstag | On {Tuesday} I play football.
+Wednesday | Mittwoch | {Wednesday} is in the middle of the week.
+Thursday | Donnerstag | On {Thursday} Silky is in the sea.
+Friday | Freitag | {Friday} is the last school day of the week.
+Saturday | Samstag, Sonnabend | On {Saturday} I sleep long.
+Sunday | Sonntag | On {Sunday} we visit grandma.
+every day / colour / boat | jeder Tag / jede Farbe / jedes Boot | I read a book {every} day.
+great | großartig | The big wheel is {great}!
+@A week in Plymouth
+at | (in Ortsangaben) an, bei, in | I'm {at} home.
+near | in der Nähe von, nahe (bei) | Silky is {near} the boat.
+on Monday / Tuesday / ... | am Montag / Dienstag / ... | {On} Thursday I'm in the sea.
+she's ... (= she is) | sie ist ... | This is Ava. {She's} eleven.
+photo | Foto | Look at the girl in the {photo}.
+Look, ... | Sieh mal, ... / Schau mal, ... | {Look}, there's a boat!
+it's ... (= it is) | er/sie/es ist ... | Look at the river. {It's} big.
+here | hier; hierher | Where are you? – I'm {here}.
+Yes, that's right. | Ja, das ist richtig. / Ja, das stimmt. | Is Plymouth in England? – Yes, that's {right}.
+No, that's wrong. | Nein, das ist falsch. / Nein, das stimmt nicht. | Is Plymouth in Germany? – No, that's {wrong}.
+rhyme | Reim; Vers | "Cat" and "hat" are a {rhyme}.
+There are ... | Es sind ... / Es gibt ... | {There are} two boys and two girls in the boat.
+There's ... | Es ist ... / Es gibt ... | {There's} a girl on the tower.
+lots of ... | viel ..., viele ... | There are {lots of} books in my room.
+animal | Tier | My favourite {animal} is the dog.
+Follow me. | Folg mir. / Folgt mir. | {Follow} me, please. I know the way.
+me | mich; mir | Come and see {me}.
+@My favourite animal
+my favourite animal | mein Lieblingstier | My {favourite} animal is the cat.
+ant | Ameise | An {ant} is very small.
+bear | Bär | The brown {bear} likes honey.
+bird | Vogel | A {bird} can fly.
+butterfly | Schmetterling | A {butterfly} is on the flower. | Mehrzahl: butterflies
+cat | Katze | My {cat} likes milk.
+dog | Hund | My {dog} can run fast.
+elephant | Elefant | An {elephant} is very big.
+frog | Frosch | The {frog} is green.
+giraffe | Giraffe | A {giraffe} has a long neck.
+guinea pig | Meerschweinchen | My friend has a {guinea pig}.
+horse | Pferd | I can ride a {horse}.
+lion | Löwe | The {lion} is the king of animals.
+monkey | Affe | The {monkey} likes bananas.
+pig | Schwein | The {pig} is pink.
+rabbit | Kaninchen | My {rabbit} eats carrots.
+rat | Ratte | A {rat} has a long tail.
+snake | Schlange | The {snake} is long and green.
+whale | Wal | A {whale} lives in the sea.
+an elephant | ein Elefant | I can see {an} elephant at the zoo. | an elephant, an ant, an animal – aber: a bear, a horse
+picture | Bild | There's a cat in the {picture}.
+strange | seltsam, komisch | What a {strange} animal!
+yellow | gelb | The sun is {yellow}.
+blue | blau | The sky is {blue}.
+green | grün | The frog is {green}.
+brown | braun | The bear is {brown}.
+orange | orange | My cat is {orange}.
+grey | grau | An elephant is {grey}.
+pink | pink, rosa | The pig is {pink}.
+purple | violett, lila | My bag is {purple}.
+white | weiß | Snow is {white}.
+black | schwarz | My dog is {black} and white.
+ruler | Lineal | I need a {ruler} for my maths lesson.
+game | Spiel | Let's play a {game}!
+with | mit | I go to school {with} my friend.
+leg | Bein | A dog has four {legs}.
+without | ohne | I can't go to school {without} my bag.
+now | nun, jetzt | Let's go {now}!
+time | Zeit; Uhrzeit | What {time} is it?
+for | für | This card is {for} you.
+English | Englisch; englisch | We have {English} on Monday.
+lesson | (Unterrichts-)Stunde | Our English {lesson} is fun.
+@Our English class
+our | unser/e | This is {our} classroom.
+class | (Schul-)Klasse | There are 25 children in my {class}.
+Mr Schwarz | Herr Schwarz | {Mr} Schwarz is our teacher.
+Mrs Schwarz | Frau Schwarz | {Mrs} Schwarz is a teacher too.
+teacher | Lehrer/in | Our {teacher} is very nice.
+school | Schule | I go to {school} by bus.
+word | Wort | "Cat" is an English {word}.
+classroom | Klassenzimmer | Our {classroom} is big.
+cupboard | Schrank | The books are in the {cupboard}.
+desk | Schreibtisch | My pencil is on the {desk}.
+thing | Sache, Ding | What is this {thing}?
+rubber | Radiergummi | Can I have your {rubber}, please?
+pen | Kugelschreiber, Stift, Füller | I write with a blue {pen}.
+board | Tafel | The teacher writes on the {board}.
+chair | Stuhl | Sit on your {chair}, please.
+clock | (Wand-, Stand-, Turm-)Uhr | The {clock} on the wall says eight o'clock.
+watch | Armbanduhr | I have a new {watch}.
+door | Tür | Please close the {door}.
+window | Fenster | I can see the garden from the {window}.
+This is ... | Dies ist ... / Das ist ... | {This is} my friend Jake.
+school bag | Schultasche | My books are in my {school bag}.
+book | Buch | I like this {book}.
+exercise book | Schulheft, Übungsheft | Write the words in your {exercise book}.
+pencil | Bleistift | I draw with a {pencil}.
+pencil case | Federmäppchen | My pens are in my {pencil case}.
+glue stick | Klebestift | Can I have your {glue stick}?
+glue | Klebstoff | I need {glue} for my picture.
+sharpener | Anspitzer | My pencil is short. Where is my {sharpener}?
+Let me show you ... | Lass mich dir ... zeigen. | {Let me} show you my room.
+(to) show | zeigen | {Show} me your hometown, Silky.
+Simon says ... | Simon sagt ... | Simon {says}: touch your nose!
+(to) put | legen, stellen, (etwas wohin) tun | {Put} the photos in the box.
+(to) talk (to) | reden (mit), sich unterhalten (mit) | I {talk} to my friend every day.
+(to) open | öffnen, aufmachen | Please {open} the window.
+(to) touch | berühren, anfassen | Don't {touch} the snake!
+(to) give | geben | Can you {give} me your rubber?
+fifteen | fünfzehn | There are {fifteen} girls in my class.
+sixteen | sechzehn | My cousin is {sixteen}.
+seventeen | siebzehn | My brother is {seventeen} years old.
+eighteen | achtzehn | At {eighteen} you can drive a car.
+nineteen | neunzehn | There are {nineteen} books on the desk.
+twenty | zwanzig | There are {twenty} children in the classroom.
+twenty-one | einundzwanzig | My aunt is {twenty-one}.
+thirty | dreißig | A month has {thirty} days.
+forty | vierzig | My dad is {forty} years old.
+fifty | fünfzig | My grandma has {fifty} books.
+sixty | sechzig | An hour has {sixty} minutes.
+seventy | siebzig | My grandpa is {seventy}.
+eighty | achtzig | There are {eighty} people on the boat.
+ninety | neunzig | My great-grandma is {ninety}.
+a hundred / one hundred | hundert | I can count to {a hundred}.
+(to) count | zählen | Can you {count} to ten in English?
+them | sie; ihnen | Look, there are the boys. Can you see {them}?
+telephone | Telefon | The {telephone} is in the kitchen.
+o | Null (in Telefonnummern) | My number is {o} one six six ... | Du schreibst 0166, du sagst: o one double six
+double | Doppel- | My number is o one {double} six.
+See you. | Bis gleich. / Bis bald. | Bye, Ava! {See you}!
+@Unit 1 | The first day at school
+the first day | der erste Tag | Today is {the first day} at my new school.
+at school | in der Schule | I'm {at school} from eight to one.
+kid | Kind; Jugendliche(r) | There are lots of {kids} in the park. | umgangssprachlich
+her best friend | ihr bester Freund / ihre beste Freundin | Ava is {her best friend}.
+they're ... (= they are) | sie sind ... | Jake and Ava are friends. {They're} eleven.
+flat | Wohnung | We live in a {flat} in the town.
+their first day | ihr erster Tag | It's {their} first day at school.
+new | neu | I have a {new} bike.
+uniform | (Schul-)Uniform | In England, kids wear a school {uniform}.
+nice | nett, schön | Look at my poster. It's {nice}.
+too | auch | Jack is from Berlin. – I'm from Berlin {too}.
+(to) know | wissen; kennen | I {know} the answer.
+brother | Bruder | My {brother} is fourteen.
+sister | Schwester | My {sister} is nine years old.
+student | Schüler/in; Student/in | Maya is a {student} at Plymstock School.
+but | aber | Luca is ten, {but} Jack is fourteen.
+he/she/it isn't ... (= he/she/it is not) | er/sie/es ist nicht ...; er/sie/es ist kein/e ... | Maya {isn't} a teacher – she's a student.
+his mum | seine Mama | Jake is with {his} mum.
+mum | Mama, Mutti | My {mum} is a teacher.
+mother | Mutter | My {mother} works in a shop.
+dad | Papa, Vati | My {dad} can cook very well.
+father | Vater | His {father} is in the navy.
+navy | Marine | Jake's dad works for the {navy}.
+(to) look at | anschauen, ansehen | {Look at} my poster.
+dark | dunkel | It's {dark} at night.
+Thank you. | Danke. | Here's your book. – {Thank you}!
+please | bitte | Can you open the window, {please}?
+You're late. | Du bist spät dran. / Du bist zu spät. | It's nine o'clock. You're {late}!
+(to) wait (for) | warten (auf) | {Wait} for me, please!
+minute | Minute | I'm ready in five {minutes}.
+What time is it? | Wie spät ist es? | {What time is it}? – It's three o'clock.
+profile | Profil; Beschreibung, Porträt | Write a {profile} of your best friend.
+library | Bibliothek, Bücherei | I get books from the {library}.
+home | Heim, Zuhause | Maya is at {home}. | at home = zu Hause; go home = nach Hause gehen
+@Unit 1 | Part A
+before school / lessons | vor der Schule (vor Schulbeginn) / vorm Unterricht | I eat breakfast {before} school.
+you aren't ... (= you are not) | du bist nicht ...; du bist kein/e ...; ihr seid nicht ...; ihr seid kein/e ... | You {aren't} at my school.
+there | da, dort; dahin, dorthin | Let's go to the park. Let's meet our friends {there}.
+sad | traurig | Why are you {sad}?
+Don't go. | Geh nicht. | {Don't} go! Stay here with me.
+Bye. | Tschüs. | {Bye}, see you tomorrow!
+Watch out! | Pass auf! / Vorsicht! | Hey, {watch out}! There's a car!
+(I'm) sorry. | Tut mir leid. / Entschuldigung. | I'm {sorry}, I'm late.
+So? | Und? / Na und? | I don't like football. – {So}?
+Nice to meet you. | Freut mich, dich/euch/Sie kennenzulernen. | Hello, I'm Ava. – Hi, Ava. {Nice to meet you}.
+(to) hurry up | sich beeilen | {Hurry up}! The bus is here.
+who? | wer? | {Who} is your best friend?
+friendly | freundlich | Our teacher is very {friendly}.
+shoe | Schuh | I have new black {shoes}.
+trainer | Turnschuh | I wear {trainers} for sport.
+(to) forget | vergessen | Don't {forget} your school bag!
+(to) wear | tragen (Kleidung) | {Wear} black shoes. Don't wear trainers.
+British | britisch | Plymouth is a {British} town.
+different | verschieden; anders | The Coombe Dean uniform is {different}.
+(to) have | haben | I {have} one brother and two sisters.
+I don't like green. | Ich mag Grün nicht. / Ich mag kein Grün. | I {don't like} green.
+Have a go. | Versuch's mal. | I can't do it. – {Have a go}!
+language | Sprache | English is a {language}.
+form (of) | Form (von) | "Am", "is" and "are" are {forms} of "be".
+of | von | Here is a map {of} Britain.
+long | lang | At German schools, a lesson is 45 minutes {long}.
+short | kurz | My hair is {short}.
+people | Leute, Menschen | The {people} in Plymouth are nice.
+silly | albern; blöd | Don't be {silly}!
+sentence | Satz | Write a {sentence} with the new word.
+help | Hilfe | I need {help} with my homework.
+(to) help | helfen | Can you {help} me, please?
+speaker | Sprecher/in | Listen to the {speaker} on the CD.
+(to) speak | sprechen | Can you {speak} English?
+about me / you / ... | über mich / dich / ... | Tell me something {about} you.
+at 1 o'clock | um 1 Uhr / um 13 Uhr | It's 1 {o'clock} now.
+appointment | Verabredung, Termin | I have an {appointment} at 2 o'clock.
+@Unit 1 | Part B
+Miss Bell | Frau Bell (übliche Anrede von Lehrerinnen) | Can I open the window, {Miss}?
+Good morning. | Guten Morgen. | {Good morning}, Miss Bell!
+so | also; deshalb, daher | It's your first day at school, {so} let me show you the school.
+(to) come in | hereinkommen | Please {come in} and sit down.
+(to) start | anfangen, beginnen | School {starts} at eight o'clock.
+ball | Ball | Can you throw the {ball} to me?
+(to) throw | werfen | {Throw} the ball, please!
+(to) ask | fragen | Can I start? – {Ask} Miss Bell.
+(to) catch | fangen | Can you {catch} the ball?
+(to) answer | antworten; beantworten | Can you {answer} my question?
+answer | Antwort | That's the right {answer}!
+about yourself | über dich selbst | Tell me something about {yourself}.
+birthday | Geburtstag | My {birthday} is in December.
+September | September | School starts in {September}.
+(to) do | machen, tun | What do you {do} on Saturday?
+(to) live | leben; wohnen | Justin and his mum {live} in Plymouth.
+at 14 Dean Street | in der Deanstraße 14 | They live at 14 Dean {Street}.
+then | dann | Throw the ball. {Then} ask a question.
+again | wieder; noch einmal | Can you say that {again}, please?
+timetable | Stundenplan | We have maths on Monday. Look at the {timetable}.
+quarter past ten | Viertel nach zehn (10.15 / 22.15) | It's {quarter past} ten.
+half past ten | halb elf (10.30 / 22.30) | Our break is at {half past} ten.
+quarter to eleven | Viertel vor elf (10.45 / 22.45) | It's {quarter to} eleven.
+(school) subject | Schulfach | My favourite {subject} is art.
+art | Kunst | We paint pictures in {art}.
+design and technology | Design und Technik | In {design and technology} we make a box.
+French | Französisch | My sister learns {French} at school.
+geography | Geografie | In {geography} we look at maps.
+history | Geschichte | We learn about castles in {history}.
+ICT | Informations- und Kommunikationstechnologie | We work with computers in {ICT}.
+maths | Mathematik | Two and two is four – I like {maths}!
+music | Musik | We sing songs in {music}.
+PE | Sportunterricht, Turnen | We play football in {PE}.
+religion | Religion | We have {religion} on Friday.
+science | Naturwissenschaft | In {science} we learn about animals.
+hour | Stunde | A day has 24 {hours}.
+lunch | Mittagessen | We have {lunch} at one o'clock.
+break | Pause | Let's play football in the {break}.
+(to) learn | lernen | I {learn} new English words every day.
+month | Monat | December is my favourite {month}.
+January | Januar | {January} is the first month of the year.
+February | Februar | My birthday is in {February}.
+March | März | In {March} the trees are green again.
+April | April | Easter is in {April} this year.
+May | Mai | My birthday is in {May}.
+June | Juni | In {June} it's warm.
+July | Juli | We go to the sea in {July}.
+August | August | My birthday is on the fifth of {August}.
+October | Oktober | In {October} the trees are red and yellow.
+November | November | {November} is cold and dark.
+December | Dezember | Christmas is in {December}.
+first | erste(r, s) | January is the {first} month.
+second | zweite(r, s) | February is the {second} month.
+third | dritte(r, s) | March is the {third} month.
+fourth | vierte(r, s) | April is the {fourth} month.
+fifth | fünfte(r, s) | May is the {fifth} month.
+when? | wann? | {When}'s your birthday? – It's in May.
+(to) write | schreiben | {Write} your name on the paper.
+@Unit 1 | Part C
+(to) find | finden | Max, {find} Nick!
+Are there any ...? | Gibt es (irgendwelche) ...? | Are there {any} English students at your school?
+(to) spell | buchstabieren | Can you {spell} your name, please?
+(to) work | arbeiten | My mum {works} in a hospital.
+(to) read | lesen | I {read} a book every evening.
+(to) watch | sich etwas anschauen; beobachten | Let's {watch} the seals.
+(to) fall asleep | einschlafen | I often {fall asleep} on the sofa.
+place | Ort, Platz, Stelle | Plymouth is a great {place}.
+this place / break / subject | dieser Ort / diese Pause / dieses Fach | I like {this} place.
+I don't know. | Ich weiß (es) nicht. | Where is Jake? – I don't {know}.
+(to) eat | essen | I {eat} an apple every day.
+What colour ...? | Welche Farbe ...? | {What colour} is your bag?
+canteen | Kantine, (Schul-)Mensa | We eat lunch in the {canteen}.
+gym | Turnhalle | We have PE in the {gym}.
+We're finished. | Wir sind fertig. | We're {finished}. What can we do now?
+back | zurück | Come {back} soon!
+we can't ... | wir können nicht ... | I can speak English, but I {can't} speak French.
+(to) win | gewinnen | I want to {win} the game.
+him | ihn; ihm | Look, there's Sam. Can you see {him}?
+winner | Gewinner/in, Sieger/in | Ava is the {winner} of the game.
+everyday | Alltags- | "Hello" is an {everyday} word.
+workbook | Arbeitsheft | Do exercise 3 in your {workbook}.
+page | Seite | What {page} are we on?
+toilet | Toilette | Where is the {toilet}, please?
+What's for homework? | Was haben wir als Hausaufgabe auf? | {What's for homework}, Miss Bell?
+homework | Hausaufgabe(n) | Do your {homework} now. | kein Plural: Where is your homework?
+There aren't any ... | Es gibt/sind keine ... | No, there {aren't} any cats in my photo.
+in German / English | auf Deutsch / Englisch | What's "Hund" {in English}?
+@Unit 1 | Chaos at the corner shop
+chaos | Chaos | My room is {chaos}!
+corner shop | Laden an der Ecke; Tante-Emma-Laden | I buy milk at the {corner shop}.
+master | Meister/in | He is a kung fu {master}.
+yoghurt | Joghurt | I eat {yoghurt} for breakfast.
+little | klein | This is Lily, my {little} sister.
+always | immer | I {always} go to school by bus.
+group (of) | Gruppe | There's a {group} of boys in the park.
+that group | die Gruppe (dort), jene Gruppe | Look at {that} group of girls.
+(to) swim | schwimmen | I can {swim} very well.
+like boys | wie Jungen | Girls can play football {like} boys.
+swimmer | Schwimmer/in | My sister is a good {swimmer}.
+(to) be good at kung fu | gut sein in Kung-Fu; gut Kung-Fu können | Are you {good at} football?
+feeling | Gefühl | Happy is a nice {feeling}.
+angry | wütend | Dad is {angry} because my room is chaos.
+happy | glücklich, froh | She's {happy} today.
+surprised | überrascht | I'm {surprised}! What a nice present!
+(to) act out | vorspielen | Let's {act out} the story.
+the next picture / question | das nächste Bild / die nächste Frage | Look at the {next} picture.
+man | Mann | The {man} in the shop is nice. | Mehrzahl: men
+woman | Frau | The {woman} is a teacher. | Mehrzahl: women
+@Unit 2 | Homes and families
+family | Familie | The Blackwell {family} lives in Plymouth. | Mehrzahl: families
+road | Straße (Landstraße zwischen Orten; Straße in Orten) | We live in Beach {Road}.
+house | Haus | Our {house} has a big garden.
+garden | Garten | We play football in the {garden}.
+upstairs | oben; nach oben | My bedroom is {upstairs}.
+downstairs | unten; nach unten | The kitchen is {downstairs}.
+bedroom | Schlafzimmer | My {bedroom} is small but nice.
+bathroom | Badezimmer, Bad | I brush my teeth in the {bathroom}.
+dining room | Esszimmer | We eat dinner in the {dining room}.
+kitchen | Küche | Mum makes pizza in the {kitchen}.
+living room | Wohnzimmer | We watch TV in the {living room}.
+armchair | Sessel | Grandpa sits in his {armchair}.
+bed | Bett | I go to {bed} at nine o'clock.
+lamp | Lampe | There's a {lamp} on my desk.
+shelf | Regal | My books are on the {shelf}. | Mehrzahl: shelves
+sofa | Sofa | The cat sleeps on the {sofa}.
+table | Tisch | The plates are on the {table}.
+toy | Spielzeug | My little sister has lots of {toys}.
+TV | Fernsehen, Fernsehgerät | There's a {TV} in the living room.
+watch TV | fernsehen | I {watch TV} in the evening.
+small | klein | My room is {small}.
+task | Aufgabe | Do the {task} on page 40.
+@Unit 2 | Part A
+(to) wake up | aufwachen | {Wake up}! It's time for school!
+(to) have breakfast | frühstücken | I {have breakfast} at seven o'clock.
+a plate of ... | ein Teller ... | Silky has a {plate} of crabs.
+crab | Krebs | Silky likes {crabs}.
+after breakfast | nach dem Frühstück | {After} breakfast I go to school.
+in the afternoon | nachmittags, am Nachmittag | {In the afternoon} we always play football.
+(to) play | spielen | In the afternoon we always {play} football.
+in the evening | abends, am Abend | I read a book {in the evening}.
+in the morning | morgens, am Morgen | I have breakfast {in the morning}.
+on Mondays | montags, an Montagen | {On Mondays} I go swimming.
+fish | Fisch | Seals eat {fish}. | Mehrzahl: fish (one fish – two fish)
+dinner | Abendessen, Abendbrot | We have {dinner} at seven o'clock.
+(to) have lunch | zu Mittag essen | We {have lunch} at school.
+(to) have dinner | zu Abend essen | We {have dinner} in the kitchen.
+(to) sit | sitzen; sich setzen | Please {sit} on the chair.
+rock | Fels, Felsen | Silky sits on a {rock} in the sea.
+(to) text a friend | einem Freund / einer Freundin eine SMS schicken | I have breakfast, and then I {text} my friends.
+her | sie; ihr | Look, there's Abby. Can you see {her}?
+(to) go sailing | segeln; segeln gehen | Abby and Maya {go sailing} at the weekend.
+into the kitchen | in die Küche (hinein) | The dog runs {into} the kitchen.
+(to) make | machen; herstellen | I {make} pizza in the oven.
+a cup of ... | eine Tasse ... | Can I have a {cup} of tea, please?
+tea | Tee | My grandma drinks {tea} every day.
+paper | Zeitung | Dad reads the {paper} at breakfast.
+at the weekend | am Wochenende | I sleep long {at the weekend}.
+at night | nachts, in der Nacht | Owls fly {at night}.
+(to) sleep | schlafen | Our cat always {sleeps} on the sofa.
+(to) feed | füttern | Can I {feed} the rabbits?
+no ... | kein ..., keine ... | There's {no} school at weekends.
+us | uns | We're here. Can you see {us}?
+of course | natürlich, selbstverständlich | Can you help me? – {Of course}!
+basket | Korb | My dog Ben always sleeps in his {basket}.
+floor | Fußboden | My bag is on the {floor}.
+trophy | Pokal; Trophäe | Our team has a big {trophy}. | Mehrzahl: trophies
+away | weg, fort | Go {away}, I'm busy!
+mad | verrückt | You want to swim in December? Are you {mad}?
+(to) think | denken, glauben | I {think} Silky is nice.
+so cool / nice / ... | so cool / nett / ... | Your new bike is {so} cool!
+(to) go for a walk | einen Spaziergang machen, spazieren gehen | Let's {go for a walk} with the dog.
+pronunciation | Aussprache | Listen to the {pronunciation} of the word.
+(to) run | rennen, laufen | I can {run} very fast.
+@Unit 2 | Part B
+uncle | Onkel | My {uncle} is my mother's brother.
+aunt | Tante | My {aunt} is my father's sister.
+sport | Sport; Sportart | Football is my favourite {sport}.
+(to) do sport | Sport treiben | On Saturdays, I always {do sport}.
+near here | (hier) in der Nähe | Is there a sports shop {near here}?
+he doesn't have time | er hat keine Zeit | Dad can't play with me. He {doesn't have} time.
+only | nur, bloß | I have {only} one sister.
+often | oft | We {often} do sport on Saturdays.
+(to) tell (about) | erzählen (von); berichten (über) | {Tell} me about your family.
+all | alles; alle | I have five friends, and they {all} live near here.
+..., you know. | ..., weißt du. / ..., wissen Sie. | We're a big family, you {know}.
+cousin | Cousin, Cousine | My {cousin} lives in London.
+person | Person | There's only one {person} in the shop. | Mehrzahl: people
+grandma | Oma | My {grandma} makes great cakes.
+grandfather, grandpa | Großvater, Opa | My {grandpa} tells funny stories.
+grandmother | Großmutter | My {grandmother} is seventy years old.
+farm | Bauernhof, Farm | There are lots of animals on the {farm}.
+Well, ... | Nun, ... / Also, ... / Na ja, ... | {Well}, I don't know.
+till 12 o'clock | bis 12 Uhr | On Sundays I often sleep {till} 10 o'clock.
+family tree | (Familien-)Stammbaum | Draw your {family tree}.
+tree | Baum | There's a cat in the {tree}.
+dead | tot | My goldfish is {dead}. I'm sad.
+divorced | geschieden | My parents are {divorced}.
+married (to) | verheiratet (mit) | My aunt is {married} to a teacher.
+single | ledig, alleinstehend | My uncle isn't married. He's {single}.
+twins | Zwillinge | Tom and Tim are {twins}.
+@Unit 2 | Part C
+What's for lunch? | Was gibt es zum Mittagessen? | Mum, {what's for lunch}?
+roast beef | Rinderbraten | We have {roast beef} on Sunday.
+potato | Kartoffel | I like roast {potatoes}. | Mehrzahl: potatoes
+yummy | lecker | This ice cream is {yummy}! | umgangssprachlich
+vegetables | Gemüse | {Vegetables} are good for you.
+soup | Suppe | I eat tomato {soup} when it's cold.
+dessert | Nachtisch, Nachspeise | We have ice cream for {dessert}.
+fruit salad | Obstsalat | I make {fruit salad} with apples and bananas.
+ice cream | (Speise-)Eis | I love chocolate {ice cream}.
+scone | kleines rundes Milchbrötchen, leicht süß, oft mit Rosinen | In England, people eat {scones} with tea.
+(to) take | nehmen, mitnehmen; (weg-, hin)bringen | Thanks for the book. Can I {take} it with me?
+on the radio | im Radio | I like the song {on the radio}.
+in the middle | in der Mitte | The table is {in the middle} of the room.
+What would you like? | Was hättest du gern? / Was möchtest du? | There's ice cream or fruit salad. {What would you like}?
+I'd like ... (= I would like ...) | Ich hätte gern ... / Ich möchte ... | {I'd like} a scone, please.
+What would you like to eat? | Was möchtest du essen? | {What would you like to eat}? – Pizza, please!
+hot | heiß | It's very {hot} today. Let's go swimming.
+cold | kalt | It's {cold} in winter.
+(to) drink | trinken | I {drink} milk every morning.
+drink | Getränk | Can I have a {drink}, please?
+sandwich | Sandwich, (zusammengeklapptes) belegtes Brot | I have a cheese {sandwich} for lunch.
+cake | Kuchen | Grandma makes a chocolate {cake}.
+cream | Sahne | I like scones with {cream} and jam.
+jam | Marmelade | I eat bread with strawberry {jam}.
+food | Essen; Lebensmittel; Futter | Pizza is my favourite {food}.
+biscuit | Keks, Plätzchen | Can I have a {biscuit} with my tea?
+bread | Brot | I buy {bread} at the shop.
+cheese | Käse | Mice like {cheese}.
+meat | Fleisch | I don't eat {meat}.
+milk | Milch | Cats like {milk}.
+water | Wasser | I drink {water} after sport.
+@Unit 2 | Saturday in Plymouth
+(to) remember | sich erinnern (an) | Can you {remember} the name?
+present | Geschenk | Here's a {present} for your birthday.
+café | Café | Let's have a drink in the {café}.
+harbour | Hafen | There are lots of boats in the {harbour}.
+seagull | Möwe | The {seagull} wants my sandwich!
+(to) shout | schreien, rufen | Don't {shout}, please!
+ship | Schiff | A big {ship} is in the harbour.
+suddenly | plötzlich, auf einmal | {Suddenly} the dog runs away.
+down | hinunter, herunter; nach unten | Come {down}, dinner is ready!
+maybe | vielleicht | {Maybe} we can go to the beach on Sunday.
+its name | sein Name / ihr Name | This is my rabbit. {Its} name is Joe.
+(to) jump | springen | Can you {jump} onto your desk?
+onto the boat | auf das Boot (hinauf) | The dog jumps {onto} the boat.
+police officer | Polizist/in | The {police officer} helps the children.
+(to) look happy / angry / ... | glücklich / wütend / ... aussehen | You {look} happy today!
+worried | besorgt, beunruhigt | Mum is {worried} because I'm late.
+hair | Haar, Haare | Your {hair} is too long. | kein Plural: Your hair is long.
+clothes | Kleidung, Kleidungsstücke | All her {clothes} are red. | Pluralwort: The clothes are ...
+jeans | Jeans | My {jeans} are blue. | Pluralwort: My jeans are ...
+why? | warum? | {Why} are you sad?
+never | nie, niemals | My brother {never} feeds our dog.
+(to) be in trouble | in Schwierigkeiten sein; Ärger kriegen | You're late again – you're {in trouble}!
+story | Geschichte, Erzählung | Grandpa tells a funny {story}. | Mehrzahl: stories
+it shows that ... | es zeigt, dass ... | The photo shows {that} Silky is happy.
+@Unit 3 | Clubs and hobbies
+hobby | Hobby | My {hobby} is football. | Mehrzahl: hobbies
+some | einige, ein paar; etwas | There are {some} sandwiches for you on the table.
+(to) join a club | in einen Klub eintreten; sich einem Klub anschließen | You like basketball? {Join} our basketball club!
+more | mehr | Can you tell me {more} about the clubs at your school?
+information (about) | Information(en) (über) | Here's the {information} about our club. | kein Plural: Here's the information ...
+4 pm | 4 Uhr nachmittags / 16 Uhr | The club meets at 4 {pm}. | pm/am nie mit o'clock: at 4 pm
+4 am | 4 Uhr morgens | It's 4 {am} – go back to sleep!
+(to) edit | bearbeiten; schneiden (Film, Video) | In the Film Club we {edit} our videos.
+gardening | Gärtnern, Gartenarbeit | My grandma loves {gardening}.
+(to) grow | anbauen, anpflanzen | We {grow} vegetables in our garden.
+(to) sell | verkaufen | The shop {sells} ice cream.
+(to) have fun | Spaß haben, sich amüsieren | Join the Gardening Club and {have fun}!
+kit | Ausrüstung | Don't forget your football {kit}.
+quiet | ruhig, still, leise | Be {quiet}, please. I have lots of homework.
+young | jung | My sister is too {young} for school.
+(to) choose | aussuchen, (aus)wählen; sich aussuchen | {Choose} one or two clubs.
+area | Bereich; Gebiet, Gegend | I live in an {area} with lots of shops.
+lunchtime | Mittagszeit | We can meet in the canteen at {lunchtime}.
+instrument | Instrument | Can you play an {instrument}?
+(to) sing | singen | I like to {sing} songs.
+(to) dance | tanzen | Let's {dance} to the music!
+from ... to ... | von ... bis ... | The Film Club meets {from} 3 to 4 pm.
+@Unit 3 | Part A
+(to) get angry / cold / ... | wütend / kalt / ... werden | My dad is great. He never {gets} angry.
+wet | nass | It's raining. My shoes are {wet}.
+umbrella | Schirm, Regenschirm | With an {umbrella}, you can't get wet.
+funny | witzig, komisch | My uncle is very {funny}.
+very funny / wet / ... | sehr witzig / nass / ... | The film is {very} funny.
+joke | Witz | Tell me a {joke}!
+because | weil | Why are you angry? – {Because} you're late.
+really | wirklich | Our maths teacher is {really} nice.
+sometimes | manchmal | Mum {sometimes} comes home very late.
+(to) have to go / work / ... | gehen / arbeiten / ... müssen | Look, it's late. We {have to} go now.
+What's the matter? | Was ist denn? / Was ist los? | You look so sad. {What's the matter}?
+Which clubs / jokes / ...? | Welche Klubs / Witze / ...? | {Which} clubs do you like?
+everyone (or: everybody) | jeder; alle | {Everyone} knows that London is in England.
+What's she like? | Wie ist sie? / Wie ist sie so? | You know Ava? {What's she like}?
+(to) visit | besuchen | Can we {visit} Grandma on Sunday?
+(to) love | lieben, sehr mögen | I {love} my cat.
+nothing | (gar) nichts | There's {nothing} in the fridge.
+list | Liste | Write a shopping {list}.
+(to) want | (haben) wollen | I {want} that bike, Dad!
+work | Arbeit | Dad is at {work}.
+(to) want to do | tun wollen | I {want} to dance.
+(to) sound | klingen, sich (gut usw.) anhören | A garden party? That {sounds} great.
+(to) make friends | Freunde finden | Join the Samba Club and {make} new friends.
+activity | Aktivität | Swimming is my favourite {activity}. | Mehrzahl: activities
+other | andere(r, s) | The rabbits are in the garden. Where are the {other} animals?
+chess | Schach | Can you play {chess}?
+drum | Trommel | My brother plays the {drums}. | play the drums = Schlagzeug spielen
+piano | Klavier, Piano | I play the {piano}.
+gymnastics | Gymnastik, Turnen | My sister does {gymnastics}.
+skating | Inlineskaten, Rollschuhlaufen | Let's go {skating} in the park.
+riding | Reiten | I go {riding} on Saturdays.
+judo | Judo | I do {judo} at the sports club.
+Find someone who ... | Finde jemanden, der ... | {Find} someone who has a cat.
+someone (or: somebody) | jemand | There's {someone} at the door, I think.
+something | etwas | Can I ask you {something}?
+(to) guess | raten, erraten | Can you {guess} how old I am?
+(to) clean | sauber machen, putzen | I have to {clean} my room.
+(to) collect | sammeln | My friend Jamie {collects} comics.
+free | frei | Can we meet at 1 o'clock? Are you {free}?
+(to) ask sb. to do sth. | jemanden bitten, etwas zu tun | You can always {ask} your teacher to help you.
+(to) try | (aus)probieren; versuchen | {Try} a scone. They're really yummy. | he/she/it tries
+table | Tabelle | Fill in the {table} with the words.
+(to) need | brauchen, benötigen | I think I {need} a new T-shirt.
+guitar | Gitarre | My dad plays the {guitar}.
+beach | Strand | Let's go to the {beach} and swim in the sea.
+outside | draußen; nach draußen | It's hot in here. Let's go {outside}.
+inside | drinnen; nach drinnen | It's raining. Let's stay {inside}.
+jump | Sprung | That was a great {jump}!
+letter | Brief | I write a {letter} to my grandma.
+@Unit 3 | Part B
+(to) finish sth. | etwas beenden; mit etwas fertig werden/sein | {Finish} your homework, then you can go skating.
+Come on, Dad. | Na los, Dad! / Komm, Dad! | {Come on}, Dad! Let's go!
+How are you? | Wie geht's? / Wie geht es dir/euch? | {How are you}? – Fine, thanks.
+Listen, Justin. | Hör zu, Justin. | {Listen}, Justin. I have an idea.
+(to) listen | zuhören, horchen | {Listen} to the song.
+much | viel | Dad doesn't have {much} time.
+job | Job, (Arbeits-)Stelle | My mum has a new {job}.
+studio | Studio | They make the film in a {studio}.
+programme | Programm, (Radio-, Fernseh-)Sendung | What's your favourite TV {programme}?
+What programmes ...? | Welche Programme ...? / Welche Art von Programmen ...? | {What} TV programmes do you watch?
+later | später | I don't have time now. Let's talk {later}.
+midnight | Mitternacht | At {midnight} everyone is asleep.
+too late / cold / big / ... | zu spät / kalt / groß / ... | We can't go swimming. It's much {too} cold.
+(to) get up | aufstehen | My mother {gets up} at 6 o'clock every morning.
+How do you like it? | Wie findest du es (sie/ihn)? / Wie gefällt es (sie/er) dir? | {How do you like} my new watch?
+It's about a seagull. | Es geht um eine Möwe. / Es handelt von einer Möwe. | I want to watch a video. It's {about} a kung fu master.
+(to) send sth. to sb. | jm. etwas schicken, senden | I {send} a card to my friend.
+idea | Idee; Vorstellung | I have a great {idea} for a video.
+(to) hear | hören | Listen. Can you {hear} the dogs in the street?
+partner | Partner/in | Work with a {partner}.
+(to) interview sb. | jn. interviewen, jn. befragen | {Interview} your partner about his hobbies.
+age | Alter | What's your {age}? – I'm eleven.
+also | auch | I play football, and I {also} play basketball.
+metre | Meter | The pool is 25 {metres} long.
+@Unit 3 | Part C
+on Saturday afternoon | am Samstagnachmittag | {On} Saturday afternoon I go to the park.
+(to) ride a bike | Rad fahren | I {ride a bike} to school.
+bike | Fahrrad | I want a new {bike}.
+(to) stop | anhalten, stoppen | {Stop}! There's a car!
+tired | müde | She's {tired}. She wants to go to bed.
+(to) be thirsty | durstig sein, Durst haben | I'm {thirsty}. Can I have some water?
+chocolate | Schokolade | I love {chocolate}.
+usually | meistens, normalerweise, gewöhnlich | I {usually} go to school by bus.
+(to) turn sth. on | etwas einschalten | Can you {turn} on the TV, please?
+all of Plymouth | ganz Plymouth, das ganze Plymouth | You can see {all of} Plymouth from the tower.
+behind | hinter | The guinea pig is {behind} the TV.
+in front of | vor | The guinea pig is {in front of} the TV.
+(to) turn around | sich umdrehen | {Turn around} and look at me.
+ghost | Geist, Gespenst | There's a {ghost} in the castle!
+ready | bereit, fertig | Are you {ready}? Can we go?
+loud | laut | The music is too {loud}!
+scary | unheimlich, gruselig | I can tell you a {scary} story.
+traveller | Reisende(r) | The {traveller} has a big bag.
+(to) travel | reisen | We always {travel} to Spain in June.
+part | Teil | Read {part} 2 of the story.
+(to) be called | heißen, genannt werden | My dog {is called} Max.
+over 400 years | über 400 Jahre; mehr als 400 Jahre | The castle is {over} 400 years old.
+museum | Museum | Let's visit the {museum}.
+money | Geld | I don't have much {money}.
+child | Kind | Every {child} in my class has a bike. | Mehrzahl: children
+ticket | Eintrittskarte | A {ticket} for the museum is £5.
+pound (£) | Pfund (britische Währung) | The ticket is five {pounds}.
+pence (p) | Pence (britische Münzeinheit) | The ice cream is fifty {pence}.
+How much is ...? | Was kostet ...? | {How much} is the camera?
+(to) imagine sth. | sich etwas vorstellen | {Imagine} you're Silky.
+life | Leben | {Life} in Plymouth is fun. | Mehrzahl: lives
+in 1580 | im Jahr 1580 | The ship came back {in} 1580.
+@Unit 3 | The captain's ghost
+sound | Geräusch; Klang | What's that {sound}?
+attic | Dachboden | There's an old box in the {attic}.
+boring | langweilig | This film is {boring}.
+mouth | Mund; Maul | Open your {mouth}, please.
+diary | Tagebuch; Kalender | I write in my {diary} every evening. | Mehrzahl: diaries
+address | Adresse, Anschrift | What's your {address}? – 14 New Street.
+sick | krank | I can't go to school. I'm {sick}.
+(to) hope | hoffen | I {hope} you like my school uniform.
+bottle | Flasche | There's a {bottle} of water on the table.
+(to) smell | riechen | Can you {smell} the cake? It smells great!
+Me too. | Ich auch. | I'm from Plymouth. – {Me too}.
+out of ... | aus ... (heraus/hinaus) | The cat runs {out of} the house.
+(to) call | rufen; anrufen; nennen | Can you {call} me at 6? Here's my phone number.
+moon | Mond | Look at the {moon}! It's so big.
+(to) walk | (zu Fuß) gehen | I {walk} to school every day.
+along the street / the river / ... | die Straße / den Fluss / ... entlang | Go {along} the street.
+Oh, it's you. | Ach, du bist es. | Oh, it's {you}, Emily.
+(to) bark | bellen | Dogs {bark} at cats.
+step | Schritt | Take one {step} back.
+voice | Stimme | She has a nice {voice}.
+thief | Dieb/in | The police officer catches the {thief}. | Mehrzahl: thieves
+hand | Hand | Put up your {hand}, please.
+(to) fight | kämpfen | Cats and dogs often {fight}.
+coin | Münze | I collect old {coins}.
+(to) taste | schmecken | This soup smells nice, but it {tastes} funny.
+end | Ende, Schluss | I like the {end} of the story.
+dream | Traum | My {dream} is a trip to London.
+perfect | perfekt, ideal | Your homework is {perfect}!
+(to) understand | verstehen | I don't {understand} German.
+@Unit 4 | Weekends
+garage | Garage | Dad's car is in the {garage}.
+invitation (to) | Einladung (zu, nach) | Here's an {invitation} to my party.
+box | Kasten, Kiste, Kästchen | Put the photos in the {box}.
+life jacket | Schwimmweste | Wear a {life jacket} on the boat.
+magazine | Zeitschrift | I read a football {magazine}.
+mobile phone (kurz auch: mobile) | Mobiltelefon, Handy | Can I use your {mobile phone}? | „Handy“ heißt auf Englisch mobile phone
+note | Notiz, Mitteilung | Mum writes a {note} for me.
+sand | Sand | The children play in the {sand}.
+shorts | Shorts, kurze Hose | It's hot. I wear {shorts}.
+plan | Plan | What's your {plan} for the weekend?
+match | Spiel, Wettkampf, Match | Our team won the {match}.
+(to) break | zerbrechen, kaputt machen; brechen, kaputt gehen | Don't play football here. You don't want to {break} a window!
+island | Insel | There's a small {island} in the lake.
+(to) stay | bleiben | Can I {stay} in bed?
+together | zusammen | We always have breakfast {together} on Sunday mornings.
+cinema | Kino | Let's go to the {cinema} and watch a film.
+lake | (Binnen-)See | We swim in the {lake} in summer. | the lake = der See, the sea = das Meer
+grandparents | Großeltern | My {grandparents} live on a farm.
+parents | Eltern | My {parents} work in Plymouth.
+shopping mall (kurz auch: mall) | (großes) Einkaufszentrum | Let's meet at the {shopping mall}.
+zoo | Zoo | We can see lions at the {zoo}.
+(to) go shopping | einkaufen gehen | On Saturday mornings I {go shopping} with Mum.
+@Unit 4 | Part A
+(we/you/they) were | Vergangenheitsform von „be“ (we/you/they) | We {were} at the beach yesterday.
+(I/he/she/it) was | Vergangenheitsform von „be“ (I/he/she/it) | Yesterday I {was} late for school.
+yesterday | gestern | {Yesterday} I was late for school.
+today | heute | It's my birthday {today}!
+last weekend / Friday / ... | letztes Wochenende / letzten Freitag / ... | {Last} weekend we went to the zoo.
+I'm sorry about ... | Es tut mir leid wegen ... | I'm {sorry about} your grandpa.
+(to) be busy | beschäftigt sein; viel zu tun haben | I can't help you. I'm {busy}.
+fantastic | fantastisch | The film was {fantastic}!
+actor | Schauspieler/in | He's a famous {actor}.
+exciting | aufregend, spannend | The football match was very {exciting}.
+Guess what, Dad ... | Stell dir vor, Dad ... / Weißt du was, Dad ... | {Guess what}, Dad! I won!
+still | (immer) noch | My sister is seven, and she {still} can't read.
+when | wenn | Can we play cards {when} you come home?
+summer | Sommer | In {summer} we go to the beach.
+spring | Frühling | In {spring} the trees are green again.
+autumn | Herbst | In {autumn} the leaves are red and yellow.
+winter | Winter | In {winter} it's cold and dark.
+chain | Kette | My bike has a new {chain}.
+Was it fun? | Hat es Spaß gemacht? | You went to the zoo? {Was it fun}?
+warm | warm | It's {warm} today.
+@Unit 4 | Part B
+against | gegen | Sam's team played {against} Devonport.
+final | Finale, Endspiel | Our team is in the {final}!
+excited | aufgeregt, gespannt | Sam was {excited} about the final.
+on the way to ... | auf dem Weg zu/nach ... | I saw a fox {on the way} to school.
+went | Vergangenheitsform von „go“ | Yesterday we {went} to Devonport.
+(to) go by minibus | mit dem Kleinbus fahren | We went {by minibus}.
+came | Vergangenheitsform von „come“ | Uncle Amar {came} to dinner last night.
+had | Vergangenheitsform von „have“ | Yesterday we {had} breakfast at 6 o'clock.
+half | Halbzeit | We scored two goals in the first {half}. | Mehrzahl: halves
+(to) score | einen Treffer erzielen, ein Tor schießen | Sam {scored} a goal!
+point | Punkt | Three {points} for the right answer!
+That helped us a lot. | Das hat uns sehr geholfen. | That helped us {a lot}.
+won | Vergangenheitsform von „win“ | Sam and his friends {won} the match last Saturday.
+up and down | auf und ab; rauf und runter | The children jump {up and down}.
+up | hinauf, herauf; (nach) oben | Go {up} to your room!
+when | als | He called me {when} he was back.
+(to) arrive | ankommen, eintreffen | The bus {arrived} at 6:20 pm.
+saw | Vergangenheitsform von „see“ | I {saw} John yesterday.
+better | besser | Devonport was good, but Plymstock was {better}.
+past | Vergangenheit | We learn about the {past} in history.
+around the library / the beach | in der Bücherei / auf dem Strand umher | We walked {around} the town for two hours.
+between | zwischen | The guinea pig sits {between} the rabbits.
+visit | Besuch | Grandma's {visit} was great.
+@Unit 4 | Part C
+(to) miss | verpassen | Sorry I'm late – I {missed} the bus.
+ride | Fahrt | The boat {ride} was fun.
+did | Vergangenheitsform von „do“ | I {did} my homework yesterday.
+ate | Vergangenheitsform von „eat“ | I {ate} a big pizza last night.
+fell asleep | Vergangenheitsform von „fall asleep“ | I {fell} asleep on the sofa.
+forgot | Vergangenheitsform von „forget“ | I {forgot} my school bag.
+rode | Vergangenheitsform von „ride“ | We {rode} our bikes to the lake.
+ran | Vergangenheitsform von „run“ | The dog {ran} into the garden.
+sang | Vergangenheitsform von „sing“ | We {sang} a song for Mum.
+wrote | Vergangenheitsform von „write“ | I {wrote} a letter to Grandpa.
+over to ... | hinüber zu/nach ... | Let's go {over} to Jake's house.
+picnic | Picknick | We had a {picnic} on the beach.
+Sam didn't run. | Sam rannte nicht. | Sam {didn't} run. He walked.
+(to) sit down | sich hinsetzen | After the match, the players {sat down}. | Vergangenheit: sat down
+far | weit (entfernt) | Is the beach {far} from here?
+all right | okay; in Ordnung | Is everything {all right}?
+problem | Problem | No {problem}! I can help you.
+high | hoch | The tower is very {high}.
+sights | Sehenswürdigkeiten | Let's look at the {sights} of London.
+those ... | die ... dort; jene ... | I don't like {those} CDs.
+these | diese (hier) | I like this book and {these} DVDs.
+(to) make a wish | sich etwas wünschen | Close your eyes and {make a wish}!
+the missing words | die fehlenden Wörter | Write the {missing} words in the gaps.
+early | früh | I have to get up very {early} on school days.
+fed | Vergangenheitsform von „feed“ | I {fed} the rabbits this morning.
+heard | Vergangenheitsform von „hear“ | I {heard} a strange sound.
+made | Vergangenheitsform von „make“ | Mum {made} a cake.
+met | Vergangenheitsform von „meet“ | I {met} my friends in the park.
+said | Vergangenheitsform von „say“ | She {said} hello.
+swam | Vergangenheitsform von „swim“ | We {swam} in the sea.
+took | Vergangenheitsform von „take“ | I {took} lots of photos.
+thought | Vergangenheitsform von „think“ | I {thought} it was a ghost!
+(to) use | benutzen, verwenden | Can I {use} your mobile, please?
+true | wahr | Is that story {true}?
+(to) save | retten | The police officer {saved} the dog.
+hurt | verletzt | My leg is {hurt}.
+county | Grafschaft (in Großbritannien) | Plymouth is in the {county} of Devon.
+@Unit 4 | Part D
+(to) smile | lächeln | {Smile} for the photo!
+(to) bite | beißen | Don't feed the horses – they {bite}. | Vergangenheit: bit
+just | (einfach) nur, bloß | Don't {just} sit there. Come and help me.
+We couldn't go back. | Wir konnten nicht zurückgehen. | We could hear the dog, but we {couldn't} see it.
+bell | Klingel, Glocke | The school {bell} rings at 8 o'clock.
+(to) weigh | wiegen | How much do you {weigh}?
+kilogram, kilo (kg) | Kilogramm, Kilo | I weigh 40 {kilos}.
+spot | Fleck, Punkt | There's a {spot} on your T-shirt.
+hard | schwer, schwierig; hart | This exercise isn't {hard}. You can do it.
+(to) leave | verlassen; zurücklassen | Dad {leaves} the house at 8 am. | Vergangenheit: left
+kilometre (km) | Kilometer | The beach is two {kilometres} from here.
+(to) practise | üben, trainieren | I {practise} the piano every day.
+holidays | Ferien | In the summer {holidays} we go to the sea.
+many | viele | How {many} scones do we need?
+orange | Orange, Apfelsine | I eat an {orange} every day.
+worm | Wurm | The bird has a {worm}.
+news | Nachrichten | That's good {news}! | Singular: That's good news.
+paragraph | Absatz (in einem Text) | Read the first {paragraph}.
+title | Titel, Überschrift | What's the {title} of the book?
+drawing | Zeichnung | That's a nice {drawing}!
+caption | Bildunterschrift | Write a {caption} for the photo.
+order | Reihenfolge | Put the sentences in the right {order}.
+(to) think of sth. | sich etwas ausdenken; an etwas denken | Read the story and {think of} a good title.
+another | ein(e) andere(r, s); noch ein(e) | Can I have {another} biscuit? They're yummy.
+(to) arrange | anordnen | {Arrange} the pictures in the right order.
+What is the story about? | Wovon handelt die Geschichte? / Worum geht es in der Geschichte? | {What is the story about}?
+(to) go with sth. | zu etwas passen; zu etwas gehören | Brown doesn't {go with} blue.
+(to) buy | kaufen | I want to {buy} a new bike. | Vergangenheit: bought
+enough | genug | I don't have {enough} money.
+@Unit 4 | A baby seal
+bright | strahlend, leuchtend, hell | The sun is very {bright} today.
+eye | Auge | The baby seal has big black {eyes}.
+(to) move | bewegen; sich bewegen | Don't {move}! There's a bee on your arm.
+over | über | Can you jump {over} your chair?
+(to) be hungry | hungrig sein, Hunger haben | I'm {hungry}. What's for lunch?
+(to) push | drücken, schieben, stoßen | {Push} the door to open it.
+head | Kopf | Put your hat on your {head}.
+nose | Nase | A dog has a good {nose}.
+ear | Ohr | A rabbit has long {ears}.
+body | Körper | The seal has a big {body}.
+drank | Vergangenheitsform von „drink“ | I {drank} a glass of milk.
+found | Vergangenheitsform von „find“ | I {found} my pencil under the desk.
+put | Vergangenheitsform von „put“ | I {put} my books on the shelf yesterday.
+sat | Vergangenheitsform von „sit“ | We {sat} on the beach.
+threw | Vergangenheitsform von „throw“ | He {threw} the ball to me.
+woke up | Vergangenheitsform von „wake up“ | I {woke up} at seven o'clock.
+sun | Sonne | The {sun} is hot today.
+(to) go down | untergehen (Sonne) | The sun {goes down} in the evening.
+(to) steer | steuern, lenken | Can you {steer} the boat?
+only | erst | My sister can't read – she's {only} four.
+someone is right | jemand hat Recht | I think he's {right}.
+someone is wrong | jemand irrt sich; jemand hat Unrecht | No, he's {wrong}. Aberdeen is in Scotland!
+front | Vorderseite | Write your name on the {front} of the book.
+Did you get it? | Hast du es verstanden? / Hast du es mitbekommen? | That's the plan. Did you {get} it? | umgangssprachlich
+slow | langsam | The old bus is very {slow}.
+(to) hit sth. | gegen etwas prallen, stoßen | His car {hit} a bus this morning. | Vergangenheit: hit
+(to) pull | ziehen | Don't {pull} the cat's tail!
+careful | vorsichtig | Be {careful} – seals can bite.
+(to) be cold | frieren | Can you close the window? I'm {cold}.
+(to) die | sterben | Plants {die} without water.
+cage | Käfig | The bird is in a {cage}.
+poor | arm | The {poor} baby seal is alone.
+(to) get | bekommen | Did you {get} nice presents? | Vergangenheit: got
+before | bevor | Do your homework {before} you go out.
+soft | weich | My cat's fur is so {soft}.
+silky | seidig | My dog's ears are so {silky}.
+@Unit 5 | By the sea
+by the sea | am Meer | We live {by the sea}.
+(to) feel | fühlen; sich fühlen | I always {feel} happy when I'm by the sea. | Vergangenheit: felt
+face | Gesicht | I can feel the sun on my {face}.
+(to) look for sth. | etwas suchen | I'm {looking for} my keys.
+broke | Vergangenheitsform von „break“ | I {broke} a window.
+caught | Vergangenheitsform von „catch“ | He {caught} the ball.
+fought | Vergangenheitsform von „fight“ | The cats {fought} in the garden.
+grew | Vergangenheitsform von „grow“ | We {grew} tomatoes last summer.
+read | Vergangenheitsform von „read“ | I {read} a great book last week.
+sent | Vergangenheitsform von „send“ | I {sent} a card to Grandma.
+slept | Vergangenheitsform von „sleep“ | I {slept} till ten o'clock.
+understood | Vergangenheitsform von „understand“ | I {understood} the story.
+wore | Vergangenheitsform von „wear“ | She {wore} a red dress.
+@Unit 5 | Part A
+trip | Ausflug; Reise | Our class went on a {trip} to London.
+ferry | Fähre | We took the {ferry} to the island.
+(to) run after sb. | hinter jm. herrennen | He ran {after} his dog.
+fast | schnell | A horse can run very {fast}.
+at the moment | gerade, im Moment | I'm busy {at the moment}.
+a kind of ... | eine Art (von) ... | I like all {kinds} of music.
+rucksack | Rucksack | My lunch is in my {rucksack}.
+(to) be over | vorbei sein, zu Ende sein | They looked sad. The holidays were {over}.
+(to) laugh | lachen | Your jokes always make me {laugh}.
+almost | fast, beinahe | It's {almost} six.
+(It's) my turn. | Ich bin dran / an der Reihe. | I'm finished. Now it's your {turn}.
+(to) smell sth. | an etwas riechen | Look, the dog is {smelling} the school bag.
+@Unit 5 | Part B
+talk | Vortrag, Referat, Rede | I have to give a {talk} about sharks. | give a talk = einen Vortrag halten
+sleepover | Schlafparty | Can I go to Ava's {sleepover}?
+bad | schlecht, schlimm | The weather is {bad} today.
+shark | Hai | A {shark} has lots of teeth.
+at last | endlich, schließlich | We waited for a long time. {At last}, the bus arrived.
+blond (bei Frauen oft: blonde) | blond | My sister has {blond} hair.
+(to) take photos | fotografieren, Fotos machen | I {take photos} of the boats.
+first | zuerst, als Erstes | You can watch TV later, but do your homework {first}.
+interesting | interessant | The museum is very {interesting}.
+line | Zeile | Read {line} 15, please.
+the UK (the United Kingdom) | das Vereinigte Königreich | Plymouth is in {the UK}.
+the biggest ... | der/die/das größte ... | The whale is {the biggest} animal in the sea.
+coast | Küste | Plymouth is on the south {coast} of England.
+planet | Planet | We live on the {planet} Earth.
+ocean | Ozean | Whales live in the {ocean}.
+centre | Zentrum; Mitte | Let's go shopping in the town {centre}.
+snack | Snack, Imbiss | I eat a {snack} after school.
+price | (Kauf-)Preis | What's the {price} of the T-shirt?
+important | wichtig | Water is very {important} for plants.
+sign | Schild; Zeichen | The {sign} says it's only ten minutes to the zoo.
+the same as ... | der-/die-/dasselbe wie ... | My bike is {the same} as your bike.
+@Unit 5 | Part C
+chose | Vergangenheitsform von „choose“ | I {chose} the red T-shirt.
+gave | Vergangenheitsform von „give“ | Grandma {gave} me a present.
+knew | Vergangenheitsform von „know“ | I {knew} the answer.
+sold | Vergangenheitsform von „sell“ | We {sold} cakes at the school party.
+spoke | Vergangenheitsform von „speak“ | The teacher {spoke} English.
+told | Vergangenheitsform von „tell“ | Grandpa {told} us a story.
+not ... yet | noch nicht | Are you ready? – No, I'm not ready {yet}.
+(to) agree with sb. | jm. zustimmen | I {agree} with you.
+(to) agree on sth. | sich auf etwas einigen | We have to {agree} on a day for our party.
+(to) smuggle | schmuggeln | The men {smuggle} goods on their ship.
+village | Dorf | My grandparents live in a small {village}.
+(to) point to sth. | auf etwas zeigen, deuten | He {pointed} to the clock.
+fat | dick, fett | Our cat is very {fat}.
+under | unter | Where are my shoes? – {Under} your desk.
+(to) explain sth. to sb. | jm. etwas erklären, erläutern | Can you {explain} that to me?
+clever | klug, schlau | My sister is very {clever}.
+(to) draw | zeichnen | He's {drawing} a picture of his mum. | Vergangenheit: drew
+(to) go on | weiterreden, fortfahren; weitermachen | That's enough for now. Let's {go on} after lunch. | Vergangenheit: went on
+tourist | Tourist/in | Lots of {tourists} visit Plymouth.
+century | Jahrhundert | The castle is from the 16th {century}.
+lonely | einsam | The old man is {lonely}.
+pepper | Pfeffer | Can you pass me the salt and {pepper}?
+expensive | teuer | £60 for a T-shirt? That's too {expensive}.
+cheap | billig, preiswert | This bike is very {cheap}.
+goods | Waren, Güter | The ship takes {goods} to France.
+(to) hide | (sich) verstecken | My little sister often {hides} under her bed. | Vergangenheit: hid
+check | Überprüfung, Kontrolle | Let's do a quick {check} of your homework.
+(to) check | (über)prüfen, kontrollieren | {Check} your answers with a partner.
+subtitle | Untertitel | I watch English films with {subtitles}.
+author | Autor/in | Who is the {author} of this book?
+paper | Papier | I need glue and some {paper} for our poster.
+word order | Wortstellung | Look at the {word order} in the sentence.
+sub-clause | Nebensatz | "Because I'm tired" is a {sub-clause}.
+(to) prepare sth. | etwas vorbereiten | I have to {prepare} my talk.
+character | Figur, Person (in Roman, Film, Theaterstück usw.) | Who is your favourite {character} in the story?
+likes and dislikes | Vorlieben und Abneigungen | Tell me about your {likes and dislikes}.
+keyword | Schlüsselwort | Write down the {keywords} from the text.
+letter | Buchstabe | "Cat" has three {letters}.
+through | durch | I can't see {through} the window – it's too dark.
+(to) copy | kopieren, abschreiben | Don't {copy} your partner's homework!
+phrase | Ausdruck, (Rede-)Wendung | Learn the new {phrases}.
+easy | leicht, einfach | Her talk was {easy} to understand.
+(to) get off (the bus / boat) | (aus dem Bus/Boot) aussteigen | {Get off} the bus at Green Road. | Vergangenheit: got off
+(to) get | gelangen, (hin)kommen | Excuse me, how do I {get} to the zoo, please? | Vergangenheit: got
+@Unit 5 | The pepper smugglers – a play
+play | Theaterstück | Our class is doing a {play}.
+scene | Szene | Let's act out the first {scene}.
+farmer | Bauer/Bäuerin, Landwirt/in | The {farmer} has lots of cows.
+rich | reich | The man is very {rich}. He has three cars.
+soon | bald | It's my birthday {soon}. Can I have a party?
+dress | Kleid | She wears a red {dress}.
+Good luck! | Viel Glück! | You have a test today? {Good luck}!
+(to) hold | halten | Can you {hold} my bag, please? | Vergangenheit: held
+no one (or: nobody) | niemand | {No one} forgot my birthday.
+light | Licht | It's dark. Can you turn on a {light}, please?
+cart | Karren | The farmer puts the vegetables on his {cart}.
+like that | so (auf diese Weise) | Don't do it {like that}. Look, do it like I'm doing.
+dangerous | gefährlich | This animal is {dangerous} and can bite.
+sword | Schwert | The pirate has a {sword}.
+Goodbye. | Auf Wiedersehen. | {Goodbye}, Miss Bell!
+market | Markt | We buy vegetables at the {market}.
+(to) point sth. at sb. | etwas auf jn. richten | She {pointed} her camera at him.
+prison | Gefängnis | The thief went to {prison}.
+(to) fall | fallen, stürzen; hinfallen | Don't {fall} off your bike! | Vergangenheit: fell
+(to) sneeze | niesen | I always {sneeze} when I see a cat.
