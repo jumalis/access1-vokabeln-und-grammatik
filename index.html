@@ -94,6 +94,7 @@ textarea{width:100%;min-height:90px;border-radius:12px;border:1px solid var(--li
 </style>
 <section id="home" class="view on">
   <div class="top"><h1>Access 1 · Vokabeln und Grammatik</h1><small>Vokabeln Here we go bis Unit 5 · Grammatik nach dem Grammar File</small></div>
+  <div class="box plan" id="planBox" style="margin:0 0 14px"></div>
   <div class="tabs" role="tablist"><button role="tab" id="tabV" aria-selected="true">Vokabeln</button><button role="tab" id="tabG" aria-selected="false">Grammatik</button></div>
 
   <div id="paneV">
@@ -107,7 +108,6 @@ textarea{width:100%;min-height:90px;border-radius:12px;border:1px solid var(--li
       <button id="bTest">Probe-Klassenarbeit<small>Wörter, Grammatik und Sätze – mit Note</small></button>
     </div>
   </div>
-  <div class="box plan" id="planBox"></div>
   <h2>Welche Vokabeln?</h2>
   <div class="units" id="units"></div>
   <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button id="bAll">Alles auswählen</button><button id="bNone">Nichts auswählen</button><button id="bList">Wortliste ansehen</button></div>
@@ -362,12 +362,13 @@ function renderPlan(P){const box=$('#planBox'),nt=dayGet('nw'),rv=dayGet('rv');
       gram=`<h3 style="font-size:18px;margin-top:6px">Grammatik</h3>
       <div class="goal"><span>Heute <b>${Math.min(gd,gg)}</b> von ${gg} Aufgaben · <b>${sits}</b> von ${et.length} Themen sitzen</span><div class="pbar"><i style="width:${Math.min(100,Math.round(gd/gg*100))}%"></i></div>${gd>=gg?'<span class="done-badge">Geschafft!</span>':''}</div>
       <div style="display:flex;flex-wrap:wrap;gap:6px">${et.map(id=>{const sc=gScore(id),ok=gSits(id);return `<span class="chip" style="padding:4px 10px;border-radius:99px;font-size:14px;background:${ok?'#e3f4ea':sc==null?'var(--blue2)':'#fdecec'};color:${ok?'var(--green)':sc==null?'var(--mut)':'var(--red)'}">${ok?'✓ ':''}${esc(G.T[id].name)}${sc==null?' · neu':ok?'':' · '+Math.round(sc*100)+' %'}</span>`}).join('')}</div>
-      <div><button class="pri" id="bGramExam">Grammatik für die Arbeit üben</button></div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="pri" id="bGramExam">Grammatik für die Arbeit üben</button></div>
       <div class="note2">Ein Thema sitzt, wenn mindestens 8 der letzten 10 Aufgaben richtig waren (mindestens 6 Aufgaben).</div>`}
     box.innerHTML=`<h3>${examName()} am ${dNice(ST.exam.date)} · ${esc(units)}</h3>
       <h3 style="font-size:18px;margin-top:6px">Vokabeln</h3>
       <div class="goal"><span><b>${seen}</b> von ${ex.length} Wörtern schon gelernt · <b>${got}</b> sitzen</span><div class="pbar"><i style="width:${ex.length?Math.round(seen/ex.length*100):0}%"></i></div></div>
       <div>${today()===ST.exam.date?`Heute ist der ${examName()} – nur noch wiederholen. Viel Glück!`:left?`Noch <b>${left}</b> neue Wörter, verteilt auf ${days} ${days===1?'Tag':'Tage'}: heute noch <b>${todayLeft}</b> neue${P.due.length?` und <b>${P.due.length}</b> Wiederholungen`:''}.`:`Alle Wörter sind einmal gelernt. ${P.due.length?`Heute noch <b>${P.due.length}</b> Wiederholungen.`:'<span class="done-badge">Für heute alles erledigt.</span>'} Tipp: ${ST.exam.type==='vt'?'Probe-Vokabeltest':'Probe-Klassenarbeit'} schreiben!`}</div>
+      ${P.due.length||P.neu.length?'<div><button class="pri" id="bLearnPlan">Vokabeln lernen</button></div>':''}
       <div class="note2">Jedes gelernte Wort kommt spätestens am Tag davor noch einmal dran. Danach gilt wieder das Tagesziel von ${ST.daily} neuen Wörtern.</div>${gram}
       <div style="display:flex;gap:8px;flex-wrap:wrap"><button id="bExamEdit">Plan ändern</button><button class="ghost" id="bExamDel">Plan löschen</button></div>`;return}
   const goal=ST.daily,done=nt>=goal&&!P.due.length;
@@ -652,7 +653,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('button,[data-uni
   if(t.dataset.unwtile!=null){const c=Q.cur;if(Q.phase!=='ask')return;c.built=c.built.filter(k=>k!==+t.dataset.unwtile);renderWTiles();return}
   switch(t.id){
   case'tabV':case'tabG':{const g=t.id==='tabG';$('#tabV').setAttribute('aria-selected',!g);$('#tabG').setAttribute('aria-selected',g);$('#paneV').hidden=g;$('#paneG').hidden=!g;ST.tab=g?'g':'v';save();return}
-  case'bLearn':return learn();case'bTrain':return train();
+  case'bLearn':case'bLearnPlan':return learn();case'bTrain':return train();
   case'bSent':return startS();case'bTest':return startTest();case'bTNext':return tNext();
   case'bTUndo':{const c=TQ.items[TQ.i];c.built.pop();renderTT();return}
   case'bTHome':show('home');renderHome();return;
