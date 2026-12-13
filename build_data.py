@@ -1,33 +1,42 @@
-import json, re, sys
+"""Erzeugt vocab.json aus vocab.txt (Wörter) und saetze.txt (zusätzliche Beispielsätze)."""
+import json
+from collections import Counter
 
-src = open('vocab.txt', encoding='utf-8').read().splitlines()
-unit, part = None, None
-items, problems = [], []
-for ln, line in enumerate(src, 1):
-    line = line.strip()
-    if not line or line.startswith('#'):
-        continue
-    if line.startswith('@'):
-        h = line[1:].strip()
-        if '|' in h:
-            unit, part = [x.strip() for x in h.split('|', 1)]
-        else:
-            unit, part = 'Here we go', h
-        continue
-    f = [x.strip() for x in line.split(' | ')]
-    if len(f) not in (3, 4):
-        problems.append((ln, 'fields', line)); continue
-    en, de, ex = f[:3]
-    note = f[3] if len(f) == 4 else ''
-    if ex.count('{') != 1 or ex.count('}') != 1:
-        problems.append((ln, 'braces', line))
-    items.append({'id': len(items), 'u': unit, 'p': part, 'en': en, 'de': de, 'ex': ex, 'n': note})
+def load_vocab(path='vocab.txt'):
+    unit = part = None
+    items, problems = [], []
+    for ln, line in enumerate(open(path, encoding='utf-8').read().splitlines(), 1):
+        line = line.strip()
+        if not line or line.startswith('#'):
+            continue
+        if line.startswith('@'):
+            h = line[1:].strip()
+            unit, part = ([x.strip() for x in h.split('|', 1)] if '|' in h else ('Here we go', h))
+            continue
+        f = [x.strip() for x in line.split(' | ')]
+        if len(f) not in (3, 4):
+            problems.append((ln, 'Feldanzahl', line)); continue
+        items.append({'u': unit, 'p': part, 'en': f[0], 'de': f[1], 'ex': [f[2]], 'n': f[3] if len(f) == 4 else ''})
+    return items, problems
 
+def add_sentences(items, problems, path='saetze.txt'):
+    lines = [l for l in open(path, encoding='utf-8').read().splitlines() if l.strip() and not l.startswith('#')]
+    if len(lines) != len(items):
+        problems.append((0, 'saetze.txt hat %d Zeilen, vocab.txt %d Einträge' % (len(lines), len(items))))
+    for it, l in zip(items, lines):
+        en, rest = l.split(' || ', 1)
+        if en.strip() != it['en']:
+            problems.append((0, 'Reihenfolge', en + ' ≠ ' + it['en'])); break
+        it['ex'] += [x.strip() for x in rest.split(' | ') if x.strip()]
+
+items, problems = load_vocab()
+add_sentences(items, problems)
+for it in items:
+    for s in it['ex']:
+        if s.count('{') != 1 or s.count('}') != 1:
+            problems.append((0, 'Klammern', it['en'] + ': ' + s))
 for p in problems:
     print('PROBLEM', p)
-from collections import Counter
-print(len(items), 'items')
+print(len(items), 'Wörter,', sum(len(i['ex']) for i in items), 'Sätze')
 print(Counter(i['u'] for i in items))
-dups = [k for k, v in Counter(i['en'] for i in items).items() if v > 1]
-print('duplicate EN:', dups)
 json.dump(items, open('vocab.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))

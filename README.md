@@ -1,42 +1,52 @@
-# Access 1 – Vokabeltrainer
+# Access 1 – Englisch üben
 
-Vokabeltrainer für die Vokabeln aus *Access 1* (Englisch, 5. Klasse, „Here we go“ bis Unit 5), ähnlich wie Anki oder Quizlet.
+Vokabel- und Grammatiktrainer für *Access 1* (Englisch, 5. Klasse), ähnlich wie Anki oder Quizlet. Läuft im Browser, gemacht fürs iPad.
 
-## Funktionen
+## Vokabeln
 
-- **Gemischte Abfrage:** Deutsch → Englisch schreiben, Lückensatz, Englisch → Deutsch schreiben, Karteikarte umdrehen
-- **Strenge Rechtschreibprüfung:** jeder Buchstabe zählt; Groß-/Kleinschreibung, Satzzeichen, „a/an“ und „(to)“ werden ignoriert
-- **Fehler abschreiben:** Bei einem Fehler werden die falschen Buchstaben markiert, das Wort muss einmal richtig abgeschrieben werden
-- **Lernkartei:** 5 Fächer, Wiederholung nach 1, 2, 4, 8 und 16 Tagen
-- **Auswahl:** einzelne Units oder Teile (z. B. Unit 2, Part A) zur Testvorbereitung
-- **Vorlesen:** englische Aussprache (britisch) per Lautsprecher-Knopf
-- Der Lernstand wird im Browser gespeichert (localStorage, pro Gerät)
+- 944 Wörter von „Here we go“ bis Unit 5, jedes mit **5 Beispielsätzen**. Bei jeder Abfrage wird ein anderer Satz gewählt, damit man sich nicht den Satz statt des Wortes merkt.
+- **9 Abfragearten**, die pro Wort abwechseln (die zwei zuletzt benutzten werden ausgelassen):
+  Deutsch → Englisch schreiben · Lückensatz schreiben · Hören und schreiben (Diktat) · Englisch → Deutsch schreiben · Buchstabensalat · Multiple Choice (englisches Wort / deutsche Bedeutung / Lückensatz) · Karteikarte (beide Richtungen)
+- **Strenge Rechtschreibprüfung:** jeder Buchstabe zählt; Groß-/Kleinschreibung, Satzzeichen, „a/an“ und „(to)“ werden ignoriert. Bei Fehlern werden die falschen Buchstaben markiert, und das Wort muss einmal richtig abgeschrieben werden.
+- **Lernkartei mit 5 Fächern** (Wiederholung nach 1, 2, 4, 8, 16 Tagen). Leichte Abfragearten (Auswahl, Karteikarte, Buchstabensalat) bringen ein Wort höchstens bis Fach 2 – weiter kommt es nur, wenn es richtig **geschrieben** wurde.
+
+## Grammatik
+
+22 Themen nach dem Grammar File (GF 1–17), z. B. be, there is/are, can, simple present, s-Genitiv, Häufigkeitsadverbien, simple past, Plural, present progressive, Wortstellung. Jede Aufgabe wird aus Vorlagen neu zusammengesetzt; Aufgabenformen: Lücke schreiben, Auswahl, „Welcher Satz ist richtig?“, Satz umformen, Wörter sortieren. Bei Grammatik zählen Apostrophe (Abby's ≠ Abbys).
+
+## Speichern
+
+Der Lernstand liegt **auf dem Gerät** (localStorage), nicht auf GitHub.
+
+- Die App auf dem iPad über **Safari → Teilen → Zum Home-Bildschirm** installieren und immer über dieses Symbol öffnen. Die Home-Bildschirm-App hat einen eigenen Speicher, getrennt von Safari, und wird nicht automatisch gelöscht.
+- Unter *Einstellungen und Sicherung* gibt es einen **Sicherungscode** zum Kopieren und Wiederherstellen (z. B. für ein neues Gerät).
 
 ## Dateien
 
 | Datei | Inhalt |
 |---|---|
-| `index.html` | die App (eine Seite, ohne Abhängigkeiten außer Google Fonts) |
-| `vocab.json` | Vokabeldaten, wird von `index.html` geladen |
-| `vocab.txt` | Quelle der Vokabeln, gut lesbar und bearbeitbar |
-| `build_data.py` | erzeugt `vocab.json` aus `vocab.txt` |
-
-## Lokal starten
-
-`index.html` lädt `vocab.json` per `fetch`, deshalb über einen kleinen Webserver öffnen (nicht per Doppelklick):
-
-```sh
-python3 -m http.server 8000
-# dann http://localhost:8000 öffnen
-```
+| `index.html` | die App |
+| `grammar.js` | Grammatik-Aufgaben (Vorlagen und Regeln) |
+| `vocab.txt` | Wörter: `Englisch \| Deutsch \| Beispielsatz mit {Wort} \| Hinweis`; Abschnitte `@Unit 2 \| Part A` |
+| `saetze.txt` | je 4 weitere Beispielsätze pro Wort, gleiche Reihenfolge wie `vocab.txt` |
+| `build_data.py` | prüft beide Dateien und erzeugt `vocab.json` |
+| `vocab.json` | erzeugte Daten, wird von der App geladen |
+| `manifest.webmanifest`, `sw.js`, `*.png` | Home-Bildschirm-App und Offline-Nutzung |
 
 ## Vokabeln korrigieren
 
-1. In `vocab.txt` die Zeile ändern. Format: `Englisch | Deutsch | Beispielsatz mit {Wort} | Hinweis (optional)`; Abschnitte beginnen mit `@Unit 2 | Part A`.
-2. `python3 build_data.py` ausführen – das prüft die Datei und schreibt `vocab.json` neu.
+1. Zeile in `vocab.txt` bzw. `saetze.txt` ändern.
+2. `python3 build_data.py` ausführen (meldet Fehler, schreibt `vocab.json` neu).
+3. Commit und Push – GitHub Pages aktualisiert die App nach ca. einer Minute.
 
 Hinweis: Der Lernstand hängt an Englisch + Deutsch eines Eintrags. Wird ein Eintrag geändert, startet dieses Wort wieder als „neu“.
 
+## Lokal starten
+
+```sh
+python3 -m http.server 8000   # dann http://localhost:8000 öffnen
+```
+
 ## Hinweis zum Inhalt
 
-Die Wortliste stammt aus dem Schulbuch *Access 1* (Cornelsen) und ist nur für den privaten Gebrauch gedacht. Die Beispielsätze sind größtenteils selbst geschrieben.
+Die Wortliste und die Grammatikthemen stammen aus dem Schulbuch *Access 1* (Cornelsen) und sind für den privaten Lerngebrauch gedacht. Die Beispielsätze und Aufgaben sind größtenteils selbst geschrieben.

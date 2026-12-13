@@ -1,0 +1,945 @@
+# Zusätzliche Beispielsätze: Englisch || Satz | Satz | Satz | Satz  ({} = Wort für die Lücke). Reihenfolge wie vocab.txt.
+Here we go. || Are you ready? {Here we go}! | {Here we go}! Let's open our books. | The bus is here. {Here we go}! | Sit down, everybody. {Here we go}!
+Hello. || {Hello}, Miss Bell! | Jake says "{Hello}" to his new teacher. | {Hello}, Grandma! How are you? | Say "{Hello}" to our new classmate.
+I'm a seal. (= I am a seal.) || I'm a {seal}. My name is Silky. | I'm a {seal}. I can swim very fast. | I'm a {seal}, and I like fish. | Look at me – I'm a {seal}!
+a seal || Silky is a {seal}. | Look! There's a {seal} on the rock. | A {seal} can swim very well. | Is that a dog or a {seal}?
+My name is Silky. || Hello, {my name is} Ava. | {My name is} Jake. What's your name? | Hi, {my name is} Sam. I'm eleven. | {My name is} Maya and I'm from Plymouth.
+I'm two years old. || My dog is three {years old}. | I'm eleven {years old}. | My sister is five {years old}. | Our cat is ten {years old}.
+one || I have {one} sister. | There's only {one} apple. | My dog has {one} black ear. | I have {one} pencil in my bag.
+two || I have {two} hands. | There are {two} boats on the river. | My brother is {two} years old. | Silky is {two} years old.
+three || I have {three} pens. | There are {three} cats in the garden. | My little brother is {three}. | I can see {three} birds.
+four || A cat has {four} legs. | There are {four} chairs in the kitchen. | I have {four} cousins. | My sister is {four} years old.
+five || There are {five} books on my desk. | I get up at {five} o'clock on Saturdays. | We have {five} lessons today. | My dog is {five} years old.
+six || There are {six} girls in the boat. | I have {six} pencils. | My cousin is {six} years old. | An ant has {six} legs.
+seven || I have {seven} T-shirts. | My sister is {seven} years old. | We eat at {seven} o'clock. | There are {seven} boys in the park.
+eight || There are {eight} chairs in the room. | School starts at {eight} o'clock. | My cousin is {eight}. | I have {eight} rubbers.
+nine || I go to bed at {nine} o'clock. | There are {nine} pens on the desk. | My brother is {nine}. | I can see {nine} seals.
+ten || I have {ten} fingers. | My dog is {ten} years old. | There are {ten} boats in the harbour. | Come at {ten} o'clock.
+eleven || Kinan is {eleven} years old. | I'm {eleven}. What about you? | There are {eleven} girls in my class. | We have lunch at {eleven}.
+twelve || My sister is {twelve} years old. | There are {twelve} eggs in the box. | We have lunch at {twelve} o'clock. | I have {twelve} pencils.
+thirteen || There are {thirteen} boys in my class. | My brother is {thirteen}. | I have {thirteen} comics. | Jake's sister is {thirteen} years old.
+fourteen || My cousin is {fourteen} years old. | There are {fourteen} girls in my class. | Jack is {fourteen}. | I have {fourteen} books.
+I'm from Plymouth. || I'm {from} Germany. | Silky is {from} Plymouth. | Are you {from} England? | Ava is {from} Plymouth.
+in England || London is {in England}. | Silky lives {in England}. | Jake goes to school {in England}. | Is Plymouth {in England}? – Yes, it is.
+What about you? || My name is Ava. {What about you}? | I like pizza. {What about you}? | I'm from Plymouth. {What about you}? | I have two cats. {What about you}?
+what? || {What} is your name? | {What} is in your bag? | {What} time is it? | {What} do you like?
+Silky's questions || Ask your partner the {questions}. | I can answer all the {questions}. | Here are three {questions} for you. | Silky has lots of {questions}.
+What's your name? || Hi, I'm Jake. {What's your name}? | {What's your name}? – I'm Maya. | {What's your name}? – My name is Sam. | Hello! I'm new here. {What's your name}?
+your || Is that {your} cat? | What's {your} name? | Where is {your} school bag? | Is this {your} pencil?
+Are you ...? || {Are you} from England? | {Are you} eleven? | {Are you} a seal? | {Are you} Jake's sister?
+boy || The {boy} in the photo is Jake. | Is your friend a {boy} or a girl? | Sam is a nice {boy}. | There's a {boy} in the boat.
+or || Is it a boy {or} a girl? | Do you like cats {or} dogs? | Is it red {or} blue? | Are you ten {or} eleven?
+girl || Maya is a nice {girl}. | The {girl} in the photo is my sister. | Is your friend a boy or a {girl}? | There's a {girl} on the tower.
+How old are you? || {How old are you}, Jake? | {How old are you}? – I'm ten. | Hi, I'm Ava. {How old are you}? | {How old are you}? – I'm twelve years old.
+Where are you from? || {Where are you from}, Silky? – I'm from Plymouth. | Hi! {Where are you from}? | {Where are you from}? – I'm from Hanover. | {Where are you from}? Are you from England?
+where? || {Where} is the castle? | {Where} are you from? | {Where} is my cat? | {Where} is the big wheel?
+Meet your classmates. || Come and {meet} my friends. | {Meet} my sister Lily. | I want to {meet} your dog! | {Meet} Silky, the seal from Plymouth.
+classmate || Ava is my {classmate}. | My {classmate} is from London. | I sit next to my {classmate}. | Say hello to your new {classmate}.
+card (to) || This {card} is for you. | Here's a birthday {card} for you. | Write a {card} to your friend. | I have a nice {card} from Grandpa.
+and || Jake {and} Ava are friends. | I like red {and} blue. | I have a pen {and} a pencil. | My mum {and} dad are at home.
+I like ... || {I like} my cat. | {I like} the colour blue. | {I like} Plymouth. | {I like} football.
+the || {The} cat is black. | Look at {the} boat! | {The} castle is big. | Where is {the} pencil?
+colour || What's your favourite {colour}? | Blue is a nice {colour}. | What {colour} is your bag? | I like the {colour} red.
+red || My bag is {red}. | The bus is {red}. | I like {red} apples. | Her T-shirt is {red}.
+tip || Can you give me a {tip}? | Thanks for the {tip}! | Here's a good {tip}: read the text twice. | My teacher has a {tip} for me.
+Let's go to England. || {Let's} play football! | {Let's} go to the park. | {Let's} go home now. | {Let's} visit Silky.
+to || I go {to} the park. | Let's go {to} England! | Come {to} my party! | We go {to} the beach on Sunday.
+(to) go || We {go} to the park. | Let's {go} home. | I {go} to bed at nine. | Can we {go} to the beach?
+(to) come || {Come} here, please! | Can you {come} to my house? | {Come} and see my new bike! | My friends {come} to my party.
+(to) see || Can you {see} the castle? | I {see} my friends at school. | Come and {see} my cat. | I can't {see} the board.
+hometown || My {hometown} is Hanover. | What's your {hometown}? | I love my {hometown}. | Plymouth is Silky's {hometown}.
+town || Plymouth is a big {town}. | There's a castle in our {town}. | My grandma lives in a small {town}. | Welcome to our {town}!
+Welcome to Plymouth. || {Welcome} to our school! | {Welcome} to my house! | {Welcome} to England! | {Welcome} to the class, Maya!
+Silky's tour of Plymouth || Our {tour} starts at the castle. | The {tour} of the school is fun. | Come on a {tour} with me! | The {tour} is two hours long.
+river || The {river} is long. | We swim in the {river}. | There are ducks on the {river}. | Plymouth has a big {river}.
+castle || Let's visit the {castle}. | There's a {castle} on the hill. | The {castle} is very old. | I can see the {castle} from my window.
+(swimming) pool || There's a {pool} at our school. | Let's go to the swimming {pool}. | The {pool} is cold! | I swim in the {pool} on Mondays.
+tower || I can see the town from the {tower}. | The {tower} is very tall. | There's a clock on the {tower}. | Let's go up the {tower}!
+hill || Let's walk up the {hill}. | My house is on a {hill}. | The {hill} is green. | I can see the sea from the {hill}.
+boat || The {boat} is red. | I can see a {boat} on the river. | My uncle has a {boat}. | Let's go on the {boat}!
+sea || Silky lives in the {sea}. | The {sea} is blue. | I can see the {sea} from my window. | Plymouth is by the {sea}.
+big wheel || The {big wheel} is in Plymouth. | Let's go on the {big wheel}! | The {big wheel} is very high. | Can you see the {big wheel}?
+big || My school is very {big}. | The castle is {big}. | I have a {big} dog. | A whale is very {big}.
+can || I {can} sing. | {Can} you swim? | Silky {can} swim fast. | We {can} see the sea.
+on the map || Plymouth is {on the map}. | Can you find the castle {on the map}? | Look {on the map}! | Where's the river {on the map}?
+Silky's song || I like this {song}! | Let's sing a {song}. | What's your favourite {song}? | The {song} is about the sea.
+Is it Monday? || {Is it} Friday? – Yes! | {Is it} your birthday today? | {Is it} a cat or a dog? | {Is it} cold today?
+Monday || {Monday} is the first day of the week. | I have English on {Monday}. | On {Monday} I go swimming. | See you on {Monday}!
+Tuesday || I have maths on {Tuesday}. | {Tuesday} is after Monday. | See you on {Tuesday}! | On {Tuesday} we go to the library.
+Wednesday || On {Wednesday} I have PE. | Today is {Wednesday}. | See you on {Wednesday}. | {Wednesday} is after Tuesday.
+Thursday || On {Thursday} I go to the pool. | {Thursday} is after Wednesday. | See you on {Thursday}! | Today is {Thursday}.
+Friday || I love {Friday}! | On {Friday} we have art. | See you on {Friday}. | Is it {Friday} today?
+Saturday || On {Saturday} I play football. | {Saturday} is my favourite day. | Let's go to the beach on {Saturday}. | There's no school on {Saturday}.
+Sunday || {Sunday} is a quiet day. | On {Sunday} I sleep long. | See you on {Sunday}! | There's no school on {Sunday}.
+every day / colour / boat || I go to school {every} day. | I like {every} colour. | {Every} boat on the river is red. | I feed my cat {every} morning.
+great || Your photo is {great}! | Plymouth is a {great} town. | That's a {great} idea! | The film is {great}.
+at || We are {at} school. | Meet me {at} the castle. | I'm {at} Grandma's house. | Silky is {at} the harbour.
+near || The castle is {near} the river. | I live {near} the sea. | Is there a pool {near} your school? | My school is {near} my house.
+on Monday / Tuesday / ... || {On} Monday I have maths. | We play football {on} Saturday. | {On} Friday we go to the pool. | See you {on} Tuesday!
+she's ... (= she is) || This is my sister. {She's} nine. | Look at Maya. {She's} in the boat. | {She's} my best friend. | {She's} from Plymouth.
+photo || Look at my {photo}! | This is a {photo} of my cat. | Can I take a {photo}? | I like this {photo} of the sea.
+Look, ... || {Look}, there's Silky! | {Look}, the big wheel! | {Look}, a seal! | {Look}, it's my teacher.
+it's ... (= it is) || Look at my cat. {It's} black. | {It's} Monday today. | {It's} my birthday! | Look at the castle. {It's} old.
+here || Come {here}, please! | I'm {here}, Mum! | Silky lives {here}. | Put your bag {here}.
+Yes, that's right. || You're eleven? – Yes, that's {right}. | Is your name Jake? – Yes, that's {right}. | Seals can swim? – Yes, that's {right}. | Is the river blue? – Yes, that's {right}.
+No, that's wrong. || Is Silky a dog? – No, that's {wrong}. | Two and two is five? – No, that's {wrong}. | Is London in Germany? – No, that's {wrong}. | Is the sea green? – No, that's {wrong}.
+rhyme || "Boat" and "coat" are a {rhyme}. | Can you find a {rhyme} for "cat"? | We learn a {rhyme} in English. | Say the {rhyme} with me.
+There are ... || {There are} three cats in the garden. | {There are} lots of boats on the river. | {There are} two towers. | {There are} ten pencils in my bag.
+There's ... || {There's} a cat on the chair. | {There's} a boat on the river. | {There's} a castle in Plymouth. | {There's} a seal on the rock!
+lots of ... || There are {lots of} boats in Plymouth. | I have {lots of} friends. | Silky eats {lots of} fish. | There are {lots of} birds in the tree.
+animal || A seal is a sea {animal}. | What's your favourite {animal}? | The elephant is a big {animal}. | I love every {animal}.
+Follow me. || {Follow} me to the castle! | {Follow} me, everybody! | Please {follow} me to the classroom. | {Follow} me, Silky!
+me || Can you help {me}? | Give {me} the ball, please. | Look at {me}! | Come with {me}.
+my favourite animal || My {favourite} colour is blue. | Pizza is my {favourite} food. | Who is your {favourite} teacher? | My {favourite} day is Saturday.
+ant || There's an {ant} on my sandwich! | An {ant} has six legs. | The {ant} is black. | Look at the little {ant}.
+bear || A {bear} is big and strong. | Look at the {bear}! | I have a teddy {bear}. | The {bear} lives in the forest.
+bird || The {bird} is in the tree. | Look at the little {bird}! | A {bird} can sing. | I have a blue {bird}.
+butterfly || The {butterfly} is yellow. | Look at that {butterfly}! | A {butterfly} can fly. | I can see a {butterfly} in the garden.
+cat || The {cat} is black. | I have a {cat}. | My {cat} sleeps a lot. | Is your {cat} a boy or a girl?
+dog || I have a big {dog}. | My {dog} is brown. | The {dog} is in the garden. | Is that your {dog}?
+elephant || The {elephant} is grey. | Look at the {elephant}! | An {elephant} has big ears. | The {elephant} is at the zoo.
+frog || A {frog} can jump. | There's a {frog} in the pool! | The little {frog} is green. | Look at the {frog}!
+giraffe || The {giraffe} is very tall. | Look at the {giraffe}! | A {giraffe} is yellow and brown. | My favourite animal is the {giraffe}.
+guinea pig || My {guinea pig} is brown and white. | The {guinea pig} eats carrots. | I have a {guinea pig}. | Look at the little {guinea pig}!
+horse || The {horse} is brown. | My cousin has a {horse}. | A {horse} can run fast. | Look at the {horse}!
+lion || A {lion} is a big cat. | The {lion} is yellow. | Look at the {lion}! | I can hear the {lion}.
+monkey || The {monkey} is in the tree. | A {monkey} can climb. | Look at the funny {monkey}! | My favourite animal is the {monkey}.
+pig || The {pig} is on the farm. | A {pig} likes mud. | Look at the little {pig}! | My grandpa has a {pig}.
+rabbit || My {rabbit} is white. | The {rabbit} is in the garden. | I have a {rabbit}. | Look at the {rabbit}!
+rat || The {rat} is grey. | There's a {rat} in the garden! | My friend has a pet {rat}. | A {rat} is small.
+snake || The {snake} is long. | I don't like the {snake}. | Look at the {snake}! | A {snake} has no legs.
+whale || The {whale} is very big. | Look! A {whale}! | A {whale} is bigger than a seal. | The {whale} is blue.
+an elephant || There's {an} ant on the table. | I have {an} apple. | Silky is {an} animal. | {An} elephant is big.
+picture || Look at the {picture}! | This is a {picture} of my family. | I like your {picture}. | Draw a {picture} of your cat.
+strange || That's a {strange} name. | What a {strange} sound! | My cat is {strange} today. | This is a {strange} picture.
+yellow || The banana is {yellow}. | My T-shirt is {yellow}. | I have a {yellow} pencil. | The butterfly is {yellow}.
+blue || My bag is {blue}. | The sea is {blue}. | I like the colour {blue}. | Her eyes are {blue}.
+green || The tree is {green}. | I have a {green} bike. | The grass is {green}. | My pencil case is {green}.
+brown || My dog is {brown}. | The horse is {brown}. | I have {brown} shoes. | The table is {brown}.
+orange || My T-shirt is {orange}. | The fish is {orange}. | I have an {orange} bag. | {Orange} is my favourite colour.
+grey || The rat is {grey}. | The sky is {grey} today. | My cat is {grey}. | I have a {grey} pencil case.
+pink || My bag is {pink}. | The flower is {pink}. | I like {pink}. | Her bike is {pink}.
+purple || My pencil case is {purple}. | I like {purple} flowers. | Her T-shirt is {purple}. | {Purple} is my favourite colour.
+white || The cat is {white}. | My shoes are {white}. | The rabbit is {white}. | The boat is blue and {white}.
+black || My cat is {black}. | I have a {black} bag. | The board is {black}. | My shoes are {black}.
+ruler || Can I have your {ruler}? | My {ruler} is in my pencil case. | The {ruler} is 30 centimetres long. | I need a {ruler}.
+game || This {game} is fun! | What's your favourite {game}? | Let's play a {game} with a ball. | I win the {game}!
+with || I play {with} my dog. | Come {with} me! | I eat pizza {with} my family. | Ava is {with} Jake.
+leg || My {leg} hurts. | A seal has no {legs}. | A bird has two {legs}. | A spider has eight {legs}.
+without || I can't sing {without} music. | Don't go {without} me! | I drink tea {without} milk. | I can't play {without} my ball.
+now || I'm busy {now}. | Do your homework {now}! | It's time for lunch {now}. | Where is Silky {now}?
+time || It's {time} for school. | I have no {time}. | Is it {time} to go? | It's {time} for bed.
+for || This book is {for} you. | Here's a present {for} you. | Thanks {for} the card! | I have a tip {for} you.
+English || I like {English}. | Can you speak {English}? | My {English} teacher is nice. | We have {English} today.
+lesson || The {lesson} starts at eight. | My first {lesson} is maths. | The {lesson} is 45 minutes long. | I like the music {lesson}.
+our || {Our} teacher is nice. | This is {our} house. | {Our} dog is brown. | {Our} school is big.
+class || My {class} is very nice. | Our {class} has 28 students. | Jake is in my {class}. | Which {class} are you in?
+Mr Schwarz || Good morning, {Mr} Smith! | {Mr} Brown is our maths teacher. | Can you help me, {Mr} Black? | {Mr} Green is nice.
+Mrs Schwarz || {Mrs} Brown is my teacher. | Good morning, {Mrs} Smith! | {Mrs} Green lives near me. | Thank you, {Mrs} Black!
+teacher || My {teacher} is nice. | The {teacher} is in the classroom. | Ask your {teacher}! | My mum is a {teacher}.
+school || My {school} is big. | {School} starts at eight o'clock. | I like my {school}. | Where is your {school}?
+word || What's this {word} in English? | I don't know this {word}. | Learn a new {word} every day. | "Seal" is a new {word}.
+classroom || The {classroom} is big. | Our {classroom} has big windows. | Go into the {classroom}, please. | My {classroom} is upstairs.
+cupboard || The cups are in the {cupboard}. | Put your books in the {cupboard}. | The {cupboard} is brown. | Open the {cupboard}, please.
+desk || My {desk} is in my room. | Put your books on the {desk}. | There's a lamp on my {desk}. | Sit at your {desk}, please.
+thing || What's that {thing}? | I like this {thing}. | Put the {thing} on the table. | This {thing} is strange.
+rubber || I need a {rubber}. | My {rubber} is in my pencil case. | Where is my {rubber}? | Here's your {rubber}.
+pen || Can I have a {pen}, please? | My {pen} is red. | I write with a {pen}. | Where's my {pen}?
+board || Look at the {board}, please. | Write it on the {board}. | The {board} is green. | I can't see the {board}.
+chair || The {chair} is blue. | Sit on the {chair}. | There's a cat on the {chair}. | My {chair} is too small.
+clock || Look at the {clock}! | The {clock} says nine. | There's a {clock} in the kitchen. | Our {clock} is old.
+watch || My {watch} is black. | I can't find my {watch}. | Look at my new {watch}! | What time is it on your {watch}?
+door || Open the {door}, please. | Who's at the {door}? | The {door} is red. | Close the {door}!
+window || Open the {window}, please. | Look out of the {window}! | The {window} is big. | The cat sits in the {window}.
+This is ... || {This is} my sister Lily. | {This is} my school. | {This is} Silky. | {This is} my cat.
+school bag || My {school bag} is red. | Put your book in your {school bag}. | Where is my {school bag}? | My {school bag} is heavy.
+book || This {book} is great. | I read a {book}. | Open your {book}, please. | Where is my English {book}?
+exercise book || Open your {exercise book}. | My {exercise book} is blue. | Write it in your {exercise book}. | I have a new {exercise book}.
+pencil || Can I have your {pencil}? | My {pencil} is yellow. | I write with a {pencil}. | Where is my {pencil}?
+pencil case || My {pencil case} is green. | Put your pens in your {pencil case}. | Where is my {pencil case}? | I have a new {pencil case}.
+glue stick || My {glue stick} is in my bag. | I need a {glue stick}. | Here's a {glue stick} for you. | Where is my {glue stick}?
+glue || Where is the {glue}? | I need some {glue}. | Put {glue} on the paper. | The {glue} is on my desk.
+sharpener || Can I have your {sharpener}? | My {sharpener} is blue. | I need a {sharpener}. | Here's my {sharpener}.
+Let me show you ... || {Let me} show you my cat. | {Let me} show you the castle. | {Let me} show you my school. | {Let me} help you.
+(to) show || {Show} me your photos! | Can you {show} me the way? | {Show} me your bike! | I {show} my friends my room.
+Simon says ... || Simon {says}: stand up! | Simon {says}: open your book! | Simon {says}: touch your ears! | Simon {says}: sit down!
+(to) put || {Put} your bag on the chair. | {Put} the book on the desk. | {Put} your pen in your pencil case. | Where can I {put} my bike?
+(to) talk (to) || Can I {talk} to you? | {Talk} to your partner. | I {talk} to my cat. | Don't {talk} in class!
+(to) open || {Open} your books, please. | {Open} the door! | Can you {open} the box? | {Open} your eyes!
+(to) touch || {Touch} your nose! | Don't {touch} my bag! | Can I {touch} your dog? | {Touch} your ears!
+(to) give || {Give} me the ball, please. | Can you {give} me a pen? | {Give} Silky a fish. | I {give} my friend a card.
+fifteen || My sister is {fifteen}. | There are {fifteen} boys in my class. | I have {fifteen} pens. | The bus comes in {fifteen} minutes.
+sixteen || There are {sixteen} girls in my class. | My brother is {sixteen}. | I have {sixteen} books. | The tour is {sixteen} pounds.
+seventeen || My cousin is {seventeen}. | There are {seventeen} boats in the harbour. | Jack is {seventeen} years old. | I have {seventeen} comics.
+eighteen || My sister is {eighteen}. | There are {eighteen} chairs in the classroom. | I have {eighteen} pencils. | My brother is {eighteen} years old.
+nineteen || My cousin is {nineteen}. | There are {nineteen} students in the class. | I have {nineteen} pens. | My uncle is {nineteen}.
+twenty || I have {twenty} books. | My cousin is {twenty}. | There are {twenty} boats. | I can count to {twenty}.
+twenty-one || There are {twenty-one} students in my class. | My cousin is {twenty-one}. | I have {twenty-one} comics. | I can count to {twenty-one}.
+thirty || There are {thirty} children in the class. | My uncle is {thirty}. | I have {thirty} pens. | April has {thirty} days.
+forty || My mum is {forty}. | There are {forty} books on the shelf. | I can count to {forty}. | The bike is {forty} pounds.
+fifty || My grandpa is {fifty}. | There are {fifty} people in the pool. | I have {fifty} cards. | The ticket is {fifty} pounds.
+sixty || My grandma is {sixty}. | There are {sixty} seconds in a minute. | I have {sixty} stickers. | The tour is {sixty} minutes long.
+seventy || My grandma is {seventy}. | There are {seventy} boats in the harbour. | I can count to {seventy}. | My uncle has {seventy} books.
+eighty || My grandpa is {eighty}. | There are {eighty} students in our year. | I can count to {eighty}. | The tower is {eighty} metres high.
+ninety || My grandma is {ninety} years old. | I can count to {ninety}. | There are {ninety} birds on the beach. | The castle is {ninety} metres long.
+a hundred / one hundred || There are {a hundred} people at the party. | My grandma is {a hundred}! | I have {a hundred} stickers. | Count to {a hundred}!
+(to) count || Let's {count} to twenty! | {Count} the books, please. | My sister can {count} to ten. | {Count} the birds on the beach.
+them || I like my friends. I play with {them}. | Where are my shoes? I can't find {them}. | Look at the cats! Can you see {them}? | I have two dogs. I love {them}.
+telephone || The {telephone} is red. | Where is the {telephone}? | Can I use your {telephone}? | Answer the {telephone}, please!
+o || My phone number is {o} one seven seven. | The number is two {o} three. | Call me: {o} one five two. | My number starts with {o}.
+double || My number is {double} seven three. | Call me: o one {double} two. | The number is {double} five. | My room is number {double} one.
+See you. || {See you} on Monday! | Bye, Jake. {See you}! | {See you} at school! | {See you} tomorrow!
+the first day || {The first day} of the holidays is great. | I was nervous on {the first day}. | {The first day} at school is exciting. | On {the first day} we meet our teacher.
+at school || Jake is {at school} today. | We eat lunch {at school}. | I have lots of friends {at school}. | Are you {at school} on Saturday?
+kid || The {kids} play football. | My mum says I'm a good {kid}. | Lots of {kids} go to this school. | The {kids} are in the pool.
+her best friend || Maya is with {her best friend}. | Lily plays with {her best friend}. | Ava calls {her best friend}. | She visits {her best friend} on Sunday.
+they're ... (= they are) || Look at the seals. {They're} on the rock. | Jake and Sam? {They're} at school. | I like my shoes. {They're} new. | Where are your parents? – {They're} at home.
+flat || Our {flat} has three rooms. | My grandma lives in a small {flat}. | Is your {flat} near the school? | The {flat} is on the second floor.
+their first day || The students meet {their} teacher. | The twins love {their} new school. | Jake and Ava ride {their} bikes. | The kids eat {their} lunch.
+new || We have a {new} teacher. | Look at my {new} shoes! | Are you {new} here? | I need a {new} pencil.
+uniform || My school {uniform} is blue. | Do you wear a {uniform}? | I don't like my {uniform}. | Jake's {uniform} is black and white.
+nice || Your cat is very {nice}. | Have a {nice} day! | Our teacher is {nice}. | That's a {nice} photo.
+too || I like pizza {too}. | Ava is eleven, and Jake is eleven {too}. | Can I come {too}? | My sister has a cat {too}.
+(to) know || Do you {know} my sister? | I don't {know} his name. | I {know} a good café. | Do you {know} where the castle is?
+brother || My {brother} likes football. | I have one {brother}. | My little {brother} is five. | Is that your {brother}?
+sister || My {sister} is very nice. | I have one {sister}. | My little {sister} likes cats. | Is Lily your {sister}?
+student || I'm a {student} at Coombe Dean. | Every {student} has a uniform. | The new {student} is from Germany. | She's a good {student}.
+but || I like cats, {but} I don't like rats. | It's sunny, {but} it's cold. | I can swim, {but} I can't dance. | Jake is nice, {but} he's often late.
+he/she/it isn't ... (= he/she/it is not) || My dog {isn't} big. | Jake {isn't} at school today. | It {isn't} cold today. | She {isn't} my sister.
+his mum || Sam calls {his} mum. | Jake plays with {his} dog. | Justin and {his} dad go sailing. | Luca can't find {his} bag.
+mum || My {mum} is at work. | {Mum}, where are my shoes? | My {mum} makes great pizza. | I love my {mum}.
+mother || My {mother} is a doctor. | His {mother} is from Italy. | Ava's {mother} is nice. | My {mother} reads a lot.
+dad || My {dad} is at home. | {Dad}, can you help me? | My {dad} likes football. | Where's your {dad}?
+father || My {father} is a teacher. | Her {father} works in Plymouth. | My {father} is tall. | Jake's {father} is on a ship.
+navy || My uncle is in the {navy}. | The {navy} has big ships. | Jake's dad likes the {navy}. | There's a {navy} ship in the harbour.
+(to) look at || {Look at} the seal! | {Look at} me, please. | {Look at} the board. | {Look at} my new bike!
+dark || My room is {dark}. | It's {dark} in the cupboard. | My cat is {dark} brown. | It gets {dark} at five o'clock.
+Thank you. || {Thank you} for the present! | {Thank you}, Mum! | {Thank you} for your help. | Here's your pen. – {Thank you}.
+please || Sit down, {please}. | Can I have a drink, {please}? | Close the door, {please}. | {Please} help me.
+You're late. || Hurry up – you're {late}! | Sorry I'm {late}! | Don't be {late} for school. | The bus is {late} again.
+(to) wait (for) || I {wait} for the bus. | Please {wait} here. | Can you {wait} a minute? | We {wait} for our teacher.
+minute || Wait a {minute}, please! | The lesson starts in ten {minutes}. | I'm ready in a {minute}. | An hour has sixty {minutes}.
+What time is it? || Excuse me, {what time is it}? | {What time is it}? – It's eight o'clock. | Mum, {what time is it}? | {What time is it}? I'm hungry.
+profile || My {profile} is on page 20. | Read Jake's {profile}. | Write a {profile} of yourself. | This {profile} is about a seal.
+library || The {library} is near the school. | I read in the {library}. | Let's go to the {library}. | Our school has a big {library}.
+home || I go {home} at four o'clock. | Welcome {home}! | Are you at {home}? | My {home} is in Plymouth.
+before school / lessons || I feed my cat {before} school. | Wash your hands {before} lunch. | I read {before} bed. | Let's meet {before} lessons.
+you aren't ... (= you are not) || You {aren't} late. | You {aren't} in my class. | You {aren't} a baby! | You {aren't} from Plymouth.
+there || Look, Silky is {there}! | The castle is over {there}. | I go {there} every day. | Is Jake {there}?
+sad || I'm {sad} today. | The dog looks {sad}. | Don't be {sad}! | It's a {sad} story.
+Don't go. || {Don't} go now! | Please {don't} go. | {Don't} go into the water! | {Don't} go without me!
+Bye. || {Bye}, Mum! | {Bye}, Miss Bell! | Say {bye} to your friends. | {Bye} for now!
+Watch out! || {Watch out}! The dog bites! | {Watch out}, there's a bike! | {Watch out}, Silky! | {Watch out}, it's hot!
+(I'm) sorry. || I'm {sorry}, I don't know. | {Sorry}! That's my bag. | I'm {sorry} about your cat. | {Sorry}, can you say that again?
+So? || I'm late. – {So}? | Your shoes are dirty! – {So}? | I don't like pizza. – {So}? | It's raining. – {So}? Let's go out.
+Nice to meet you. || This is my mum. – {Nice to meet you}. | Hi, I'm Jake. – {Nice to meet you}! | {Nice to meet you}, Mrs Brown. | I'm Silky. – {Nice to meet you}!
+(to) hurry up || {Hurry up}, we're late! | Please {hurry up}! | {Hurry up}, the film starts now. | Can you {hurry up}?
+who? || {Who} is that? | {Who} is your teacher? | {Who} can help me? | {Who} likes pizza?
+friendly || My dog is {friendly}. | The people are very {friendly}. | Be {friendly} to the new student. | She's a {friendly} girl.
+shoe || Where is my other {shoe}? | My {shoes} are black. | Put on your {shoes}! | I need new {shoes}.
+trainer || My {trainers} are white. | Don't wear {trainers} at school. | I have new {trainers}. | Where are my {trainers}?
+(to) forget || Don't {forget} your pencil case! | I often {forget} my homework. | Don't {forget} me! | I never {forget} a birthday.
+(to) wear || I {wear} a uniform at school. | {Wear} a jacket – it's cold! | What do you {wear} at home? | I {wear} my blue T-shirt today.
+British || The {British} flag is red, white and blue. | I like {British} food. | Jake is {British}. | London is a {British} town.
+different || My two cats are very {different}. | German schools are {different}. | Your bag is {different} from my bag. | Let's try something {different}.
+(to) have || I {have} a dog. | Do you {have} a pen? | We {have} English today. | I {have} two sisters.
+I don't like green. || I {don't like} cold weather. | I {don't like} maths. | I {don't like} snakes. | I {don't like} rats.
+Have a go. || It's easy. {Have a go}! | Can I {have a go}? | {Have a go} on my bike! | Come on, {have a go}!
+language || What {language} do you speak? | French is a nice {language}. | I speak two {languages}. | English is my favourite {language}.
+form (of) || Fill in the {form}. | "Went" is a {form} of "go". | This is a {form} of the verb. | Write the right {form}.
+of || A cup {of} tea, please. | This is a photo {of} my family. | Look at this map {of} Plymouth. | I'm the winner {of} the game.
+long || The river is very {long}. | My hair is {long}. | A snake is {long}. | The film is two hours {long}.
+short || The lesson is {short}. | My pencil is {short}. | Her hair is {short}. | The way to school is {short}.
+people || There are lots of {people} in the park. | I like {people}. | Many {people} live in London. | {People} in England drink tea.
+silly || That's a {silly} idea. | My brother is {silly}. | What a {silly} dog! | Don't be {silly}, Jake.
+sentence || Read the {sentence}, please. | This {sentence} is long. | Finish the {sentence}. | Write one {sentence} about your cat.
+help || Thanks for your {help}. | Do you need {help}? | {Help}! I can't swim! | I can't do it without {help}.
+(to) help || I {help} my mum in the kitchen. | Can I {help} you? | Please {help} me with my homework. | My brother {helps} me.
+speaker || Who is the {speaker}? | The {speaker} is a teacher. | Listen to the first {speaker}. | The {speaker} talks about Plymouth.
+(to) speak || I {speak} German and English. | Please {speak} slowly. | Can I {speak} to Jake, please? | Silky can't {speak}.
+about me / you / ... || This story is {about} a seal. | Tell me {about} your school. | It's a book {about} animals. | Write {about} yourself.
+at 1 o'clock || School starts at eight {o'clock}. | I get up at seven {o'clock}. | It's ten {o'clock}. | Let's meet at four {o'clock}.
+appointment || I have a dentist {appointment}. | My {appointment} is on Monday. | Don't forget your {appointment}! | I'm late for my {appointment}.
+Miss Bell || Good morning, {Miss}! | {Miss} Bell is our teacher. | Can I go to the toilet, {Miss}? | Thank you, {Miss} Bell!
+Good morning. || {Good morning}, Mum! | {Good morning}, class! | {Good morning}! How are you? | Say {good morning} to Grandpa.
+so || I'm hungry, {so} I eat an apple. | It's raining, {so} we stay at home. | I'm tired, {so} I go to bed. | It's cold, {so} wear a jacket.
+(to) come in || {Come in}, please! | Can I {come in}? | Don't {come in}! | {Come in} and have a drink.
+(to) start || The film {starts} at six. | Let's {start}! | When does the lesson {start}? | We {start} with maths.
+ball || Throw the {ball}! | My {ball} is red. | Where is the {ball}? | The dog plays with the {ball}.
+(to) throw || {Throw} the ball to Jake! | Can you {throw} far? | Don't {throw} it! | I {throw} the ball to my dog.
+(to) ask || Can I {ask} you a question? | {Ask} your teacher. | {Ask} your partner his name. | I {ask} Mum for help.
+(to) catch || {Catch} the ball! | My dog can {catch} a ball. | I can't {catch} it! | Cats {catch} mice.
+(to) answer || Please {answer} the question. | I can {answer} that! | Who can {answer}? | {Answer} the phone, please!
+answer || What's the {answer}? | I know the {answer}! | Write your {answer} here. | Is that the right {answer}?
+about yourself || Write something about {yourself}. | Tell the class about {yourself}. | Can you draw {yourself}? | Look at {yourself} in the mirror.
+birthday || Happy {birthday}! | When is your {birthday}? | My {birthday} is in May. | I have a party on my {birthday}.
+September || My birthday is in {September}. | {September} comes after August. | We go back to school in {September}. | In {September} the days are shorter.
+(to) do || {Do} your homework! | What can I {do}? | I {do} sport on Saturdays. | What do you {do} after school?
+(to) live || I {live} in Hanover. | Where do you {live}? | Seals {live} in the sea. | My grandma {lives} in a flat.
+at 14 Dean Street || I live in Green {Street}. | The shop is in Dean {Street}. | Which {street} do you live in? | Our school is in Mill {Street}.
+then || First eat your lunch, {then} play. | Read the text. {Then} answer the questions. | I do my homework, and {then} I watch TV. | Open the door, {then} come in.
+again || Can you say that {again}? | Read the text {again}. | Let's play {again}! | Come {again} soon!
+timetable || Look at your {timetable}. | My {timetable} is on the wall. | What's on the {timetable} today? | Write your {timetable} in your book.
+quarter past ten || It's {quarter past} three. | School starts at {quarter past} eight. | The bus comes at {quarter past} seven. | It's {quarter past} six.
+half past ten || It's {half past} eight. | We eat at {half past} twelve. | The film starts at {half past} six. | I get up at {half past} seven.
+quarter to eleven || It's {quarter to} nine. | The bus is at {quarter to} eight. | Let's meet at {quarter to} four. | It's {quarter to} seven.
+(school) subject || What's your favourite {subject}? | Maths is a hard {subject}. | We have six {subjects} today. | Which {subject} do you like?
+art || {Art} is my favourite subject. | We draw in {art}. | I'm good at {art}. | We have {art} on Friday.
+design and technology || I like {design and technology}. | We have {design and technology} on Monday. | In {design and technology} we work with wood. | {Design and technology} is fun.
+French || I speak a little {French}. | {French} is a language. | We have {French} on Tuesday. | Can you speak {French}?
+geography || I like {geography}. | We learn about rivers in {geography}. | {Geography} is on Thursday. | My {geography} teacher is nice.
+history || I like {history}. | We learn about the past in {history}. | {History} is interesting. | We have {history} on Monday.
+ICT || We have {ICT} on Wednesday. | I like {ICT}. | In {ICT} we use the internet. | My {ICT} teacher is Mr Brown.
+maths || I like {maths}. | We have {maths} every day. | {Maths} is hard for me. | My {maths} book is blue.
+music || I love {music}. | We have {music} on Friday. | Let's listen to {music}. | My {music} teacher plays the piano.
+PE || I love {PE}! | We have {PE} in the gym. | Don't forget your {PE} kit. | We swim in {PE} today.
+religion || {Religion} is on Tuesday. | I like {religion}. | In {religion} we talk about lots of things. | Our {religion} teacher is nice.
+science || I like {science}. | We have {science} on Monday. | {Science} is interesting. | Our {science} room is big.
+hour || The film is two {hours} long. | I play for an {hour}. | Wait an {hour}, please. | I sleep nine {hours}.
+lunch || What's for {lunch}? | I have a sandwich for {lunch}. | Let's have {lunch} together. | {Lunch} is ready!
+break || I eat an apple in the {break}. | The {break} is at ten o'clock. | Let's play in the {break}. | The {break} is too short!
+(to) learn || I {learn} English at school. | We {learn} new words. | I want to {learn} French. | My dog can {learn} tricks.
+month || What {month} is it? | A year has twelve {months}. | My birthday is next {month}. | May is a nice {month}.
+January || It's cold in {January}. | My birthday is in {January}. | {January} has thirty-one days. | School starts again in {January}.
+February || {February} is a short month. | It's cold in {February}. | {February} comes after January. | We go skiing in {February}.
+March || My birthday is in {March}. | {March} comes after February. | It's windy in {March}. | Spring starts in {March}.
+April || My birthday is in {April}. | {April} has thirty days. | It rains a lot in {April}. | {April} comes after March.
+May || {May} comes after April. | In {May} the flowers are nice. | My sister's birthday is in {May}. | It's warm in {May}.
+June || My birthday is in {June}. | {June} comes after May. | School ends in {June}. | We go to the beach in {June}.
+July || It's hot in {July}. | My birthday is in {July}. | {July} comes after June. | The holidays start in {July}.
+August || It's hot in {August}. | We go on holiday in {August}. | {August} comes after July. | My birthday is in {August}.
+October || My birthday is in {October}. | {October} comes after September. | It's windy in {October}. | Halloween is in {October}.
+November || My birthday is in {November}. | It's cold in {November}. | {November} comes after October. | {November} has thirty days.
+December || My birthday is in {December}. | {December} is the last month. | It's cold in {December}. | We have holidays in {December}.
+first || Who is {first}? | My {first} lesson is English. | This is my {first} day here. | I'm {first} in the queue!
+second || Tuesday is the {second} day of the week. | I'm {second}! | My {second} lesson is maths. | This is my {second} ice cream.
+third || I'm {third} in the race. | Wednesday is the {third} day of the week. | My {third} lesson is art. | It's my {third} day here.
+fourth || Thursday is the {fourth} day of the week. | My {fourth} lesson is PE. | Jake is {fourth} in the race. | I live on the {fourth} floor.
+fifth || Friday is the {fifth} day of the week. | My {fifth} lesson is music. | She's {fifth} in the race. | It's my {fifth} birthday party.
+when? || {When} does school start? | {When} is the party? | {When} do you get up? | {When} can we go?
+(to) write || {Write} the word in your book. | I {write} a letter to Grandma. | Can you {write} your name? | {Write} three sentences.
+(to) find || I can't {find} my pen. | Can you {find} Silky? | {Find} the words in the text. | Help me {find} my cat!
+Are there any ...? || Are there {any} cats in the garden? | Are there {any} biscuits? | Are there {any} seals in the harbour? | Are there {any} questions?
+(to) spell || How do you {spell} "castle"? | {Spell} the word, please. | I can't {spell} it. | Can you {spell} "Plymouth"?
+(to) work || My dad {works} at home. | I {work} with my partner. | Where do you {work}? | My mum {works} in a shop.
+(to) read || I like to {read}. | {Read} the text, please. | Can you {read} this? | My dad {reads} the paper.
+(to) watch || I {watch} TV in the evening. | Let's {watch} a film. | {Watch} the birds! | We {watch} football on Saturday.
+(to) fall asleep || I {fall asleep} at nine o'clock. | Don't {fall asleep} in class! | My cat can {fall asleep} anywhere. | I can't {fall asleep}.
+place || This is a nice {place}. | My room is my favourite {place}. | Is this your {place}? | What a beautiful {place}!
+this place / break / subject || I like {this} book. | {This} break is too short. | {This} subject is fun. | Look at {this} photo.
+I don't know. || What's the answer? – I don't {know}. | I don't {know} his name. | Where is Silky? – I don't {know}. | I don't {know} what to do.
+(to) eat || I {eat} pizza on Fridays. | What do you {eat} for breakfast? | Seals {eat} fish. | Let's {eat} now!
+What colour ...? || {What colour} is your cat? | {What colour} are your shoes? | {What colour} is the sea? | {What colour} is your bike?
+canteen || The {canteen} is downstairs. | The food in the {canteen} is good. | Let's meet in the {canteen}. | The {canteen} is big.
+gym || The {gym} is big. | Let's go to the {gym}. | We play basketball in the {gym}. | The {gym} is next to the canteen.
+We're finished. || Are you {finished}? | I'm {finished} with my homework. | We're {finished} – can we go now? | Is Jake {finished}?
+back || I'm {back}! | Give me my pen {back}! | Come {back} here! | We're {back} at school.
+we can't ... || We {can't} find the castle. | I {can't} swim. | Silky {can't} fly. | We {can't} go out – it's raining.
+(to) win || I always {win}! | Who can {win} the game? | Our team can {win}! | I want to {win}.
+him || I like {him}. | Give the ball to {him}. | Look at Jake. I know {him}. | Can you help {him}?
+winner || Who is the {winner}? | You're the {winner}! | The {winner} gets a prize. | Jake is the {winner} today.
+everyday || School is an {everyday} thing. | These are {everyday} words. | My {everyday} life is busy. | Learn these {everyday} phrases.
+workbook || Open your {workbook}. | My {workbook} is in my bag. | Do the exercise in your {workbook}. | Where is your {workbook}?
+page || Open your book on {page} 20. | Look at {page} five. | Turn the {page}. | Read {page} ten, please.
+toilet || Can I go to the {toilet}? | The {toilet} is upstairs. | Where's the {toilet}? | The {toilet} is next to the kitchen.
+What's for homework? || Miss Bell, {what's for homework}? | {What's for homework}? – Page 10. | {What's for homework} today? | I don't know {what's for homework}.
+homework || I have lots of {homework}. | Where's your {homework}? | {Homework} is boring. | Do your {homework} after lunch.
+There aren't any ... || There {aren't} any biscuits. | There {aren't} any students in the gym. | There {aren't} any seals today. | There {aren't} any boats on the river.
+in German / English || What's "Katze" {in English}? | Say it {in English}, please. | What's "cat" {in German}? | Write it {in English}.
+chaos || The kitchen is {chaos}! | There's {chaos} in the classroom. | What {chaos}! | My school bag is {chaos}.
+corner shop || The {corner shop} sells sweets. | Let's go to the {corner shop}. | The {corner shop} is near my house. | I buy bread at the {corner shop}.
+master || My uncle is a chess {master}. | She's a judo {master}. | He's a {master} of kung fu. | Who is the {master} here?
+yoghurt || I like strawberry {yoghurt}. | Can I have a {yoghurt}? | There's {yoghurt} in the fridge. | I eat {yoghurt} with fruit.
+little || I have a {little} dog. | My {little} brother is three. | It's a {little} house. | Look at the {little} seal!
+always || I {always} eat breakfast. | My dog is {always} hungry. | Jake is {always} late. | I {always} do my homework.
+group (of) || Work in a {group}. | A {group} of girls is in the park. | Our {group} is very good. | We're a {group} of five.
+that group || Look at {that} boy! | {That} castle is old. | I like {that} song. | {That} group is very loud.
+(to) swim || Seals can {swim}. | Let's {swim} in the sea! | Can you {swim}? | I {swim} on Mondays.
+like boys || She runs {like} a horse. | You sing {like} a bird! | It looks {like} a seal. | He swims {like} a fish.
+swimmer || Silky is a great {swimmer}. | Are you a good {swimmer}? | The {swimmer} is very fast. | My brother is a fast {swimmer}.
+(to) be good at kung fu || I'm {good at} maths. | Silky is {good at} swimming. | Are you {good at} English? | My sister is {good at} art.
+feeling || I have a bad {feeling}. | What a nice {feeling}! | I have a strange {feeling}. | Sad is not a nice {feeling}.
+angry || Why are you {angry}? | Mum is {angry} with me. | Don't be {angry}! | The teacher is {angry}.
+happy || I'm {happy} today. | {Happy} birthday! | My dog is {happy}. | Are you {happy} at your school?
+surprised || Mum is {surprised}. | I'm very {surprised}! | Are you {surprised}? | Jake looks {surprised}.
+(to) act out || {Act out} the dialogue. | Let's {act out} the scene! | Can you {act out} this story? | We {act out} a play in English.
+the next picture / question || Read the {next} sentence. | What's the {next} question? | The {next} bus is at ten. | See you {next} week!
+man || Who's that {man}? | The {man} has a dog. | That {man} is my uncle. | The old {man} is nice.
+woman || Who's that {woman}? | The {woman} has a cat. | That {woman} is my aunt. | The {woman} is very nice.
+family || My {family} is big. | I love my {family}. | There are four people in my {family}. | Is this your {family}?
+road || My school is in Mill {Road}. | Don't play on the {road}! | Which {road} do you live in? | The {road} is long.
+house || My {house} is blue. | Come to my {house}! | The {house} has a red door. | My grandma's {house} is big.
+garden || The dog is in the {garden}. | We have a big {garden}. | Let's play in the {garden}. | There are flowers in the {garden}.
+upstairs || Go {upstairs}, please. | The bathroom is {upstairs}. | My sister is {upstairs}. | Who's {upstairs}?
+downstairs || Come {downstairs}! | Mum is {downstairs}. | The living room is {downstairs}. | Breakfast is {downstairs}.
+bedroom || My {bedroom} is upstairs. | I sleep in my {bedroom}. | My {bedroom} is blue. | Is this your {bedroom}?
+bathroom || The {bathroom} is upstairs. | Where is the {bathroom}? | Our {bathroom} is small. | My sister is in the {bathroom}.
+dining room || The {dining room} is big. | Let's eat in the {dining room}. | The table is in the {dining room}. | We have a {dining room} downstairs.
+kitchen || Mum is in the {kitchen}. | The {kitchen} is downstairs. | Our {kitchen} is big. | We eat in the {kitchen}.
+living room || The sofa is in the {living room}. | Let's play in the {living room}. | Our {living room} is big. | Dad is in the {living room}.
+armchair || The cat sleeps in the {armchair}. | Sit in the {armchair}. | My {armchair} is blue. | There's an {armchair} in my room.
+bed || My {bed} is big. | The cat is on my {bed}. | Go to {bed}! | I read in {bed}.
+lamp || Turn on the {lamp}. | The {lamp} is next to my bed. | I have a blue {lamp}. | The {lamp} is on the table.
+shelf || Put the book on the {shelf}. | My {shelf} is full of toys. | The cups are on the {shelf}. | There's a photo on the {shelf}.
+sofa || The {sofa} is red. | Sit on the {sofa}. | Grandpa sleeps on the {sofa}. | We watch TV on the {sofa}.
+table || Sit at the {table}. | The cat is on the {table}! | Our kitchen {table} is big. | Put the cake on the {table}.
+toy || My dog has a {toy}. | Put your {toys} away! | This is my favourite {toy}. | The {toys} are in the box.
+TV || I don't have a {TV} in my room. | Turn off the {TV}! | The {TV} is big. | What's on {TV}?
+watch TV || We {watch TV} after dinner. | Can I {watch TV}? | Don't {watch TV} all day! | I {watch TV} with my sister.
+small || My dog is {small}. | The cat is very {small}. | I live in a {small} town. | My bed is too {small}.
+task || The {task} is easy. | Finish the {task}, please. | Read the {task} first. | This {task} is hard.
+(to) wake up || I {wake up} at seven. | Don't {wake up} the baby! | {Wake up}, Jake! | I {wake up} early on Mondays.
+(to) have breakfast || We {have breakfast} together. | I {have breakfast} in the kitchen. | Do you {have breakfast} at school? | Let's {have breakfast}!
+a plate of ... || Can I have a {plate} of chips? | Here's a {plate} of sandwiches. | I have a big {plate} of pasta. | Put the {plate} on the table.
+crab || There's a {crab} on the beach! | The {crab} is red. | A {crab} has ten legs. | Look at the little {crab}!
+after breakfast || {After} school I play football. | {After} lunch we go to the park. | I brush my teeth {after} breakfast. | Let's meet {after} the lesson.
+in the afternoon || I play football {in the afternoon}. | {In the afternoon} I do my homework. | We go swimming {in the afternoon}. | My mum works {in the afternoon}.
+(to) play || Let's {play} a game! | I {play} with my dog. | Can you {play} the piano? | The kids {play} in the garden.
+in the evening || I watch TV {in the evening}. | We eat {in the evening}. | {In the evening} I read. | I go for a walk {in the evening}.
+in the morning || I get up early {in the morning}. | {In the morning} I go to school. | I feed my cat {in the morning}. | It's cold {in the morning}.
+on Mondays || I play football {on Mondays}. | {On Mondays} we have maths. | I go to the library {on Mondays}. | {On Mondays} I'm always tired.
+fish || I like {fish} and chips. | There are lots of {fish} in the sea. | My cat likes {fish}. | Look at that big {fish}!
+dinner || What's for {dinner}? | {Dinner} is ready! | We eat {dinner} together. | I help Mum with {dinner}.
+(to) have lunch || Let's {have lunch} in the park. | I {have lunch} at one. | We {have lunch} together. | Where do you {have lunch}?
+(to) have dinner || We {have dinner} at six. | Let's {have dinner} at Grandma's. | I {have dinner} with my family. | When do you {have dinner}?
+(to) sit || {Sit} down, please. | I {sit} next to Ava. | The cat likes to {sit} on my bed. | Where can I {sit}?
+rock || The seal is on the {rock}. | Don't climb on the {rock}! | There's a crab under the {rock}. | The {rock} is big.
+(to) text a friend || I {text} my mum. | Can you {text} me later? | I {text} Jake every day. | {Text} me when you're home!
+her || I like {her}. | Give the book to {her}. | Look at Maya. I know {her}. | Can you help {her}?
+(to) go sailing || Let's {go sailing}! | I {go sailing} with my dad. | We {go sailing} in the summer. | Do you {go sailing}?
+into the kitchen || Go {into} the garden. | The cat jumps {into} the box. | Come {into} the classroom. | I go {into} the water.
+(to) make || I {make} a cake. | Let's {make} a sandwich. | Can you {make} tea? | We {make} a poster.
+a cup of ... || I'd like a {cup} of tea. | Here's a {cup} of hot chocolate. | Can I have a {cup} of milk? | Mum drinks a {cup} of coffee.
+tea || I like {tea} with milk. | Would you like some {tea}? | My {tea} is hot. | The English love {tea}.
+paper || Grandpa reads the {paper}. | Where is the {paper}? | Is it in the {paper}? | Mum buys the {paper} every day.
+at the weekend || I play football {at the weekend}. | What do you do {at the weekend}? | We go to the beach {at the weekend}. | I visit Grandma {at the weekend}.
+at night || I sleep {at night}. | Cats go out {at night}. | It's dark {at night}. | I read {at night}.
+(to) sleep || I {sleep} in my bed. | Babies {sleep} a lot. | Can I {sleep} at your house? | I can't {sleep}!
+(to) feed || I {feed} the cat every morning. | Don't {feed} the seagulls! | Can I {feed} the fish? | Who can {feed} the dog?
+no ... || There's {no} milk. | I have {no} time. | {No} problem! | There are {no} biscuits.
+us || Come with {us}! | Give {us} the ball, please. | Can you help {us}? | Our teacher likes {us}.
+of course || {Of course} you can come! | Can I have a biscuit? – {Of course}. | {Of course} I like pizza! | Can we go? – {Of course}!
+basket || Put the apples in the {basket}. | The cat is in the {basket}. | I have a {basket} on my bike. | The {basket} is full.
+floor || Don't sit on the {floor}. | The cat is on the {floor}. | My clothes are on the {floor}. | Clean the {floor}, please.
+trophy || We won the {trophy}! | Look at my {trophy}! | The {trophy} is gold. | The {trophy} is on the shelf.
+away || Go {away}! | Put your books {away}. | The seagull flies {away}. | Don't run {away}!
+mad || My brother is {mad}! | That's a {mad} idea. | You're {mad}! | Are you {mad}? It's too cold!
+(to) think || I {think} it's going to rain. | What do you {think}? | I {think} you're right. | {Think} about it.
+so cool / nice / ... || The film is {so} good! | I'm {so} tired. | Your dog is {so} cute! | It's {so} cold today.
+(to) go for a walk || I {go for a walk} with Grandma. | Do you want to {go for a walk}? | We {go for a walk} in the park. | Let's {go for a walk} on the beach.
+pronunciation || Your {pronunciation} is very good. | The {pronunciation} is hard. | Check the {pronunciation} in the dictionary. | Listen to my {pronunciation}.
+(to) run || {Run}, Jake! | Dogs like to {run}. | I {run} to school. | Don't {run} in the classroom!
+uncle || My {uncle} lives in London. | I have two {uncles}. | My {uncle} has a boat. | Uncle Tom is my favourite {uncle}.
+aunt || My {aunt} lives in Plymouth. | I visit my {aunt} on Sundays. | My {aunt} has a dog. | My {aunt} is a teacher.
+sport || I love {sport}. | What's your favourite {sport}? | Swimming is a good {sport}. | My brother does lots of {sport}.
+(to) do sport || I {do sport} every day. | Do you {do sport}? | Let's {do sport} together. | We {do sport} at school.
+near here || Is there a café {near here}? | My grandma lives {near here}. | Is there a toilet {near here}? | Is the beach {near here}?
+he doesn't have time || My sister {doesn't have} a cat. | Jake {doesn't have} a bike. | Mum {doesn't have} time today. | She {doesn't have} any brothers.
+only || I have {only} two pens. | It's {only} eight o'clock. | There's {only} one cake. | I can {only} swim a little.
+often || I {often} go to the beach. | My dog is {often} hungry. | Jake is {often} late. | We {often} play football.
+(to) tell (about) || {Tell} me a story! | {Tell} me about your school. | Can you {tell} me the time? | {Tell} us about your holidays.
+all || We {all} like pizza. | {All} my friends are here. | The cats {all} sleep. | {All} the students have a uniform.
+..., you know. || It's very cold, you {know}. | He's my best friend, you {know}. | I'm good at football, you {know}. | It's late, you {know}.
+cousin || My {cousin} is eleven. | I have three {cousins}. | My {cousin} lives in Bremen. | I play with my {cousin}.
+person || She's a nice {person}. | Who is that {person}? | Every {person} gets a ticket. | One {person} is missing.
+grandma || My {grandma} lives near us. | I visit my {grandma} on Sundays. | My {grandma} has a cat. | {Grandma}, can I have a biscuit?
+grandfather, grandpa || My {grandpa} has a garden. | I go fishing with my {grandpa}. | My {grandpa} is very old. | {Grandpa}, tell me a story!
+grandmother || My {grandmother} lives in Spain. | My {grandmother} makes great cakes. | I love my {grandmother}. | My {grandmother} has a garden.
+farm || My uncle has a {farm}. | There are cows on the {farm}. | Let's visit the {farm}. | The {farm} is big.
+Well, ... || {Well}, I like it. | {Well}, maybe. | {Well}, let's go! | {Well}, that's a good question.
+till 12 o'clock || The shop is open {till} six. | I play {till} dinner. | Wait {till} Friday. | We stay at school {till} four.
+family tree || This is my {family tree}. | My {family tree} is big. | Who's in your {family tree}? | Look at Jake's {family tree}.
+tree || The bird is in the {tree}. | We have a big {tree} in our garden. | Don't climb the {tree}! | The {tree} is green.
+dead || The plant is {dead}. | The fish is {dead}. | Is the bird {dead}? | My old cat is {dead}.
+divorced || Jake's parents are {divorced}. | My aunt is {divorced}. | Are your parents {divorced}? | My uncle is {divorced}.
+married (to) || My parents are {married}. | Is your aunt {married}? | My uncle is {married} to Lisa. | They're {married}.
+single || My aunt is {single}. | Is your uncle {single}? | My cousin is {single}. | He's {single} and has a dog.
+twins || My cousins are {twins}. | The {twins} are eleven. | Are you {twins}? | The {twins} look the same.
+What's for lunch? || {What's for lunch} today? | Grandma, {what's for lunch}? | I'm hungry. {What's for lunch}? | {What's for lunch}? – Pizza!
+roast beef || I love {roast beef}! | {Roast beef} is a British dish. | Can I have some {roast beef}? | Grandma makes great {roast beef}.
+potato || I like {potatoes}. | Can I have a {potato}? | {Potatoes} are yellow. | We grow {potatoes} in the garden.
+yummy || The cake is {yummy}! | Mmm, {yummy}! | This pizza is very {yummy}. | Your soup is {yummy}.
+vegetables || I like {vegetables}. | Eat your {vegetables}! | We grow {vegetables}. | Carrots are {vegetables}.
+soup || The {soup} is hot. | I like vegetable {soup}. | Can I have some {soup}? | Mum makes great {soup}.
+dessert || What's for {dessert}? | I love {dessert}! | Can I have {dessert}? | Fruit salad is a good {dessert}.
+fruit salad || I like {fruit salad}. | Can I have some {fruit salad}? | {Fruit salad} is yummy. | We make {fruit salad} for the party.
+ice cream || Can I have an {ice cream}? | I like {ice cream}. | Let's buy {ice cream}! | The {ice cream} is cold.
+scone || I'd like a {scone}, please. | {Scones} are yummy. | Grandma makes {scones}. | I eat a {scone} with jam.
+(to) take || {Take} your bag! | Can I {take} a biscuit? | {Take} the bus to school. | {Take} a photo of me!
+on the radio || There's music {on the radio}. | I hear the news {on the radio}. | My song is {on the radio}! | Listen to the man {on the radio}.
+in the middle || The castle is {in the middle} of the town. | Sit {in the middle}. | There's a tree {in the middle} of the garden. | I'm {in the middle} of my homework.
+What would you like? || {What would you like}? – Tea, please. | Here's the menu. {What would you like}? | {What would you like} for your birthday? | {What would you like}, Jake?
+I'd like ... (= I would like ...) || {I'd like} an ice cream, please. | {I'd like} a cup of tea. | {I'd like} to go home. | {I'd like} a new bike.
+What would you like to eat? || {What would you like to eat}, Ava? | {What would you like to eat}? – Fish and chips. | {What would you like to eat} for lunch? | {What would you like to eat}? A sandwich?
+hot || The soup is {hot}! | It's {hot} in summer. | Careful, the tea is {hot}! | I don't like {hot} weather.
+cold || It's {cold} today. | The water is {cold}. | My hands are {cold}. | I'd like a {cold} drink.
+(to) drink || I {drink} tea. | {Drink} your milk! | What do you {drink}? | Seals don't {drink} milk.
+drink || I'd like a {drink}. | Here's a {drink} for you. | What's your favourite {drink}? | A cold {drink}, please.
+sandwich || I'd like a {sandwich}, please. | My {sandwich} is in my bag. | The seagull has my {sandwich}! | Can I have a {sandwich}?
+cake || Can I have some {cake}? | I love chocolate {cake}. | Mum makes a birthday {cake}. | The {cake} is yummy.
+cream || I'd like {cream} on my cake. | Can I have {cream}? | Scones with {cream}, please. | The {cream} is in the fridge.
+jam || I like strawberry {jam}. | Can I have some {jam}? | Grandma makes {jam}. | Scones with {jam} are great.
+food || I like Italian {food}. | Seals eat fish – it's their {food}. | The {food} in the canteen is good. | Is there any {food}?
+biscuit || I'd like a {biscuit}. | Have a {biscuit}! | The {biscuits} are in the cupboard. | My dog likes {biscuits}.
+bread || Can I have some {bread}? | I eat {bread} for breakfast. | The {bread} is fresh. | Let's buy {bread}.
+cheese || I like {cheese}. | A {cheese} sandwich, please. | There's {cheese} in the fridge. | Mice love {cheese}.
+meat || I like {meat}. | Lions eat {meat}. | There's no {meat} in this soup. | We buy {meat} at the market.
+milk || I drink {milk}. | Can I have some {milk}? | There's no {milk} in the fridge. | I like tea with {milk}.
+water || I drink {water}. | The {water} is cold. | Can I have some {water}? | Seals live in the {water}.
+(to) remember || I can't {remember}. | {Remember} your homework! | Do you {remember} me? | I {remember} his name.
+present || Thanks for the {present}! | I have a {present} for you. | What a nice {present}! | Open your {present}!
+café || Let's go to the {café}. | The {café} is near the harbour. | We have cake in the {café}. | My mum works in a {café}.
+harbour || Let's go to the {harbour}. | The ship is in the {harbour}. | Plymouth has a big {harbour}. | I can see the {harbour} from here.
+seagull || The {seagull} is white. | Look at the {seagull}! | A {seagull} can fly far. | The {seagull} is on the boat.
+(to) shout || Don't {shout} at me! | I {shout} for help. | Why do you {shout}? | {Shout} his name!
+ship || The {ship} is big. | Look at the {ship}! | My uncle works on a {ship}. | The {ship} leaves at ten.
+suddenly || {Suddenly} it's dark. | {Suddenly} I hear a noise. | {Suddenly} the seal jumps into the water. | {Suddenly} it starts to rain.
+down || Sit {down}, please. | Come {down} from the tree! | Look {down}! | Put the bag {down}.
+maybe || {Maybe} it rains tomorrow. | {Maybe} Jake is ill. | Can we go? – {Maybe}. | {Maybe} we can play later.
+its name || The dog has a ball. {Its} ball is red. | The cat is in {its} basket. | The town has {its} own castle. | The bird is in {its} nest.
+(to) jump || Can you {jump} high? | Frogs {jump}. | {Jump} into the water! | The cat can {jump} onto the table.
+onto the boat || The cat jumps {onto} the table. | Climb {onto} the rock. | Put it {onto} the shelf. | Jump {onto} the boat!
+police officer || The {police officer} is nice. | My aunt is a {police officer}. | Ask the {police officer}. | The {police officer} has a dog.
+(to) look happy / angry / ... || You {look} tired. | Silky {looks} sad. | Your cake {looks} yummy! | You {look} great!
+worried || I'm {worried} about my test. | Don't be {worried}! | Dad looks {worried}. | Why are you {worried}?
+hair || My {hair} is brown. | Her {hair} is long. | I wash my {hair}. | My {hair} is short.
+clothes || Put on your {clothes}! | My {clothes} are wet. | I like your {clothes}. | My {clothes} are in the cupboard.
+jeans || I like your {jeans}. | Where are my {jeans}? | My {jeans} are too short. | I wear {jeans} at home.
+why? || {Why} are you late? | {Why} is the sky blue? | {Why} not? | {Why} do you like cats?
+never || I {never} eat meat. | I {never} get up early. | Silky {never} sleeps on land. | I'm {never} late.
+(to) be in trouble || Jake is {in trouble}. | Now we're {in trouble}! | I'm {in trouble} with my mum. | Don't get {in trouble}!
+story || Tell me a {story}! | This {story} is great. | Read the {story}. | It's a {story} about a seal.
+it shows that ... || It shows {that} we can win. | The map shows {that} the castle is near. | The test shows {that} you learn a lot. | This shows {that} you're right.
+hobby || What's your {hobby}? | My {hobby} is reading. | Do you have a {hobby}? | Swimming is a great {hobby}.
+some || I'd like {some} water. | {Some} kids are in the park. | Have {some} cake! | I have {some} friends in London.
+(to) join a club || Can I {join} your team? | {Join} the Film Club! | I want to {join} a club. | {Join} us!
+more || Can I have {more} cake? | I need {more} time. | Tell me {more}! | There's {more} on page 10.
+information (about) || I need {information} about seals. | Where can I find {information}? | This {information} is good. | Thanks for the {information}.
+4 pm || The shop closes at 6 {pm}. | Let's meet at 3 {pm}. | School ends at 3 {pm}. | Dinner is at 7 {pm}.
+4 am || I get up at 6 {am}. | The bus is at 7 {am}. | My dad gets up at 5 {am}. | The shop opens at 8 {am}.
+(to) edit || I {edit} my photos. | Can you {edit} the video? | Let's {edit} the text. | We {edit} our film.
+gardening || I like {gardening}. | {Gardening} is fun. | Grandpa does {gardening} every day. | We do {gardening} at school.
+(to) grow || We {grow} tomatoes. | Trees {grow} slowly. | Can you {grow} flowers? | My grandma {grows} vegetables.
+(to) sell || I {sell} my old bike. | We {sell} cakes at school. | They {sell} fish at the harbour. | Do you {sell} ice cream?
+(to) have fun || {Have fun} at the party! | We {have fun} at the beach. | Did you {have fun}? | Let's {have fun}!
+kit || Where's my PE {kit}? | My {kit} is in my bag. | I have a new football {kit}. | Put your {kit} in the box.
+quiet || The library is {quiet}. | Please be {quiet}! | It's very {quiet} at night. | My sister is a {quiet} girl.
+young || My mum is {young}. | The cat is very {young}. | You're too {young} for this film. | My teacher is {young}.
+(to) choose || {Choose} a book. | I can't {choose}! | You can {choose} a cake. | Which one do you {choose}?
+area || This is a nice {area}. | The beach {area} is great. | Is there a park in your {area}? | We live in a quiet {area}.
+lunchtime || It's {lunchtime}! | I eat a sandwich at {lunchtime}. | See you at {lunchtime}. | We play football at {lunchtime}.
+instrument || The piano is my favourite {instrument}. | I play two {instruments}. | Which {instrument} do you play? | The guitar is a nice {instrument}.
+(to) sing || Can you {sing}? | Let's {sing} a song! | Birds {sing} in the morning. | I {sing} in the school choir.
+(to) dance || I can't {dance}! | Let's {dance}! | My sister likes to {dance}. | We {dance} at the party.
+from ... to ... || School is {from} eight to one. | I work {from} Monday to Friday. | The shop is open {from} nine to six. | We walk {from} school to the park.
+(to) get angry / cold / ... || I {get} tired in the evening. | Don't {get} wet! | It {gets} dark early in winter. | My teacher {gets} angry sometimes.
+wet || My hair is {wet}. | The dog is {wet}. | Don't go out, it's {wet}! | My clothes are {wet}.
+umbrella || Take an {umbrella}! | My {umbrella} is red. | Where's my {umbrella}? | It's raining. Open your {umbrella}.
+funny || That's a {funny} joke! | My dog is very {funny}. | The film is {funny}. | You're so {funny}!
+very funny / wet / ... || I'm {very} tired. | It's {very} cold today. | The castle is {very} old. | Thank you {very} much!
+joke || That's a good {joke}! | Do you know a {joke}? | I don't understand the {joke}. | My dad tells funny {jokes}.
+because || I'm happy {because} it's my birthday. | I'm late {because} I missed the bus. | I like cats {because} they're soft. | I'm tired {because} I can't sleep.
+really || I'm {really} hungry. | This is {really} good. | Do you {really} like it? | I {really} want a dog.
+sometimes || I {sometimes} go to the beach. | {Sometimes} I'm late. | My dog {sometimes} sleeps on my bed. | We {sometimes} have pizza.
+(to) have to go / work / ... || I {have to} do my homework. | You {have to} wear a uniform. | We {have to} go now. | I {have to} get up early.
+What's the matter? || {What's the matter}, Jake? | You look sad. {What's the matter}? | {What's the matter} with your dog? | {What's the matter}? Are you sick?
+Which clubs / jokes / ...? || {Which} book do you like? | {Which} colour is your bike? | {Which} T-shirt is yours? | {Which} day is your party?
+everyone (or: everybody) || {Everyone} likes pizza. | Hello, {everyone}! | {Everyone} is here. | {Everyone} in my class is nice.
+What's she like? || Your new teacher? {What's she like}? | Maya is new. {What's she like}? | {What's she like}? – She's nice. | {What's he like}? – He's funny.
+(to) visit || I {visit} my grandma on Sundays. | Let's {visit} the museum! | Come and {visit} me! | We {visit} London in May.
+(to) love || I {love} pizza! | My dog {loves} the beach. | We {love} our teacher. | I {love} Plymouth.
+nothing || I have {nothing} to do. | There's {nothing} in my bag. | {Nothing} is wrong. | I know {nothing} about it.
+list || Here's my {list}. | Make a {list} of your hobbies. | Your name is on the {list}. | I have a long {list}.
+(to) want || I {want} a dog. | What do you {want}? | I {want} an ice cream. | Do you {want} a biscuit?
+work || I have lots of {work}. | Mum goes to {work} at eight. | Good {work}! | Dad comes home from {work} at six.
+(to) want to do || I {want} to go home. | Do you {want} to play? | I {want} to see Silky. | We {want} to swim.
+(to) sound || That {sounds} good! | You {sound} tired. | Pizza? That {sounds} great! | The music {sounds} nice.
+(to) make friends || It's easy to {make} friends at school. | I want to {make} new friends. | You can {make} friends in a club. | Silky likes to {make} friends.
+activity || What's your favourite {activity}? | Reading is a quiet {activity}. | We do lots of {activities} at school. | Dancing is a fun {activity}.
+other || Where's my {other} shoe? | The {other} students are in the gym. | I have one {other} sister. | Use the {other} door.
+chess || I play {chess} with my grandpa. | {Chess} is hard. | Do you like {chess}? | Our school has a {chess} club.
+drum || I want to play the {drums}. | The {drum} is very loud. | He plays the {drums} in a band. | Can I try your {drums}?
+piano || My sister plays the {piano}. | The {piano} is in the living room. | I learn the {piano}. | Can you play the {piano}?
+gymnastics || I do {gymnastics} on Mondays. | {Gymnastics} is hard. | I love {gymnastics}. | Is there a {gymnastics} club?
+skating || I like {skating}. | {Skating} is fun. | My friends and I go {skating}. | I'm good at {skating}.
+riding || My sister loves {riding}. | {Riding} is fun. | We go {riding} at the farm. | I want to go {riding}.
+judo || I like {judo}. | My brother does {judo}. | {Judo} is a sport from Japan. | Is there a {judo} club?
+Find someone who ... || {Find} someone who likes pizza. | {Find} someone who can swim. | {Find} someone who has a brother. | {Find} someone who plays football.
+someone (or: somebody) || {Someone} is in the garden. | Can {someone} help me? | I know {someone} in London. | {Someone} has my pen.
+something || I have {something} for you. | I want {something} to eat. | Tell me {something} about you. | There's {something} in my shoe!
+(to) guess || {Guess} what it is! | Can you {guess} my name? | I {guess} you're right. | {Guess} the animal!
+(to) clean || {Clean} the board, please. | I {clean} my shoes. | We {clean} the classroom. | Can you {clean} the table?
+(to) collect || I {collect} stamps. | What do you {collect}? | We {collect} shells on the beach. | My sister {collects} stickers.
+free || I'm {free} on Saturday. | The museum is {free}. | Are you {free} after school? | The ticket is {free}.
+(to) ask sb. to do sth. || {Ask} Jake to help you. | {Ask} your mum to call me. | I {ask} my sister to wait. | {Ask} Ava to come.
+(to) try || {Try} again! | Can I {try}? | {Try} this cake! | I {try} to be on time.
+table || Look at the {table} on page 12. | Fill in the {table}. | Copy the {table} into your book. | The {table} shows the weather.
+(to) need || I {need} a pen. | Do you {need} help? | We {need} milk. | I {need} a new bike.
+guitar || I play the {guitar}. | My {guitar} is old. | Can you play the {guitar}? | I want a {guitar} for my birthday.
+beach || The {beach} is big. | We play on the {beach}. | There's a seal on the {beach}! | Let's have a picnic on the {beach}.
+outside || Let's play {outside}! | It's cold {outside}. | The dog is {outside}. | Wait {outside}, please.
+inside || Come {inside}! | It's warm {inside}. | The cat is {inside}. | What's {inside} the box?
+jump || The {jump} was very high. | Nice {jump}! | Silky's {jump} was great. | One more {jump}!
+letter || I have a {letter} for you. | Write a {letter} to your friend. | The {letter} is from Grandpa. | Read the {letter}!
+(to) finish sth. || {Finish} your lunch. | I {finish} my homework at six. | Can you {finish} the story? | {Finish} the sentence.
+Come on, Dad. || {Come on}, we're late! | {Come on}, Jake! | {Come on}, let's play! | {Come on}, you can do it!
+How are you? || Hi, Ava! {How are you}? | {How are you} today? | {How are you}? – I'm OK. | Hello, Grandma! {How are you}?
+Listen, Justin. || {Listen}, I have a plan. | {Listen}, everyone! | {Listen}, Mum, it's important. | {Listen}, Silky!
+(to) listen || {Listen} to me! | I {listen} to music. | {Listen} and repeat. | Can you {listen}, please?
+much || I don't have {much} money. | Thank you very {much}! | How {much} is it? | There isn't {much} milk.
+job || My dad likes his {job}. | What's your mum's {job}? | I want a {job} in a zoo. | That's a good {job}.
+studio || The TV {studio} is big. | Let's visit the {studio}! | The {studio} is in London. | They sing in a {studio}.
+programme || This {programme} is funny. | I watch a {programme} about animals. | What's on the {programme}? | My favourite {programme} is on at six.
+What programmes ...? || {What} books do you read? | {What} sports do you like? | {What} music do you like? | {What} films do you watch?
+later || See you {later}! | I can do it {later}. | Call me {later}. | We eat {later} today.
+midnight || I'm asleep at {midnight}. | It's {midnight}! | We stay up till {midnight}. | The party ends at {midnight}.
+too late / cold / big / ... || It's {too} late. | My shoes are {too} small. | The tea is {too} hot. | This box is {too} big.
+(to) get up || I {get up} at seven. | {Get up}! It's late! | When do you {get up}? | I don't want to {get up}.
+How do you like it? || {How do you like} my picture? | {How do you like} Plymouth? | {How do you like} your new school? | {How do you like} the cake?
+It's about a seagull. || The film is {about} a dog. | My book is {about} a castle. | The song is {about} the sea. | It's {about} a seal.
+(to) send sth. to sb. || {Send} me a photo! | I {send} a letter to Grandma. | Can you {send} me the link? | I {send} my friend a text.
+idea || That's a good {idea}! | I have an {idea}. | Any {ideas}? | Whose {idea} is this?
+(to) hear || Can you {hear} me? | I {hear} a noise. | I can't {hear} you! | Did you {hear} that?
+partner || Talk to your {partner}. | Who is your {partner}? | Ask your {partner}. | My {partner} is Ava.
+(to) interview sb. || {Interview} your teacher. | I {interview} my grandma. | Can I {interview} you? | We {interview} people in the street.
+age || At your {age} I was very small. | What's the dog's {age}? | Write your name and {age}. | My {age} is eleven.
+also || I {also} like cats. | Jake is {also} eleven. | She {also} plays the piano. | We {also} have a dog.
+metre || The tower is 50 {metres} high. | Swim 100 {metres}! | The boat is ten {metres} long. | I can jump two {metres}.
+on Saturday afternoon || {On} Sunday afternoon we go to the beach. | I see you {on} Friday afternoon. | {On} Saturday morning I sleep long. | {On} Monday evening I have judo.
+(to) ride a bike || Can you {ride a bike}? | I {ride a bike} in the park. | My sister can't {ride a bike}. | Let's {ride a bike}!
+bike || My {bike} is red. | I go to school by {bike}. | Where's your {bike}? | Can I ride your {bike}?
+(to) stop || {Stop} it! | The bus {stops} here. | Please {stop} talking. | {Stop} the car!
+tired || I'm {tired}. | You look {tired}. | My dog is {tired}. | I'm {tired} after sport.
+(to) be thirsty || Are you {thirsty}? | My dog is {thirsty}. | I'm very {thirsty}. | We're {thirsty} after the game.
+chocolate || I'd like some {chocolate}. | Hot {chocolate}, please! | My cake has {chocolate} on it. | Do you like {chocolate}?
+usually || I {usually} get up at seven. | We {usually} eat at six. | My cat {usually} sleeps on the sofa. | I {usually} walk to school.
+(to) turn sth. on || {Turn} on the light, please. | Can I {turn} on the radio? | {Turn} on the lamp. | Don't {turn} on the TV now!
+all of Plymouth || I can see {all of} the town. | {All of} my friends are here. | {All of} us like pizza. | I ate {all of} the cake!
+behind || The cat is {behind} the sofa. | Who's {behind} the door? | The garden is {behind} the house. | Stand {behind} me.
+in front of || Stand {in front of} the board. | There's a car {in front of} our house. | The dog sits {in front of} the door. | Meet me {in front of} the school.
+(to) turn around || {Turn around}, please! | Don't {turn around}! | The dog {turns around}. | {Turn around} and say hello.
+ghost || I'm scared of {ghosts}. | Is there a {ghost} in the attic? | It's a {ghost} story. | The {ghost} is white.
+ready || I'm {ready}! | Is dinner {ready}? | Get {ready} for school. | We're {ready} to go.
+loud || My brother is very {loud}. | Don't be so {loud}! | The dog's bark is {loud}. | That music is too {loud}.
+scary || The film is very {scary}. | That dog is {scary}! | It's {scary} in the dark. | I don't like {scary} stories.
+traveller || The {traveller} is tired. | Many {travellers} come to Plymouth. | The {traveller} asks for help. | The {traveller} is from France.
+(to) travel || I like to {travel}. | We {travel} by train. | I want to {travel} to London. | They {travel} a lot.
+part || This is my favourite {part}. | Read the first {part}. | Which {part} do you like? | {Part} two is exciting.
+(to) be called || The seal {is called} Silky. | My school {is called} Coombe Dean. | What is your cat {called}? | The town {is called} Plymouth.
+over 400 years || The tree is {over} 100 years old. | There are {over} 30 kids in my class. | My grandpa is {over} 80. | It takes {over} an hour.
+museum || The {museum} is closed on Monday. | I like the {museum}. | There's a {museum} in Plymouth. | We go to the {museum} with our class.
+money || I need some {money}. | I have no {money}. | How much {money} do you have? | Put your {money} in your bag.
+child || She's a nice {child}. | When I was a {child}, I lived in Bremen. | Every {child} gets a present. | He's an only {child}.
+ticket || I need a {ticket}. | Here's your {ticket}. | How much is a {ticket}? | I have two {tickets} for the cinema.
+pound (£) || It's ten {pounds}. | The book is five {pounds}. | I have one {pound}. | The ticket costs two {pounds}.
+pence (p) || It's twenty {pence}. | I have fifty {pence}. | The sweet is ten {pence}. | Here's eighty {pence}.
+How much is ...? || {How much} is the ice cream? | {How much} is the ticket? | {How much} is this T-shirt? | {How much} are the scones?
+(to) imagine sth. || {Imagine} you're a seal. | Can you {imagine} that? | {Imagine} a big castle. | I can't {imagine} life without my dog.
+life || I love my {life}. | {Life} on a farm is great. | My {life} is busy. | That's {life}!
+in 1580 || I was born {in} 2015. | The castle was built {in} 1500. | My mum was born {in} 1985. | The ship came {in} 1620.
+sound || I can hear a {sound}. | What a strange {sound}! | The {sound} is loud. | That {sound} is scary.
+attic || The {attic} is dark. | Let's go up to the {attic}. | My old toys are in the {attic}. | There's a ghost in the {attic}!
+boring || Maths is {boring}. | The book is {boring}. | It's {boring} at home. | Don't be {boring}!
+mouth || Close your {mouth}! | Don't talk with your {mouth} full. | My {mouth} is dry. | The fish has a big {mouth}.
+diary || My {diary} is secret. | Read Anna's {diary}. | Write it in your {diary}. | I lost my {diary}.
+address || Write your {address} here. | My {address} is 5 Mill Road. | I don't know her {address}. | Can I have your {address}?
+sick || My dog is {sick}. | I feel {sick}. | Jake is {sick} today. | Are you {sick}?
+(to) hope || I {hope} it doesn't rain. | I {hope} you're OK. | We {hope} we win. | I {hope} so!
+bottle || I'd like a {bottle} of water. | The {bottle} is empty. | Where's my {bottle}? | Put the {bottle} in the fridge.
+(to) smell || I {smell} pizza! | The dog can {smell} the cat. | Your feet {smell}! | The flowers {smell} nice.
+Me too. || I'm hungry. – {Me too}! | I love Silky. – {Me too}! | I'm tired. – {Me too}. | I like chocolate. – {Me too}!
+out of ... || Get {out of} bed! | The seal jumps {out of} the water. | Take it {out of} the box. | Go {out of} the room.
+(to) call || {Call} me tomorrow! | I {call} my grandma every day. | {Call} the police! | What do you {call} your dog?
+moon || The {moon} is bright tonight. | Can you see the {moon}? | The {moon} is round. | I'd like to go to the {moon}.
+(to) walk || Let's {walk} to the park. | I {walk} my dog. | Don't {walk} on the grass. | We {walk} to the beach.
+along the street / the river / ... || Walk {along} the beach. | We ride {along} the river. | Go {along} this road. | Run {along} the wall.
+Oh, it's you. || Oh, it's {you}, Jake! | Who's there? Oh, it's {you}. | Oh, it's {you}! Come in. | Oh, it's {you}, Mum.
+(to) bark || The dog {barks} at night. | Why does your dog {bark}? | Don't {bark}, Max! | Dogs {bark} at the postman.
+step || Watch your {step}! | Take a {step} forward. | The first {step} is easy. | I can hear {steps}.
+voice || I know that {voice}! | Speak in a quiet {voice}. | Your {voice} is nice. | I hear a {voice} in the attic.
+thief || The {thief} has my bag! | Stop, {thief}! | The {thief} runs away. | The police catch the {thief}.
+hand || Wash your {hands}. | Give me your {hand}. | I write with my left {hand}. | My {hands} are cold.
+(to) fight || Don't {fight}! | The boys {fight} in the park. | Why do you always {fight}? | My brothers {fight} a lot.
+coin || I have a {coin} in my pocket. | This {coin} is very old. | Look, a gold {coin}! | Put a {coin} in the box.
+(to) taste || The soup {tastes} good. | Can I {taste} it? | This cake {tastes} yummy! | It {tastes} like chocolate.
+end || The {end} of the film is sad. | Wait till the {end}. | We go home at the {end} of the day. | This is the {end}.
+dream || I had a strange {dream}. | Sweet {dreams}! | My {dream} is a horse. | It's like a {dream}!
+perfect || The weather is {perfect}. | It's a {perfect} day. | Your English is {perfect}! | Nobody is {perfect}.
+(to) understand || I {understand} you. | Do you {understand}? | I don't {understand} this word. | My dog can {understand} me.
+garage || The bikes are in the {garage}. | Our {garage} is full. | Put the car in the {garage}. | My dad works in the {garage}.
+invitation (to) || Thanks for the {invitation}! | I have an {invitation} to Jake's party. | Write an {invitation}. | The {invitation} is on the table.
+box || What's in the {box}? | Open the {box}! | The {box} is empty. | Put your toys in the {box}.
+life jacket || Put on your {life jacket}! | My {life jacket} is orange. | Where's my {life jacket}? | You need a {life jacket} in the boat.
+magazine || I like this {magazine}. | Mum reads a {magazine}. | Can I read your {magazine}? | There's a photo of Silky in the {magazine}.
+mobile phone (kurz auch: mobile) || My {mobile phone} is new. | Where's my {mobile phone}? | Don't use your {mobile phone} in class. | Turn off your {mobile phone}!
+note || Read the {note}. | I write a {note} to my friend. | Here's a {note} from your teacher. | Leave a {note} on the table.
+sand || The {sand} is hot. | There's {sand} in my shoes! | Let's play in the {sand}. | The {sand} is white.
+shorts || I wear {shorts} in summer. | My {shorts} are blue. | Where are my {shorts}? | It's too cold for {shorts}.
+plan || I have a {plan}. | What's the {plan}? | That's a good {plan}. | Let's make a {plan}.
+match || Let's watch the {match}! | The {match} starts at three. | We lost the {match}. | The football {match} was great.
+(to) break || Don't {break} the glass! | Be careful, it can {break}. | I always {break} my pencils. | Don't {break} my toy!
+island || Silky lives near an {island}. | Let's go to the {island}! | The {island} is small. | There are seals on the {island}.
+(to) stay || {Stay} here! | Can I {stay} at your house? | We {stay} at home today. | {Stay} with me!
+together || Let's play {together}. | We go to school {together}. | Work {together}! | We sing {together}.
+cinema || The {cinema} is near my house. | Let's meet at the {cinema}. | I go to the {cinema} with my dad. | The {cinema} is full.
+lake || The {lake} is cold. | There are ducks on the {lake}. | Let's go to the {lake}! | The {lake} is very big.
+grandparents || I visit my {grandparents} on Sundays. | My {grandparents} have a dog. | I love my {grandparents}. | My {grandparents} live in Spain.
+parents || My {parents} are nice. | Where are your {parents}? | My {parents} work a lot. | Ask your {parents}!
+shopping mall (kurz auch: mall) || The {shopping mall} is big. | I go to the {shopping mall} with my sister. | There's a cinema in the {shopping mall}. | The {shopping mall} opens at nine.
+zoo || Let's go to the {zoo}! | I like the {zoo}. | There are monkeys at the {zoo}. | The {zoo} is near the park.
+(to) go shopping || Let's {go shopping}! | I don't like to {go shopping}. | We {go shopping} on Saturday. | Do you want to {go shopping}?
+(we/you/they) were || They {were} at home. | You {were} late! | We {were} happy. | Where {were} you?
+(I/he/she/it) was || It {was} cold yesterday. | She {was} at school. | He {was} my friend. | The film {was} great.
+yesterday || I was sick {yesterday}. | Where were you {yesterday}? | {Yesterday} was Sunday. | It rained {yesterday}.
+today || {Today} is Monday. | It's cold {today}. | What do we do {today}? | I'm happy {today}.
+last weekend / Friday / ... || I saw Silky {last} Friday. | {Last} year we went to Spain. | Where were you {last} night? | {Last} week I was sick.
+I'm sorry about ... || I'm {sorry about} the noise. | I'm {sorry about} your bike. | I'm {sorry about} yesterday. | I'm {sorry about} your dog.
+(to) be busy || Mum {is busy}. | Are you {busy}? | I'm very {busy} today. | Dad is {busy} in the garden.
+fantastic || That's {fantastic}! | The weather is {fantastic}. | You're {fantastic}! | We had a {fantastic} day.
+actor || My uncle is an {actor}. | Who's your favourite {actor}? | The {actor} is very good. | I want to be an {actor}.
+exciting || The game is {exciting}! | What an {exciting} day! | This book is very {exciting}. | Our trip was {exciting}.
+Guess what, Dad ... || {Guess what}, Mum! I have a new friend. | {Guess what}! Silky is back! | {Guess what}, I got an A! | {Guess what}? We won!
+still || Are you {still} hungry? | It's {still} raining. | My grandpa {still} plays football. | Is Jake {still} at school?
+when || I was happy {when} I saw Silky. | {When} I got home, Mum was in the kitchen. | Call me {when} you're ready. | I read {when} it rains.
+summer || I love {summer}! | It's hot in {summer}. | We swim in the sea in {summer}. | The {summer} holidays are long.
+spring || I like {spring}. | Birds sing in {spring}. | My birthday is in {spring}. | {Spring} comes after winter.
+autumn || It's windy in {autumn}. | {Autumn} comes after summer. | School starts in {autumn}. | I like the colours of {autumn}.
+winter || It snows in {winter}. | I wear a hat in {winter}. | {Winter} is my favourite season. | The days are short in {winter}.
+chain || The {chain} is broken. | My dog has a long {chain}. | She has a gold {chain}. | Oil the {chain} of your bike.
+Was it fun? || You went to the party? {Was it fun}? | {Was it fun} at the beach? | {Was it fun}? – Yes, it was great! | You went swimming? {Was it fun}?
+warm || The water is {warm}. | Wear a {warm} jacket. | My bed is {warm}. | It's {warm} in the kitchen.
+against || We play {against} Jake's team. | Who are we playing {against}? | It's us {against} them! | Plymstock won {against} Devonport.
+final || We watched the {final} on TV. | Who won the {final}? | The {final} is on Saturday. | We lost in the {final}.
+excited || I'm so {excited}! | The kids are {excited} about the trip. | Are you {excited}? | The dog is {excited}.
+on the way to ... || I met Ava {on the way} to the park. | {On the way} to school I buy a snack. | We sang songs {on the way} to the beach. | I saw a seal {on the way} home.
+went || I {went} to the cinema yesterday. | We {went} to the beach last summer. | She {went} home at six. | They {went} to London.
+(to) go by minibus || We go to the match {by minibus}. | The team travels {by minibus}. | Let's go {by minibus}! | They went to Devonport {by minibus}.
+came || My friend {came} to my party. | Grandma {came} by bus. | Silky {came} back to the harbour. | Jake {came} home late.
+had || I {had} a great day. | We {had} pizza for lunch. | She {had} a cat. | They {had} fun at the beach.
+half || I scored a goal in the second {half}. | The first {half} was boring. | Our team was better in the second {half}. | It was 1:0 at {half} time.
+(to) score || Can you {score} a goal? | Our team {scored} three goals. | Jake always {scores}! | Who {scored}?
+point || We have ten {points}. | One {point} for you! | Who has the most {points}? | Our team won by two {points}.
+That helped us a lot. || Thanks {a lot}! | I like it {a lot}. | We laughed {a lot}. | Your help was great – thanks {a lot}.
+won || Who {won} the game? | Our team {won}! | She {won} a prize. | I {won} the race last week.
+up and down || The boat goes {up and down}. | I walk {up and down} the street. | The kids run {up and down} the beach. | Silky swims {up and down}.
+up || Look {up}! | Get {up}! | Put your hand {up}. | Go {up} the stairs.
+when || {When} I was little, I had a cat. | It was dark {when} we got home. | {When} the bell rang, we went out. | I was sad {when} the holidays ended.
+(to) arrive || The train {arrives} at ten. | When did you {arrive}? | We {arrived} late. | Grandma {arrives} tomorrow.
+saw || I {saw} a seal at the harbour. | We {saw} a film yesterday. | She {saw} her friend in the park. | Did you see Jake? – Yes, I {saw} him.
+better || I feel {better} today. | My English is {better} now. | Cats are {better} than dogs! | Your picture is {better} than mine.
+past || In the {past}, people had no TV. | Tell me about your {past}. | The castle is from the {past}. | That's in the {past} now.
+around the library / the beach || We walked {around} the lake. | The dog runs {around} the garden. | Let's look {around}. | The children dance {around} the tree.
+between || I sit {between} Jake and Ava. | The shop is {between} the bank and the café. | There's a cat {between} the cars. | Come {between} two and three.
+visit || Thanks for your {visit}! | We had a {visit} from Grandma. | The {visit} to the museum was great. | Our {visit} to London was fun.
+(to) miss || Don't {miss} the bus! | I {miss} my grandma. | We {missed} the start of the film. | You can't {miss} it!
+ride || Can I have a {ride} on your bike? | The bus {ride} is long. | We went for a {ride} on the boat. | The {ride} home was fun.
+did || What {did} you do yesterday? | I {did} my homework. | We {did} a project. | She {did} the dishes.
+ate || We {ate} fish and chips. | The dog {ate} my sandwich! | She {ate} an apple. | I {ate} too much cake.
+fell asleep || The baby {fell} asleep. | I {fell} asleep in the car. | We {fell} asleep at ten. | The cat {fell} asleep on my bed.
+forgot || I {forgot} my homework. | She {forgot} my birthday. | We {forgot} the tickets! | He {forgot} his keys.
+rode || I {rode} my bike to school. | We {rode} horses on the farm. | She {rode} to the beach. | They {rode} the big wheel.
+ran || I {ran} to school. | The cat {ran} away. | We {ran} to the bus. | She {ran} very fast.
+sang || She {sang} a song. | We {sang} at the party. | The birds {sang} in the morning. | They {sang} happy birthday.
+wrote || She {wrote} a story. | We {wrote} a card to Grandma. | He {wrote} his name on the board. | I {wrote} a text to Jake.
+over to ... || Come {over} to my house! | Go {over} to the window. | Bring it {over} to me. | Let's walk {over} to the café.
+picnic || Let's have a {picnic}! | We had a {picnic} in the park. | The {picnic} was great. | I made sandwiches for the {picnic}.
+Sam didn't run. || I {didn't} see Silky. | We {didn't} go to school. | She {didn't} like the film. | He {didn't} eat his lunch.
+(to) sit down || Please {sit down}. | {Sit down}, everyone! | Can I {sit down}? | Let's {sit down} here.
+far || My school isn't {far}. | Is London {far}? | We walked very {far}. | It's not {far} to the beach.
+all right || Are you {all right}? | It's {all right}. | Is it {all right} if I come? | Everything is {all right}.
+problem || I have a {problem}. | What's the {problem}? | That's not a {problem}. | Can you help me with this {problem}?
+high || The tree is very {high}. | The bird flies {high}. | The wall is too {high}. | Can you jump {high}?
+sights || We saw all the {sights}. | Plymouth has lots of {sights}. | The {sights} are great. | Let's visit the {sights}!
+those ... || Look at {those} birds! | Are {those} your shoes? | {Those} boys are in my class. | I like {those} flowers.
+these || {These} shoes are new. | Are {these} your books? | I like {these} cookies. | {These} are my friends.
+(to) make a wish || Blow out the candles and {make a wish}! | I {make a wish} on my birthday. | Can I {make a wish}? | {Make a wish}!
+the missing words || Find the {missing} words. | Who is {missing}? | My pen is {missing}. | Fill in the {missing} letters.
+early || I get up {early}. | We're {early}! | The bus is {early} today. | Go to bed {early}.
+fed || We {fed} the ducks. | She {fed} the cat. | Who {fed} the dog? | I {fed} the fish yesterday.
+heard || Did you hear that? – Yes, I {heard} it. | We {heard} a song. | She {heard} a noise. | I {heard} the news.
+made || I {made} a sandwich. | We {made} a poster. | She {made} a mistake. | Grandma {made} scones.
+met || We {met} at the café. | I {met} a nice girl. | They {met} at school. | I {met} Silky at the harbour.
+said || He {said} sorry. | What did you say? – I {said} nothing. | Mum {said} no. | The teacher {said} "Good job!"
+swam || I {swam} in the lake. | The seal {swam} away. | We {swam} for an hour. | She {swam} very fast.
+took || She {took} the bus. | We {took} a photo. | He {took} my pen! | I {took} the dog for a walk.
+thought || I {thought} you were sick. | We {thought} it was funny. | She {thought} about it. | He {thought} it was Monday.
+(to) use || {Use} a pencil. | Can I {use} your phone? | We {use} computers at school. | How do you {use} this?
+true || That's not {true}! | It's a {true} story. | Is it {true}? | Yes, that's {true}.
+(to) save || He {saved} the cat. | Can you {save} me? | We {save} money for a trip. | {Save} the seals!
+hurt || Are you {hurt}? | My hand is {hurt}. | The seal was {hurt}. | Nobody is {hurt}.
+county || Devon is a {county} in England. | Which {county} do you live in? | Our {county} is very green. | Cornwall is a {county} too.
+(to) smile || Please {smile}! | I always {smile} when I see Silky. | {Smile} at the camera! | Why do you {smile}?
+(to) bite || Does your dog {bite}? | Don't {bite} your nails. | Sharks can {bite}. | The cat {bites} me!
+just || I'm {just} tired. | It's {just} a game. | {Just} wait a minute! | I {just} want to sleep.
+We couldn't go back. || I {couldn't} sleep. | We {couldn't} find the cat. | She {couldn't} come. | They {couldn't} see the boat.
+bell || There's the {bell}! | Ring the {bell}. | My bike has a {bell}. | The {bell} rings at one.
+(to) weigh || My cat {weighs} five kilos. | Can you {weigh} the apples? | How much does it {weigh}? | I {weigh} myself every week.
+kilogram, kilo (kg) || A {kilo} of apples, please. | My dog weighs 20 {kilos}. | The bag is two {kilos}. | I need a {kilo} of potatoes.
+spot || My dog has a black {spot}. | This is a nice {spot} for a picnic. | There's a {spot} on my shirt. | The fish has red {spots}.
+hard || The test was {hard}. | Maths is {hard}. | The bed is too {hard}. | Is it {hard} to learn English?
+(to) leave || {Leave} me alone! | We {leave} at eight. | Don't {leave} your bag here. | When do you {leave}?
+kilometre (km) || I run five {kilometres}. | The school is one {kilometre} away. | The river is 100 {kilometres} long. | It's three {kilometres} to the beach.
+(to) practise || {Practise} your English! | We {practise} football on Mondays. | I {practise} every day. | You need to {practise}.
+holidays || I love the {holidays}! | What do you do in the {holidays}? | The {holidays} start on Friday. | We go to Spain in the {holidays}.
+many || How {many} brothers do you have? | There are {many} people here. | I have {many} friends. | How {many} seals can you see?
+orange || Can I have an {orange}? | {Oranges} are healthy. | I'd like {orange} juice. | There's an {orange} in my bag.
+worm || There's a {worm} in my apple! | Birds eat {worms}. | The {worm} is long. | Look at the {worm}!
+news || I have {news} for you. | Did you hear the {news}? | The {news} is on TV. | That's great {news}!
+paragraph || Read the last {paragraph}. | Write a {paragraph} about your family. | The {paragraph} is long. | Look at the second {paragraph}.
+title || The {title} is "Silky". | Write a {title}. | I like the {title}. | What's the {title} of the film?
+drawing || I like your {drawing}. | Look at my {drawing}! | The {drawing} is on the wall. | This {drawing} is from my sister.
+caption || Read the {caption} under the picture. | The {caption} is funny. | Write a {caption} for your drawing. | What does the {caption} say?
+order || The words are in the wrong {order}. | Put the numbers in {order}. | Write them in alphabetical {order}. | Check the {order}.
+(to) think of sth. || Can you {think of} a name? | I can't {think of} anything. | {Think of} a number! | What do you {think of} it?
+another || I need {another} pen. | Let's play {another} game. | {Another} day at school! | Can I have {another} one?
+(to) arrange || {Arrange} the words. | Let's {arrange} the chairs. | Can you {arrange} the books? | I {arrange} my toys on the shelf.
+What is the story about? || Read the text. {What is the story about}? | {What is the story about}? – A seal. | Tell me: {what is the story about}? | {What is the story about}? Is it funny?
+(to) go with sth. || Does this {go with} my dress? | Red {goes with} white. | Chips {go with} fish. | The hat doesn't {go with} the jacket.
+(to) buy || I {buy} bread. | Let's {buy} an ice cream! | Can you {buy} milk? | What do you want to {buy}?
+enough || Is that {enough}? | We have {enough} time. | I don't have {enough} paper. | {Enough}! Stop it!
+bright || The light is too {bright}. | I like {bright} colours. | It's a {bright} day. | The moon is {bright}.
+eye || My {eyes} are brown. | Close your {eyes}! | The cat has green {eyes}. | Open your {eyes}.
+(to) move || Can you {move} your chair? | We {move} to a new house. | Don't {move} – I'm taking a photo! | The seal can't {move}.
+over || The bird flies {over} the house. | Jump {over} the wall! | The plane flew {over} us. | Throw the ball {over} the fence.
+(to) be hungry || Are you {hungry}? | The seal is {hungry}. | I'm not {hungry}. | We're {hungry} after school.
+(to) push || Don't {push}! | {Push} the button. | Can you {push} my bike? | {Push}, don't pull!
+head || My {head} hurts. | Turn your {head}. | The dog puts its {head} on my leg. | Shake your {head}.
+nose || My {nose} is cold. | Touch your {nose}! | The seal has a black {nose}. | Blow your {nose}.
+ear || My {ears} are cold. | Touch your {ear}! | Elephants have big {ears}. | I can't hear – my {ear} hurts.
+body || Move your {body}! | The human {body} is amazing. | A snake has a long {body}. | My {body} is tired.
+drank || We {drank} tea. | She {drank} all the water. | The cat {drank} the milk. | I {drank} too much juice.
+found || We {found} a coin. | She {found} her cat. | I {found} the answer! | They {found} a baby seal.
+put || She {put} the cake on the table. | We {put} the toys away yesterday. | Where did you put it? – I {put} it in the box. | He {put} on his shoes.
+sat || I {sat} next to Ava. | The cat {sat} on my bed. | We {sat} in the garden. | She {sat} on a rock.
+threw || She {threw} the ball. | I {threw} the paper away. | We {threw} stones into the sea. | Who {threw} that?
+woke up || She {woke up} early. | We {woke up} at six. | The baby {woke up}. | I {woke up} late today.
+sun || The {sun} is shining. | I like the {sun}. | Don't look at the {sun}. | We sat in the {sun}.
+(to) go down || The ship {goes down}. | Let's {go down} to the beach. | Prices {go down}. | We watch the sun {go down}.
+(to) steer || I {steer} my bike. | Who {steers} the ship? | {Steer} left! | Can I {steer}?
+only || He's {only} three. | It's {only} five o'clock. | The film starts {only} at eight. | She's {only} a baby.
+someone is right || You're {right}! | Mum is always {right}. | Am I {right}? | Yes, she's {right}.
+someone is wrong || You're {wrong}! | Sorry, I was {wrong}. | Is he {wrong}? | No, you're {wrong}.
+front || The {front} of the house is red. | Sit in the {front}. | Look at the {front} of the card. | The {front} door is open.
+Did you get it? || Did you {get} the joke? | I don't {get} it. | Now I {get} it! | Do you {get} it?
+slow || My computer is {slow}. | Don't be so {slow}! | The turtle is {slow}. | The music is {slow}.
+(to) hit sth. || The ball {hit} the window. | Don't {hit} your brother! | I {hit} my head. | The boat {hit} a rock.
+(to) pull || {Pull} the door! | Don't {pull} my hair! | The horse {pulls} the cart. | {Pull}, don't push!
+careful || Be {careful}! | Be {careful} on the road. | She's very {careful}. | Be {careful} with the glass.
+(to) be cold || Are you {cold}? | My hands {are cold}. | The baby {is cold}. | I'm {cold} – where's my jacket?
+(to) die || Fish {die} without water. | The flowers {die} in winter. | Don't let the plant {die}! | Old trees {die}.
+cage || The lion is in a {cage}. | Open the {cage}! | The bird flew out of the {cage}. | The {cage} is too small.
+poor || The {poor} dog is wet. | They are very {poor}. | {Poor} you! | The {poor} cat is hungry.
+(to) get || I {get} a present. | Can I {get} a drink? | You {get} a point. | I {get} lots of emails.
+before || Wash your hands {before} you eat. | Call me {before} you go. | I read {before} I sleep. | Think {before} you speak.
+soft || My bed is {soft}. | The rabbit is {soft}. | I like {soft} music. | The bread is {soft}.
+silky || The cat's fur is {silky}. | Her hair is {silky}. | Silky's skin is {silky}. | The dress is {silky}.
+by the sea || I want a house {by the sea}. | Grandma lives {by the sea}. | We had a holiday {by the sea}. | It's windy {by the sea}.
+(to) feel || How do you {feel}? | I {feel} sick. | {Feel} the soft fur. | I {feel} great today!
+face || Wash your {face}. | She has a nice {face}. | Look at his {face}! | The seal has a round {face}.
+(to) look for sth. || What are you {looking for}? | I'm {looking for} my cat. | We {look for} shells on the beach. | {Look for} the answer in the text.
+broke || The window {broke}. | I {broke} my arm. | She {broke} a cup. | He {broke} my pencil.
+caught || The cat {caught} a mouse. | I {caught} the bus. | She {caught} a cold. | We {caught} a fish.
+fought || The boys {fought} in the playground. | They {fought} for the ball. | My brothers {fought} all day. | The dogs {fought}.
+grew || The tree {grew} very big. | She {grew} up in Plymouth. | My hair {grew} long. | We {grew} carrots.
+read || She {read} the letter. | We {read} the story in class. | He {read} the paper. | I {read} the whole book yesterday.
+sent || She {sent} me a text. | We {sent} a postcard. | He {sent} a photo of Silky. | I {sent} the letter yesterday.
+slept || The baby {slept} all night. | We {slept} in a tent. | She {slept} badly. | The cat {slept} on the sofa.
+understood || I {understood} everything. | She {understood} the question. | We {understood} the joke. | He {understood} me.
+wore || I {wore} my new shoes. | He {wore} a hat. | We {wore} our uniforms. | She {wore} jeans.
+trip || We went on a {trip} to the zoo. | The {trip} was great. | Have a nice {trip}! | Our school {trip} is in June.
+ferry || The {ferry} is big. | We take the {ferry} to France. | The {ferry} leaves at nine. | Silky swims next to the {ferry}.
+(to) run after sb. || The dog runs {after} the cat. | Don't run {after} the bus! | I ran {after} Jake. | The kids run {after} the ball.
+fast || Don't drive so {fast}! | The seal swims {fast}. | I can run {fast}. | My dog is {fast}.
+at the moment || {At the moment} I'm reading. | She's not here {at the moment}. | It's raining {at the moment}. | What are you doing {at the moment}?
+a kind of ... || A seal is a {kind} of animal. | What {kind} of music do you like? | It's a {kind} of cake. | Pizza is my favourite {kind} of food.
+rucksack || My {rucksack} is heavy. | Put it in your {rucksack}. | Where's my {rucksack}? | I need a new {rucksack}.
+(to) be over || The game {is over}. | The film {is over}. | School {is over}! | The party {was over} at nine.
+(to) laugh || Don't {laugh}! | We always {laugh} a lot. | Why do you {laugh}? | My baby sister {laughs} a lot.
+almost || I'm {almost} ready. | It's {almost} Christmas. | We're {almost} there! | I {almost} forgot!
+(It's) my turn. || It's my {turn}! | Whose {turn} is it? | Wait for your {turn}. | It's Jake's {turn} now.
+(to) smell sth. || {Smell} this flower! | The dog is {smelling} the ground. | Can you {smell} the sea? | I like to {smell} fresh bread.
+talk || Her {talk} was great. | I'm nervous about my {talk}. | The {talk} is about seals. | Listen to the {talk}.
+sleepover || I had a {sleepover} at Jake's. | Can we have a {sleepover}? | The {sleepover} was fun. | I'm going to a {sleepover} on Friday.
+bad || That's a {bad} idea. | I had a {bad} day. | The film was {bad}. | Is it {bad}?
+shark || The {shark} is big. | I saw a {shark}! | {Sharks} live in the sea. | Are {sharks} dangerous?
+at last || {At last}, the holidays! | {At last}, I found my keys! | We're home {at last}. | {At last}, it stopped raining.
+blond (bei Frauen oft: blonde) || His hair is {blond}. | The boy is {blond}. | My dog has {blond} fur. | My cousin is {blond}.
+(to) take photos || I love to {take photos}. | Can you {take photos} of us? | We {take photos} at the zoo. | Don't {take photos} in the museum.
+first || {First}, open your book. | Wash your hands {first}. | {First} we eat, then we play. | I was here {first}!
+interesting || That's very {interesting}. | The book is {interesting}. | Seals are {interesting} animals. | What an {interesting} idea!
+line || Read the first {line}. | Write on the {line}. | Stand in a {line}. | Look at {line} 5.
+the UK (the United Kingdom) || London is the capital of {the UK}. | I live in {the UK}. | {The UK} has four countries. | Have you been to {the UK}?
+the biggest ... || London is {the biggest} town in England. | This is {the biggest} cake! | Who is {the biggest} in your class? | It's {the biggest} ship in the harbour.
+coast || We drove along the {coast}. | The {coast} is very nice. | There are seals on the {coast}. | We live near the {coast}.
+planet || Earth is our {planet}. | Mars is a red {planet}. | Save the {planet}! | How many {planets} are there?
+ocean || The {ocean} is big. | Sharks live in the {ocean}. | Let's swim in the {ocean}. | The Atlantic {Ocean} is near Plymouth.
+centre || The museum is in the {centre}. | Meet me in the town {centre}. | There's a castle in the {centre}. | The {centre} of Plymouth is nice.
+snack || Can I have a {snack}? | Apples are a good {snack}. | I take a {snack} to school. | Let's buy a {snack}.
+price || The {price} is too high. | What's the {price}? | The {price} is on the box. | Good {price}!
+important || This is {important}! | School is {important}. | It's {important} to sleep. | Is it {important}?
+sign || Read the {sign}. | The {sign} says "Stop". | There's a {sign} on the door. | Look at that {sign}!
+the same as ... || Your shoes are {the same} as mine. | I'm {the same} age as you. | It's {the same} as yesterday. | My bag is {the same} colour as yours.
+chose || She {chose} a book. | We {chose} a name for the dog. | He {chose} the blue one. | They {chose} pizza.
+gave || I {gave} her a card. | He {gave} me a hug. | She {gave} the dog a bone. | We {gave} Silky a fish.
+knew || She {knew} my name. | We {knew} it! | He {knew} the way. | I {knew} you could do it.
+sold || She {sold} her bike. | They {sold} the house. | The shop {sold} all the bread. | He {sold} fish at the market.
+spoke || She {spoke} to me. | We {spoke} English all day. | He {spoke} very fast. | They {spoke} on the phone.
+told || She {told} me a secret. | He {told} the truth. | I {told} you! | Mum {told} me to clean my room.
+not ... yet || I'm not hungry {yet}. | The film hasn't started {yet}. | I don't know {yet}. | It's not dark {yet}.
+(to) agree with sb. || Do you {agree} with me? | I don't {agree} with you. | My mum {agrees} with me. | We {agree} with Jake.
+(to) agree on sth. || Let's {agree} on a film. | We can't {agree} on a name. | We {agree} on pizza. | Can we {agree} on a time?
+(to) smuggle || They {smuggle} pepper. | The pirates {smuggle} gold. | Don't {smuggle} sweets into class! | People {smuggled} things in the past.
+village || The {village} is quiet. | We live in a {village}. | There's a church in the {village}. | The {village} is near the sea.
+(to) point to sth. || {Point} to the map. | Don't {point} at people! | She {points} to the door. | {Point} to the right answer.
+fat || The pig is {fat}. | Don't eat {fat} food. | My hamster is {fat}. | The seal is big and {fat}.
+under || The cat is {under} the table. | Look {under} your bed. | There's a crab {under} the rock. | The ball is {under} the car.
+(to) explain sth. to sb. || Please {explain} the game to me. | I can't {explain} it. | Can you {explain} the word? | The teacher {explains} the task.
+clever || What a {clever} dog! | That's a {clever} idea. | You're very {clever}. | The {clever} seal opens the box.
+(to) draw || I like to {draw}. | {Draw} a cat! | Can you {draw} a horse? | I {draw} in my free time.
+(to) go on || Please {go on}. | {Go on} reading. | We {go on} with the lesson. | {Go on}, I'm listening.
+tourist || The {tourists} take photos. | I'm a {tourist} in London. | The {tourist} asks for the way. | Many {tourists} come in summer.
+century || We live in the 21st {century}. | The church is from the 12th {century}. | A {century} is 100 years. | It's a very old {century}.
+lonely || I feel {lonely}. | The dog is {lonely}. | Don't be {lonely}! | The baby seal was {lonely}.
+pepper || Do you want {pepper}? | Too much {pepper}! | Pass me the {pepper}, please. | {Pepper} makes me sneeze.
+expensive || The bike is {expensive}. | London is {expensive}. | This shop is too {expensive}. | Is it {expensive}?
+cheap || The ice cream is {cheap}. | This shop is {cheap}. | I want a {cheap} ticket. | It's not {cheap}.
+goods || The {goods} are on the ship. | They sell {goods} at the market. | The {goods} come from China. | Pack the {goods}!
+(to) hide || Let's {hide}! | Where can I {hide}? | {Hide} the present! | The cat {hides} under the bed.
+check || The {check} is on Friday. | We do a {check} every week. | Let's do a spelling {check}. | The teacher does a {check}.
+(to) check || {Check} your spelling! | Can you {check} my homework? | {Check} the time. | I {check} my bag.
+subtitle || Turn on the {subtitles}. | I can't read the {subtitles}. | The film has German {subtitles}. | No {subtitles}, please.
+author || I like this {author}. | The {author} is from England. | She's a famous {author}. | The {author} writes about animals.
+paper || I need a piece of {paper}. | Write it on {paper}. | The {paper} is white. | Don't waste {paper}.
+word order || The {word order} is wrong. | Check the {word order}. | English {word order} is different. | Put the words in the right {word order}.
+sub-clause || Find the {sub-clause}. | A {sub-clause} can start with "when". | Underline the {sub-clause}. | This {sub-clause} starts with "because".
+(to) prepare sth. || Let's {prepare} dinner. | I {prepare} for the test. | Can you {prepare} the room? | We {prepare} a party.
+character || The main {character} is a seal. | Draw your favourite {character}. | Which {character} do you like? | The {character} is very funny.
+likes and dislikes || Write about your {likes and dislikes}. | What are your {likes and dislikes}? | We talk about our {likes and dislikes}. | Here are my {likes and dislikes}.
+keyword || Find the {keyword}. | Underline the {keywords}. | What's the {keyword}? | The {keyword} is "seal".
+letter || "A" is the first {letter}. | Write the {letter} "B". | How many {letters} are in your name? | The word has five {letters}.
+through || We walk {through} the park. | The cat runs {through} the door. | Look {through} the window. | The train goes {through} the tunnel.
+(to) copy || {Copy} the words into your book. | Don't {copy}! | Can I {copy} your notes? | {Copy} the sentence.
+phrase || This is a useful {phrase}. | Learn this {phrase}. | What does the {phrase} mean? | Write down the {phrase}.
+easy || The test is {easy}. | It's {easy}! | English is {easy} for me. | This is an {easy} game.
+(to) get off (the bus / boat) || We {get off} here. | {Get off} the boat! | Where do I {get off}? | {Get off} at the next stop.
+(to) get || How can I {get} to the station? | When do you {get} home? | We {get} to school at eight. | How do you {get} to the beach?
+play || We watched a {play}. | I'm in the school {play}. | The {play} was funny. | Let's write a {play}!
+scene || This {scene} is funny. | Read the last {scene}. | Who is in this {scene}? | The {scene} is at the harbour.
+farmer || The {farmer} has a tractor. | My uncle is a {farmer}. | The {farmer} gets up early. | The {farmer} sells eggs.
+rich || I want to be {rich}! | They are very {rich}. | Is he {rich}? | The {rich} man has a big house.
+soon || See you {soon}! | It's {soon} Christmas. | Come back {soon}! | The bus is here {soon}.
+dress || I like your {dress}. | Her {dress} is blue. | She has a new {dress}. | The {dress} is long.
+Good luck! || {Good luck} with your test! | {Good luck}, Jake! | {Good luck} in the final! | Thank you and {good luck}!
+(to) hold || {Hold} my hand! | Can I {hold} the baby? | {Hold} the ball! | {Hold} on!
+no one (or: nobody) || {No one} is at home. | {No one} knows. | {No one} likes rain. | {No one} came to the party.
+light || Turn off the {light}! | The {light} is too bright. | There's a {light} in the window. | I need more {light}.
+cart || The {cart} is full. | The horse pulls the {cart}. | Push the {cart}! | There are apples on the {cart}.
+like that || Don't talk {like that}! | Do it {like that}. | I like it {like that}. | Don't look at me {like that}!
+dangerous || Sharks are {dangerous}. | The road is {dangerous}. | It's {dangerous} to swim here. | Is it {dangerous}?
+sword || The knight has a {sword}. | Put down the {sword}! | The {sword} is very old. | He fights with a {sword}.
+Goodbye. || {Goodbye}, Grandma! | Say {goodbye}! | {Goodbye} and see you soon! | {Goodbye}, everyone!
+market || There's a {market} on Saturday. | Let's go to the {market}. | The {market} is busy. | I buy fruit at the {market}.
+(to) point sth. at sb. || Don't {point} the camera at me! | He {points} the torch at the door. | She {points} her finger at me. | Don't {point} that at me!
+prison || He was in {prison}. | The {prison} is old. | Thieves go to {prison}. | The castle was a {prison}.
+(to) fall || The leaves {fall} in autumn. | Be careful, don't {fall}! | I {fall} off my bike a lot. | The rain {falls}.
+(to) sneeze || Don't {sneeze} on me! | I {sneeze} a lot in spring. | Pepper makes me {sneeze}. | Why do you {sneeze}?
