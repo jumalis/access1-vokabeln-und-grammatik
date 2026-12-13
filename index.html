@@ -90,10 +90,23 @@ textarea{width:100%;min-height:90px;border-radius:12px;border:1px solid var(--li
 .plan h3{font-size:20px}.plan .goal{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .pbar{flex:1;min-width:140px;height:14px;background:var(--blue2);border-radius:99px;overflow:hidden}.pbar i{display:block;height:100%;background:var(--green)}
 .done-badge{color:var(--green);font-weight:700}
+.stats{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 12px}
+.stats>*{display:flex;align-items:center;gap:8px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:8px 14px;font-size:17px;min-height:48px;color:var(--ink)}
+.stats b{font:600 22px Fredoka,sans-serif}.stats small{color:var(--mut);font-size:13px}
+.ready{display:flex;align-items:center;gap:12px;flex-wrap:wrap;background:var(--blue2);border-radius:14px;padding:10px 14px}
+.ready b{font:600 30px Fredoka,sans-serif;color:var(--blue)}.ready .pbar{background:#fff}
+.bgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px;margin-top:12px}
+.bdg{background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:14px;text-align:center}
+.bdg .ic{font-size:40px;line-height:1.2}.bdg h4{margin:6px 0 2px;font-size:16px}.bdg p{margin:0;font-size:13px;color:var(--mut)}
+.bdg.off{opacity:.45;filter:grayscale(1)}.bdg .pbar{margin-top:8px;height:8px}
+#toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,140%);background:var(--ink,#1a2540);color:#fff;padding:14px 20px;border-radius:16px;font-size:18px;z-index:50;transition:transform .35s;max-width:90vw;text-align:center;box-shadow:0 8px 30px rgba(0,0,0,.25)}
+#toast.on{transform:translate(-50%,0)}
+#confetti{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:60;display:none}
 .plan input[type=date]{min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--bg);padding:6px 10px;font-size:17px}
 </style>
 <section id="home" class="view on">
   <div class="top"><h1>Access 1 · Vokabeln und Grammatik</h1><small>Vokabeln Here we go bis Unit 5 · Grammatik nach dem Grammar File</small></div>
+  <div class="stats" id="stats"></div>
   <div class="box plan" id="planBox" style="margin:0 0 14px"></div>
   <div class="tabs" role="tablist"><button role="tab" id="tabV" aria-selected="true">Vokabeln</button><button role="tab" id="tabG" aria-selected="false">Grammatik</button></div>
 
@@ -227,6 +240,12 @@ td.p{color:var(--mut);font-size:14px}
 .sheet .lsg td{height:auto;font-size:15px}
 @media print{body{background:#fff;padding:0}.wrap>*:not(#sheet){display:none!important}#sheet{display:block!important}.noprint{display:none!important}.sheet{padding:0}.pb{break-before:page}}
 </style>
+<section id="badges" class="view">
+  <div class="lt"><button id="bBBack">Zurück</button></div>
+  <h1 style="font-size:30px;color:var(--blue)">Abzeichen</h1><p class="sub" id="bSum"></p>
+  <div class="bgrid" id="bGrid"></div>
+</section>
+<div id="toast"></div><canvas id="confetti"></canvas>
 <section id="tres" class="view">
   <div class="card"><div class="res"><h2 style="margin:0 0 6px" id="tHead">Probe-Klassenarbeit</h2><div class="grade" id="tGrade"></div><p class="sub" id="tScore"></p><p class="note2">Notenschlüssel: ab 92 % = 1, ab 81 % = 2, ab 67 % = 3, ab 50 % = 4, ab 30 % = 5. Die Schule kann anders bewerten.</p></div>
   <ul class="tr" id="tList"></ul>
@@ -289,7 +308,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const MODES={deen:['Deutsch → Englisch schreiben',1],cloze:['Lückensatz schreiben',1],listen:['Hören und schreiben (Diktat)',1],ende:['Englisch → Deutsch schreiben',1],mcde:['Auswahl: englisches Wort',0],mcen:['Auswahl: deutsche Bedeutung',0],mccloze:['Auswahl: Lückensatz',0],flash:['Karteikarte umdrehen',0]};
 let ST={};
 function loadST(){try{ST=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){ST={}}
-  ST.cards=ST.cards||{};ST.gram=ST.gram||{};ST.days=ST.days||{};ST.sent=ST.sent||{};ST.tests=ST.tests||[];if(ST.daily==null)ST.daily=7;ST.modes=Object.assign(Object.fromEntries(Object.keys(MODES).map(m=>[m,true])),ST.modes||{});if(ST.size==null)ST.size=20}
+  ST.cards=ST.cards||{};ST.gram=ST.gram||{};ST.days=ST.days||{};ST.sent=ST.sent||{};ST.tests=ST.tests||[];ST.badges=ST.badges||{};if(ST.daily==null)ST.daily=7;ST.modes=Object.assign(Object.fromEntries(Object.keys(MODES).map(m=>[m,true])),ST.modes||{});if(ST.size==null)ST.size=20}
 loadST();
 let saveOK=true;const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ST));saveOK=true}catch(e){saveOK=false}};
 try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
@@ -342,7 +361,7 @@ function renderHome(){
   $('#bLearnS').textContent=items.length||examActive()?(learnN?`${dueN} fällige + ${newN} neue Wörter`:'Tagesziel erreicht – super!'):'Erst unten Teile auswählen';
   $('#bLearn').disabled=!learnN;$('#bTrain').disabled=!items.length;$('#bTest').disabled=!items.length&&!examActive();{const vt=examActive()&&ST.exam.type==='vt';$('#bTest').firstChild.textContent=vt?'Probe-Vokabeltest':'Probe-Klassenarbeit';$('#bTest').querySelector('small').textContent=vt?'20 Wörter ohne Tipps – mit Note':'Wörter, Grammatik und Sätze – mit Note'}
   const su=selUnits(),ns=SENT.filter(x=>su.has(x.u)).length;$('#bSentS').textContent=ns?`${ns} Sätze aus den ausgewählten Units`:'Erst unten Teile auswählen';$('#bSent').disabled=!ns;
-  renderPlan(P);
+  renderPlan(P);renderStats();if(DATA.length&&renderHome.ready)celebrate(P);renderHome.ready=true;
   const openU=[...document.querySelectorAll('#units .unit.open')].map(x=>x.dataset.u);
   $('#units').innerHTML=UNITS.map((u,ui)=>{const all=u.parts.every(p=>SEL.has(u.name+'|'+p.name)),some=u.parts.some(p=>SEL.has(u.name+'|'+p.name));
     return `<div class="unit${openU.includes(String(ui))?' open':''}" data-u="${ui}"><div class="uh"><label><input type="checkbox" data-unit="${ui}" ${all?'checked':''} ${!all&&some?'data-some="1"':''}>${esc(u.name)} <span class="cnt">${u.n} Wörter</span></label><button data-open="${ui}" aria-expanded="false">Teile</button></div>
@@ -364,7 +383,10 @@ function renderPlan(P){const box=$('#planBox'),nt=dayGet('nw'),rv=dayGet('rv');
       <div style="display:flex;flex-wrap:wrap;gap:6px">${et.map(id=>{const sc=gScore(id),ok=gSits(id);return `<span class="chip" style="padding:4px 10px;border-radius:99px;font-size:14px;background:${ok?'#e3f4ea':sc==null?'var(--blue2)':'#fdecec'};color:${ok?'var(--green)':sc==null?'var(--mut)':'var(--red)'}">${ok?'✓ ':''}${esc(G.T[id].name)}${sc==null?' · neu':ok?'':' · '+Math.round(sc*100)+' %'}</span>`}).join('')}</div>
       <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="pri" id="bGramExam">Grammatik für die Arbeit üben</button></div>
       <div class="note2">Ein Thema sitzt, wenn mindestens 8 der letzten 10 Aufgaben richtig waren (mindestens 6 Aufgaben).</div>`}
-    box.innerHTML=`<h3>${examName()} am ${dNice(ST.exam.date)} · ${esc(units)}</h3>
+    const rd=readiness(),rdP=rd==null?null:Math.round(rd*100),rdD=ST.days[today()]=ST.days[today()]||{};if(rdP!=null&&rdD.rd!==rdP){rdD.rd=rdP;save()}
+    let prev=null;for(let i=1;i<=7&&prev==null;i++){const x=ST.days[dAdd(today(),-i)];if(x&&x.rd!=null)prev=x.rd}
+    const ready=rdP==null?'':`<div class="ready"><span>Bereit für ${ST.exam.type==='vt'?'den Vokabeltest':'die Arbeit'}:</span><b>${rdP} %</b><div class="pbar"><i style="width:${rdP}%"></i></div>${prev!=null&&rdP>prev?`<span class="done-badge">+${rdP-prev} % seit dem letzten Mal</span>`:''}</div>`;
+    box.innerHTML=`<h3>${examName()} am ${dNice(ST.exam.date)} · ${esc(units)}</h3>${ready}
       <h3 style="font-size:18px;margin-top:6px">Vokabeln</h3>
       <div class="goal"><span><b>${seen}</b> von ${ex.length} Wörtern schon gelernt · <b>${got}</b> sitzen</span><div class="pbar"><i style="width:${ex.length?Math.round(seen/ex.length*100):0}%"></i></div></div>
       <div>${today()===ST.exam.date?`Heute ist der ${examName()} – nur noch wiederholen. Viel Glück!`:left?`Noch <b>${left}</b> neue Wörter, verteilt auf ${days} ${days===1?'Tag':'Tage'}: heute noch <b>${todayLeft}</b> neue${P.due.length?` und <b>${P.due.length}</b> Wiederholungen`:''}.`:`Alle Wörter sind einmal gelernt. ${P.due.length?`Heute noch <b>${P.due.length}</b> Wiederholungen.`:'<span class="done-badge">Für heute alles erledigt.</span>'} Tipp: ${ST.exam.type==='vt'?'Probe-Vokabeltest':'Probe-Klassenarbeit'} schreiben!`}</div>
@@ -613,7 +635,7 @@ function finishT(){const it=TQ.items,n=it.length,r=it.filter(c=>c.ok).length,p=M
   $('#tHead').textContent=TQ.vt?'Probe-Vokabeltest':'Probe-Klassenarbeit';ST.tests.push({d:today(),p,note,n,r,vt:TQ.vt||undefined});dayRec('t');save();
   $('#tGrade').textContent='Note '+note;$('#tScore').textContent=`${r} von ${n} Aufgaben richtig (${p} %)`;
   $('#tList').innerHTML=it.map((c,i)=>`<li class="${c.ok?'':'no'}"><div class="q">${i+1}. ${esc(c.q)}</div>${c.ok?`<div><b>${esc(c.your)}</b> ✓</div>`:`<div class="y">Deine Antwort: <s>${esc(c.your||'–')}</s></div><div>Richtig: <b>${esc(c.sol)}</b></div>`}</li>`).join('');
-  show('tres');TQ=null}
+  show('tres');TQ=null;const nb=checkBadges();if(nb.length){confetti();chime();nb.forEach(b=>toast(`${b.ic} Neues Abzeichen: ${b.name}`))}}
 
 /* ---------- Elternansicht ---------- */
 function problemWords(max){return DATA.filter(it=>st(it)&&st(it).w).sort((a,b)=>(st(b).w-st(b).r*.3)-(st(a).w-st(a).r*.3)).slice(0,max)}
@@ -638,6 +660,54 @@ function renderSheet(){let words=problemWords(25);const note=words.length<10?'No
   ${ss.length?`<h3 style="margin-top:18px">2. Übersetze ins Englische.</h3><table><tbody>${ss.map((x,i)=>`<tr><td style="width:2.5em">${i+1}.</td><td>${esc(x.de)}<br>&nbsp;</td></tr>`).join('')}</tbody></table>`:''}
   <div class="pb"><h3 style="margin-top:22px">Lösungen</h3><table class="lsg"><tbody>${words.map((it,i)=>`<tr><td style="width:2.5em">${i+1}.</td><td>${esc(it.de)}</td><td><b>${esc(it.en)}</b></td></tr>`).join('')}${ss.map((x,i)=>`<tr><td>S${i+1}.</td><td>${esc(x.de)}</td><td><b>${esc(x.en[0])}</b></td></tr>`).join('')}</tbody></table></div>`;show('sheet')}
 
+
+/* ---------- Motivation: Serie, Bereitschaft, Abzeichen, Feiern ---------- */
+const active=d=>{const x=ST.days[d];return !!x&&((x.nw||0)+(x.rv||0)+(x.g||0)+(x.s||0)+(x.t||0))>0};
+const weekKey=d=>{const x=new Date(d+'T12:00'),day=(x.getDay()+6)%7;return dAdd(d,-day)};
+function streak(){const ds=Object.keys(ST.days).filter(active).sort();if(!ds.length)return{n:0,joker:false,todayDone:false};
+  const first=ds[0],used={};let n=0,d=today();const todayDone=active(d);if(!todayDone)d=dAdd(d,-1);
+  while(d>=first){if(active(d))n++;else{const w=weekKey(d);if(used[w])break;used[w]=1}d=dAdd(d,-1)}
+  return{n,joker:!!used[weekKey(today())],todayDone}}
+const wordVal=it=>{const b=(st(it)||{}).b||0;return b>=3?1:b===2?.7:b===1?.3:0};
+function readiness(){if(!examActive())return null;const ex=DATA.filter(inExam);if(!ex.length)return null;
+  const v=ex.reduce((a,it)=>a+wordVal(it),0)/ex.length,et=examTopics();
+  if(!et.length)return v;const g=et.reduce((a,id)=>{if(gSits(id))return a+1;const h=(ST.gram[id]||{}).r||[];return a+(h.length?gScore(id)*Math.min(1,h.length/6)*.8:0)},0)/et.length;
+  return .65*v+.35*g}
+const seenN=()=>DATA.filter(it=>st(it)&&st(it).b).length,sureN=()=>DATA.filter(it=>st(it)&&st(it).b>=3).length;
+const unitDone=u=>{const its=DATA.filter(it=>it.u===u);return [its.filter(it=>st(it)&&st(it).b>=2).length,its.length]};
+const sentOk=()=>Object.values(ST.sent).reduce((a,x)=>a+(x.r||0),0);
+function BADGES(){const sk=streak().n,gs=GIDS.filter(gSits).length,best=ST.tests.length?Math.min(...ST.tests.map(t=>t.note)):9,sn=seenN();
+  const L=[['start','🚀','Los geht’s','die erste Runde geschafft',Object.keys(ST.days).some(active)?1:0,1],
+  ['w50','📗','50 Wörter','50 Wörter gelernt',sn,50],['w100','📘','100 Wörter','100 Wörter gelernt',sn,100],['w250','📚','250 Wörter','250 Wörter gelernt',sn,250],['w500','🏛️','500 Wörter','500 Wörter gelernt',sn,500],
+  ['s100','💪','100 sitzen','100 Wörter in Fach 3 oder höher',sureN(),100],
+  ...UNITS.map(u=>{const [a,b]=unitDone(u.name);return['u_'+u.name,'🏁',u.name+' komplett','alle Wörter mindestens in Fach 2',a,b]}),
+  ['g1','🧩','Erstes Thema','ein Grammatikthema sitzt',gs,1],['g5','🧠','5 Themen','5 Grammatikthemen sitzen',gs,5],['gall','👑','Grammatik-Profi','alle '+GIDS.length+' Themen sitzen',gs,GIDS.length],
+  ['st3','🔥','3 Tage Serie','3 Tage hintereinander geübt',sk,3],['st7','🔥','7 Tage Serie','eine Woche hintereinander',sk,7],['st14','🌟','14 Tage Serie','zwei Wochen hintereinander',sk,14],['st30','🏆','30 Tage Serie','einen Monat hintereinander',sk,30],
+  ['sent25','✍️','25 Sätze','25 Sätze richtig übersetzt',sentOk(),25],
+  ['t2','🎯','Gut vorbereitet','Probe-Test mit Note 2 oder besser',best<=2?1:0,1],['t1','🥇','Volltreffer','Probe-Test mit Note 1',best<=1?1:0,1]];
+  return L.map(([id,ic,name,desc,v,goal])=>({id,ic,name,desc,v:Math.min(v,goal),goal,got:!!ST.badges[id]||v>=goal}))}
+function checkBadges(){const nw=[];for(const b of BADGES())if(b.got&&!ST.badges[b.id]){ST.badges[b.id]=today();nw.push(b)}if(nw.length)save();return nw}
+function renderStats(){const sk=streak(),bs=BADGES(),got=bs.filter(b=>b.got).length;
+  $('#stats').innerHTML=`<div>🔥 <b>${sk.n}</b> <span>${sk.n===1?'Tag':'Tage'} Serie<br><small>${sk.todayDone?'heute schon geübt':sk.n?'heute noch üben!':'heute anfangen!'}${sk.joker?' · Joker verbraucht':' · 1 Joker/Woche'}</small></span></div>
+  <button id="bBadges">🏅 <b>${got}</b> <span>von ${bs.length} Abzeichen</span></button>`}
+function renderBadges(){const bs=BADGES(),got=bs.filter(b=>b.got).length;$('#bSum').textContent=`${got} von ${bs.length} Abzeichen gesammelt`;
+  $('#bGrid').innerHTML=bs.map(b=>`<div class="bdg${b.got?'':' off'}"><div class="ic">${b.ic}</div><h4>${esc(b.name)}</h4><p>${esc(b.desc)}</p>${b.got?`<p>${ST.badges[b.id]?dNice(ST.badges[b.id]):''}</p>`:b.goal>1?`<div class="pbar"><i style="width:${Math.round(b.v/b.goal*100)}%"></i></div><p>${b.v} / ${b.goal}</p>`:''}</div>`).join('');show('badges')}
+let toastT=0,toastQ=[];
+function toast(m){toastQ.push(m);if(toastQ.length===1)toastNext()}
+function toastNext(){if(!toastQ.length)return;const t=$('#toast');t.textContent=toastQ[0];t.classList.add('on');clearTimeout(toastT);toastT=setTimeout(()=>{t.classList.remove('on');setTimeout(()=>{toastQ.shift();toastNext()},400)},2800)}
+function chime(){try{const A=window.AudioContext||window.webkitAudioContext;if(!A)return;const a=chime.ctx||(chime.ctx=new A());[523.25,659.25,783.99,1046.5].forEach((f,i)=>{const o=a.createOscillator(),g=a.createGain();o.type='triangle';o.frequency.value=f;const t0=a.currentTime+i*.11;g.gain.setValueAtTime(0,t0);g.gain.linearRampToValueAtTime(.18,t0+.02);g.gain.exponentialRampToValueAtTime(.001,t0+.5);o.connect(g);g.connect(a.destination);o.start(t0);o.stop(t0+.55)})}catch(e){}}
+function confetti(){if(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches)return;const c=$('#confetti'),x=c.getContext('2d');c.style.display='block';
+  const W=c.width=innerWidth,H=c.height=innerHeight,cols=['#1a5fb4','#2e9e5b','#f5b400','#e8493f','#8e5bd8','#19a3c4'];
+  const P=Array.from({length:150},()=>({x:W/2+(Math.random()-.5)*W*.3,y:H*.35,vx:(Math.random()-.5)*14,vy:-Math.random()*14-4,r:Math.random()*6+4,c:cols[Math.random()*cols.length|0],a:Math.random()*6,va:(Math.random()-.5)*.4}));
+  const t0=performance.now();(function f(t){const k=(t-t0)/2400;x.clearRect(0,0,W,H);for(const p of P){p.vy+=.35;p.vx*=.99;p.x+=p.vx;p.y+=p.vy;p.a+=p.va;x.save();x.globalAlpha=Math.max(0,1-k);x.translate(p.x,p.y);x.rotate(p.a);x.fillStyle=p.c;x.fillRect(-p.r/2,-p.r/4,p.r,p.r/2);x.restore()}
+    if(k<1)requestAnimationFrame(f);else{x.clearRect(0,0,W,H);c.style.display='none'}})(t0)}
+function celebrate(P){const t=today(),d=ST.days[t]=ST.days[t]||{},msgs=[];
+  const vGoal=active(t)&&!P.due.length&&!P.neu.length&&(dayGet('nw')+dayGet('rv'))>0;
+  if(vGoal&&!d.cv){d.cv=1;msgs.push('🎉 Vokabel-Tagesziel geschafft!')}
+  if(examTopics().length&&dayGet('g')>=gramGoal()&&!d.cg){d.cg=1;msgs.push('🎉 Grammatik-Tagesziel geschafft!')}
+  for(const b of checkBadges())msgs.push(`${b.ic} Neues Abzeichen: ${b.name}`);
+  if(msgs.length){save();confetti();chime();msgs.forEach(toast)}}
+
 /* ---------- Ereignisse ---------- */
 document.addEventListener('click',e=>{const t=e.target.closest('button,[data-unit],[data-sec],[data-m],[data-gt],[data-gunit]');if(!t)return;
   if(t.dataset.say!=null){speak(t.dataset.say);return}
@@ -657,7 +727,8 @@ document.addEventListener('click',e=>{const t=e.target.closest('button,[data-uni
   case'bSent':return startS();case'bTest':return startTest();case'bTNext':return tNext();
   case'bTUndo':{const c=TQ.items[TQ.i];c.built.pop();renderTT();return}
   case'bTHome':show('home');renderHome();return;
-  case'bParents':return renderParents();case'bPBack':case'bSBack':show('home');return;
+  case'bParents':return renderParents();
+  case'bBadges':return renderBadges();case'bBBack':show('home');renderHome();return;case'bPBack':case'bSBack':show('home');return;
   case'bSheet':return renderSheet();
   case'bPrint':{try{if(window.self!==window.top)throw 0;window.print()}catch(err){$('#printMsg').textContent='Drucken geht in der GitHub-Version: Safari → Teilen → Drucken.'}return}
   case'bExamEdit':{const f=$('#examForm')||$('#planBox');f.innerHTML=examFormHTML();return}

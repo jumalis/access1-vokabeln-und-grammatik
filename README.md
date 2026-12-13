@@ -16,6 +16,13 @@ Vokabel- und Grammatiktrainer für *Access 1* (Englisch, 5. Klasse), ähnlich wi
 - **Plan für Klassenarbeit oder Vokabeltest:** Art wählen (Klassenarbeit = Vokabeln + Grammatik, Vokabeltest = nur Vokabeln), Datum eintragen, Teile auswählen. Bei einer Klassenarbeit zeigt der Plan zusätzlich die Grammatikthemen der Units, ein tägliches Aufgabenziel und welche Themen sitzen (mindestens 8 der letzten 10 richtig). Der Probe-Test passt sich an (Vokabeltest: 20 Wörter).
 - **Ablauf:** Datum eintragen, die Teile auswählen, fertig. Bis zum Termin werden alle neuen Wörter dieser Teile auf die verbleibenden Tage verteilt (ohne Tagesgrenze), und jedes gelernte Wort kommt spätestens am Tag vor der Arbeit noch einmal dran. Nach dem Termin gilt automatisch wieder das Tagesziel.
 
+## Motivation
+
+- **Lernserie:** zählt die Tage hintereinander mit Übung; ein verpasster Tag pro Woche (Montag bis Sonntag) wird als Joker überbrückt.
+- **Bereit für die Arbeit:** Prozentwert im Plan aus Vokabeln (Fach 1 = 30 %, Fach 2 = 70 %, ab Fach 3 = 100 %) und bei Klassenarbeiten Grammatik (65 % Vokabeln, 35 % Grammatik), mit Vergleich zum letzten Übungstag.
+- **Abzeichen:** 22 Abzeichen für gelernte Wörter, komplette Units, Grammatikthemen, Serien, Sätze und Probe-Tests.
+- **Feiern:** Konfetti und kurzer Ton, wenn ein Tagesziel geschafft oder ein Abzeichen neu ist.
+
 ## Sätze übersetzen
 
 184 Sätze (Here we go bis Unit 5) zum Übersetzen Deutsch → Englisch, passend zu Vokabeln und Grammatik der Units, oft mit mehreren richtigen Lösungen (`uebersetzen.txt`).
