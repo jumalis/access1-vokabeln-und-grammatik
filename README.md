@@ -4,15 +4,15 @@ Vokabel- und Grammatiktrainer für *Access 1* (Englisch, 5. Klasse), ähnlich wi
 
 ## Vokabeln
 
-- 944 Wörter von „Here we go“ bis Unit 5, jedes mit **5 Beispielsätzen**. Bei jeder Abfrage wird ein anderer Satz gewählt, damit man sich nicht den Satz statt des Wortes merkt.
-- **9 Abfragearten**, die pro Wort abwechseln (die zwei zuletzt benutzten werden ausgelassen):
-  Deutsch → Englisch schreiben · Lückensatz schreiben · Hören und schreiben (Diktat) · Englisch → Deutsch schreiben · Buchstabensalat · Multiple Choice (englisches Wort / deutsche Bedeutung / Lückensatz) · Karteikarte (beide Richtungen)
-- **Strenge Rechtschreibprüfung:** jeder Buchstabe zählt; Groß-/Kleinschreibung, Satzzeichen, „a/an“ und „(to)“ werden ignoriert. Bei Fehlern werden die falschen Buchstaben markiert, und das Wort muss einmal richtig abgeschrieben werden.
-- **Lernkartei mit 5 Fächern** (Wiederholung nach 1, 2, 4, 8, 16 Tagen). Leichte Abfragearten (Auswahl, Karteikarte, Buchstabensalat) bringen ein Wort höchstens bis Fach 2 – weiter kommt es nur, wenn es richtig **geschrieben** wurde.
+- 944 Wörter, neue Wörter kommen gemischt aus allen ausgewählten Teilen, von „Here we go“ bis Unit 5, jedes mit **5 Beispielsätzen**. Bei jeder Abfrage wird ein anderer Satz gewählt, damit man sich nicht den Satz statt des Wortes merkt.
+- **8 Abfragearten**, die pro Wort abwechseln (die zwei zuletzt benutzten werden ausgelassen):
+  Deutsch → Englisch schreiben · Lückensatz schreiben · Hören und schreiben (Diktat) · Englisch → Deutsch schreiben · Multiple Choice (englisches Wort / deutsche Bedeutung / Lückensatz) · Karteikarte (beide Richtungen)
+- **Strenge Rechtschreibprüfung:** jeder Buchstabe zählt, ebenso Groß-/Kleinschreibung, Apostrophe, Bindestriche und Kommas (auch bei Deutsch). Nicht gewertet werden nur Satzzeichen am Satzende, Leerzeichen sowie „a/an“ und „(to)“ am Anfang; Kurz- und Langform (don't / do not) gelten beide. Bei Fehlern werden die falschen Buchstaben markiert, und das Wort muss einmal richtig abgeschrieben werden.
+- **Lernkartei mit 5 Fächern** (Wiederholung nach 1, 2, 4, 8, 16 Tagen). Leichte Abfragearten (Auswahl, Karteikarte) bringen ein Wort höchstens bis Fach 2 – weiter kommt es nur, wenn es richtig **geschrieben** wurde.
 
 ## Grammatik
 
-22 Themen nach dem Grammar File (GF 1–17), z. B. be, there is/are, can, simple present, s-Genitiv, Häufigkeitsadverbien, simple past, Plural, present progressive, Wortstellung. Jede Aufgabe wird aus Vorlagen neu zusammengesetzt; Aufgabenformen: Lücke schreiben, Auswahl, „Welcher Satz ist richtig?“, Satz umformen, Wörter sortieren. Bei Grammatik zählen Apostrophe (Abby's ≠ Abbys).
+22 Themen nach dem Grammar File (GF 1–17), z. B. be, there is/are, can, simple present, s-Genitiv, Häufigkeitsadverbien, simple past, Plural, present progressive, Wortstellung. Jede Aufgabe wird aus Vorlagen neu zusammengesetzt; Aufgabenformen: Lücke schreiben, Auswahl, „Welcher Satz ist richtig?“, Satz umformen, Wörter sortieren. Auch hier zählen Groß-/Kleinschreibung und Apostrophe (Abby's ≠ Abbys, Does ≠ does am Satzanfang).
 
 ## Speichern
 

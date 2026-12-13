@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Access 1 – Vokabeln und Grammatik</title>
-<meta name="claude:search" content="Ein Vokabel- und Grammatiktrainer für Access 1 (Englisch, 5. Klasse), ähnlich wie Anki oder Quizlet. Wörter werden abwechselnd geschrieben, gehört, als Lückensatz, Buchstabensalat, Multiple Choice oder Karteikarte abgefragt; eine Lernkartei mit fünf Fächern merkt sich den Stand. Grammatikaufgaben nach dem Grammar File werden immer neu zusammengesetzt. Große Karten in Schulbuch-Blau, fürs iPad gemacht.">
+<meta name="claude:search" content="Ein Vokabel- und Grammatiktrainer für Access 1 (Englisch, 5. Klasse), ähnlich wie Anki oder Quizlet. Wörter werden abwechselnd und mit strenger Rechtschreibprüfung geschrieben, gehört, als Lückensatz, Multiple Choice oder Karteikarte abgefragt; eine Lernkartei mit fünf Fächern merkt sich den Stand. Grammatikaufgaben nach dem Grammar File werden immer neu zusammengesetzt. Große Karten in Schulbuch-Blau, fürs iPad gemacht.">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-title" content="Vokabeln &amp; Grammatik">
@@ -210,11 +210,16 @@ td.p{color:var(--mut);font-size:14px}
 <script src="grammar.js"></script>
 <script>
 /*CORE*/
+/* Strenge Prüfung: Groß-/Kleinschreibung, Apostrophe, Bindestriche und Kommas zählen.
+   Nicht gewertet: Leerzeichen, Satzzeichen am Ende (. ! ?), „…“, sth./sb., (to), a/an am Anfang.
+   Kurz- und Langform gelten beide (don't = do not), aber nur richtig geschrieben. */
 const ACCEPT={"he/she/it isn't ... (= he/she/it is not)":["isn't","is not","he isn't","she isn't","it isn't"],"Mr Schwarz":["Mr"],"Mrs Schwarz":["Mrs"],"Miss Bell":["Miss"],"Silky's tour of Plymouth":["tour"],"Silky's song":["song"],"Silky's questions":["questions"],"at 14 Dean Street":["street"],"at 1 o'clock":["o'clock","at one o'clock"],"my favourite animal":["favourite"],"into the kitchen":["into"],"onto the boat":["onto"],"over 400 years":["over"],"all of Plymouth":["all of"],"(to) be good at kung fu":["be good at","good at"],"(to) text a friend":["text"],"That helped us a lot.":["a lot"],"It's about a seagull.":["it's about"],"(to) ask sb. to do sth.":["ask someone to do something"],"Let's go to England.":["let's"],"Listen, Justin.":["listen"],"Come on, Dad.":["come on"],"Guess what, Dad ...":["guess what"],"every day / colour / boat":["every"],"the missing words":["missing"],"(to) go by minibus":["by minibus"],"Simon says ...":["says"],"We're finished.":["finished"],"we can't ...":["can't","cannot"],"We couldn't go back.":["couldn't"],"someone is right":["right","is right"],"someone is wrong":["wrong","is wrong"],"the biggest ...":["biggest"],"a kind of ...":["kind of"],"the UK (the United Kingdom)":["UK","the United Kingdom","United Kingdom"],"about me / you / ...":["about"],"on Monday / Tuesday / ...":["on"],"(to) look happy / angry / ...":["look"],"(to) get angry / cold / ...":["get"],"very funny / wet / ...":["very"],"too late / cold / big / ...":["too"],"so cool / nice / ...":["so"],"last weekend / Friday / ...":["last"],"Which clubs / jokes / ...?":["which"],"this place / break / subject":["this"],"(to) have to go / work / ...":["have to"],"along the street / the river / ...":["along"],"the next picture / question":["next","the next"],"before school / lessons":["before"],"around the library / the beach":["around"],"in German / English":["in English"],"(to) explain sth. to sb.":["explain"],"(to) send sth. to sb.":["send"],"What programmes ...?":["what"],"Are there any ...?":["any"],"I'm from Plymouth.":["from"],"Welcome to Plymouth.":["welcome"],"(to) go with sth.":["go with"],"kilometre (km)":["km"],"kilogram, kilo (kg)":["kg"],"pound (£)":["£"],"pence (p)":["p"]};
-const CONTR=[[/\bcan't\b/g,'can not'],[/\bcannot\b/g,'can not'],[/\bwon't\b/g,'will not'],[/n't\b/g,' not'],[/'m\b/g,' am'],[/'re\b/g,' are'],[/'ll\b/g,' will'],[/'ve\b/g,' have'],[/\bi'd\b/g,'i would'],[/\b(it|that|what|there|she|he|who|where|here|how|let)'s\b/g,(m,a)=>a==='let'?'let us':a+' is']];
-function base(s){return s.toLowerCase().replace(/[’‘`´]/g,"'").replace(/\b(sth|sb)\b\.?/g,' ').replace(/\.\.\.|…/g,' ').replace(/-/g,' ').replace(/[^a-z0-9äöüß' ]/g,' ').replace(/\s+/g,' ').trim()}
+const CONTR=[[/\b([Cc])an't\b/g,'$1an not'],[/\b([Cc])annot\b/g,'$1an not'],[/\b([Ww])on't\b/g,'$1ill not'],[/n't\b/g,' not'],[/'m\b/g,' am'],[/'re\b/g,' are'],[/'ll\b/g,' will'],[/'ve\b/g,' have'],[/\b([Ii])'d\b/g,'$1 would'],[/\b([Ll])et's\b/g,'$1et us'],[/\b(it|that|what|there|she|he|who|where|here|how|It|That|What|There|She|He|Who|Where|Here|How)'s\b/g,'$1 is']];
+const apo=s=>s.replace(/[’‘`´]/g,"'");
+function sn(s){return apo(s).replace(/\b(sth|sb)\b\.?/g,' ').replace(/\.\.\.|…/g,' ').replace(/\s+/g,' ').trim().replace(/\s*[.!?]+$/,'').replace(/\s+([,;:])/g,'$1').trim()}
 function strip(s){return s.replace(/^to /,'').replace(/^(a|an) /,'').trim()}
-function normE(s){const b=base(s);let e=b;for(const[r,t]of CONTR)e=e.replace(r,t);return[strip(e.replace(/'/g,'').replace(/\s+/g,' ').trim()),strip(b.replace(/'/g,''))]}
+function expand(s){for(const[r,t]of CONTR)s=s.replace(r,t);return s.replace(/\s+/g,' ').trim()}
+function normE(s){const n=strip(sn(s));return[n,strip(expand(n))]}
 function combos(s){const g=[...s.matchAll(/\(([^)]*)\)/g)];if(!g.length||g.length>4)return[s];const out=[];for(let m=0;m<1<<g.length;m++){let i=0;out.push(s.replace(/\(([^)]*)\)/g,(x,c)=>(m>>i++&1)?c:'').replace(/\s+/g,' ').trim())}return out}
 function cleanDisp(s){return s.replace(/\s*\.\.\.|\s*…/g,'').replace(/^\.\.\.,?\s*/,'').replace(/[.!?]$/,'').replace(/\s+/g,' ').trim()}
 function enVariants(en){const extra=[];let s=en.replace(/\((?:or|kurz auch|bei Frauen oft):\s*([^)]+)\)/g,(m,x)=>{extra.push(x);return''}).replace(/\(=\s*([^)]+)\)/g,(m,x)=>{extra.push(x);return''}).replace(/\s+/g,' ').trim();
@@ -222,14 +227,20 @@ function enVariants(en){const extra=[];let s=en.replace(/\((?:or|kurz auch|bei F
   if(parts.length>1&&!c.includes('...')&&wc.every(w=>w===wc[0]))parts.forEach(p=>out.add(p));else{out.add(c);if(parts.length>1)out.add(parts[0])}
   for(const v of[...out])if(/^[^,]+(, [^, ]+)+$/.test(v)&&v.split(', ').every(p=>!p.includes(' ')))v.split(', ').forEach(p=>out.add(p))}
  extra.forEach(x=>out.add(x));(ACCEPT[en]||[]).forEach(x=>out.add(x));return[...out].map(cleanDisp).filter(Boolean)}
-function deNorm(s){return s.toLowerCase().replace(/ä/g,'ae').replace(/ö/g,'oe').replace(/ü/g,'ue').replace(/ß/g,'ss').replace(/\.\.\.|…/g,' ').replace(/[^a-z0-9 ]/g,' ').replace(/\s+/g,' ').trim().replace(/^(der|die|das|ein|eine|einen|sich) /,'')}
-function deVariants(de){const out=new Set();const top=de.replace(/\((?:in|im|bei|übliche|zusammengeklapptes|britische|Kleidung|Sonne|Film|etwas|wohin|Landstraße|vor|in einem)[^)]*\)/gi,'');for(const c of combos(top))for(const p of c.split(/\s*[\/;,]\s*/))if(p.trim())out.add(deNorm(p));for(const c of combos(de))out.add(deNorm(c));out.delete('');return[...out]}
+/* liefert die passende Variante oder null; .caseOnly=true wenn nur Groß/klein falsch ist */
+function checkEN(input,variants){const n=normE(input);if(!n[0])return null;
+  for(const v of variants){const m=normE(v);if(m[0]===n[0]||m[1]===n[1])return v}
+  const lo=x=>x.toLowerCase();for(const v of variants){const m=normE(v);if(lo(m[0])===lo(n[0])||lo(m[1])===lo(n[1])){checkEN.caseOnly=v;return null}}
+  checkEN.caseOnly=null;return null}
+function deNorm(s){return apo(s).replace(/\.\.\.|…/g,' ').replace(/[.!?]+\s*$/,'').replace(/\s+/g,' ').trim().replace(/^(der|die|das|ein|eine|einen|sich) /,'')}
+function deVariants(de){const out=new Set();const top=de.replace(/\((?:in|im|bei|übliche|zusammengeklapptes|britische|Kleidung|Sonne|Film|etwas|wohin|Landstraße|vor|in einem)[^)]*\)/gi,'').replace(/\/(innen|in|e|en|r|s)\b/g,'');
+  for(const c of combos(top))for(const p of c.split(/\s*[\/;,]\s*/))if(p.trim())out.add(deNorm(p));for(const c of combos(de))out.add(deNorm(c));out.delete('');return[...out]}
 function lev(a,b){const D=[];for(let i=0;i<=a.length;i++){D[i]=[i];for(let j=1;j<=b.length;j++)D[i][j]=i?Math.min(D[i-1][j]+1,D[i][j-1]+1,D[i-1][j-1]+(a[i-1]===b[j-1]?0:1)):j}return D}
-function checkEN(input,variants){const n=normE(input);if(!n[0])return null;for(const v of variants){const m=normE(v);if(m[0]===n[0]||m[1]===n[1]||m[0]===n[1]||m[1]===n[0])return v}return null}
-function checkDE(input,de){const n=deNorm(input);if(!n)return{ok:false};const vs=deVariants(de);if(vs.includes(n))return{ok:true};for(const v of vs){if(n.length>=5&&lev(n,v)[n.length][v.length]<=1)return{ok:true,near:true}}return{ok:false}}
-/* Grammatik: Apostrophe zählen (Abby's ≠ Abbys); Groß/klein und Satzzeichen am Ende egal */
-function gnorm(s){return s.toLowerCase().replace(/[’‘`´]/g,"'").replace(/[.!?,;:"“”]/g,' ').replace(/\s+/g,' ').trim()}
-function gexp(s){let e=gnorm(s);for(const[r,t]of CONTR)e=e.replace(r,t);return e.replace(/\s+/g,' ')}
+function checkDE(input,de){const n=deNorm(input);if(!n)return{ok:false};const vs=deVariants(de);if(vs.includes(n))return{ok:true};
+  const lo=n.toLowerCase();const c=vs.find(v=>v.toLowerCase()===lo);return c?{ok:false,caseOnly:c}:{ok:false}}
+/* Grammatik: gleiche strenge Regeln */
+function gnorm(s){return sn(s)}
+function gexp(s){return expand(sn(s))}
 function checkG(input,ans,wrong){const n=gnorm(input);if(!n)return null;if(ans.some(a=>gnorm(a)===n))return true;if((wrong||[]).some(w=>gnorm(w)===n))return false;const e=gexp(input);return ans.some(a=>gexp(a)===e)}
 /*ENDCORE*/
 </script>
@@ -365,26 +376,28 @@ function clozePrompt(it,x){const g=gapWord(it,x),same=!!checkEN(g,enVariants(it.
 function renderTiles(){const c=Q.cur;$('#tiles').innerHTML=c.letters.map((l,k)=>`<button class="tile${c.built.includes(k)?' used':''}" data-tile="${k}">${l.ch===' '?'␣':esc(l.ch)}</button>`).join('');
   $('#built').innerHTML=c.built.map(k=>`<button class="tile" data-untile="${k}">${c.letters[k].ch===' '?'␣':esc(c.letters[k].ch)}</button>`).join('')}
 const info=(it,x,showEn=true)=>`<div class="info">${showEn?`<div class="e">${esc(it.en)}${sayBtn(it.en)}</div>`:''}<div class="d">${esc(it.de)}</div><div class="x">${sentHTML(it,x)}</div>${it.n?`<div class="note">! ${esc(it.n)}</div>`:''}</div>`;
-function diffHTML(inp,target){const a=inp.toLowerCase().trim(),b=target,bl=b.toLowerCase(),D=lev(a,bl);let i=a.length,j=b.length;const out=[];
-  while(j>0){if(i>0&&a[i-1]===bl[j-1]&&D[i][j]===D[i-1][j-1]){out.push(esc(b[j-1]));i--;j--}else if(i>0&&D[i][j]===D[i-1][j-1]+1){out.push('<u>'+esc(b[j-1])+'</u>');i--;j--}else if(D[i][j]===D[i][j-1]+1){out.push('<u>'+esc(b[j-1])+'</u>');j--}else i--}
+function diffHTML(inp,target){const a=apo(inp).trim(),b=target,D=lev(a,b);let i=a.length,j=b.length;const out=[];
+  while(j>0){if(i>0&&a[i-1]===b[j-1]&&D[i][j]===D[i-1][j-1]){out.push(esc(b[j-1]));i--;j--}else if(i>0&&D[i][j]===D[i-1][j-1]+1){out.push('<u>'+esc(b[j-1])+'</u>');i--;j--}else if(D[i][j]===D[i][j-1]+1){out.push('<u>'+esc(b[j-1])+'</u>');j--}else i--}
   return out.reverse().join('').replace(/<u> <\/u>/g,'<u>&nbsp;</u>')}
 function answers(it,m,x){if(m==='cloze')return[gapWord(it,x),...enVariants(it.en).filter(v=>normE(v)[0]===normE(gapWord(it,x))[0])];const v=enVariants(it.en);if(m==='listen')return v;for(const o of BYDE[it.de]||[])if(o!==it)v.push(...enVariants(o.en));return v}
 function setNext(){Q.phase='right';const b=$('#bCheck');if(b){b.textContent='Weiter';b.focus()}}
+const CASEMSG='<p><b>Achte auf Groß- und Kleinschreibung und Apostrophe!</b></p>';
 function check(){
   if(Q.kind==='g')return checkGram();
   const c=Q.cur,it=c.it,m=c.mode,x=c.exi,a=$('#ans');if(Q.phase==='right'){commit();return}
   const val=a.value;if(!val.trim()){a.focus();return}
-  if(Q.phase==='wrong'){if(m==='ende'||checkEN(val,answers(it,m,x))){a.classList.remove('no');a.classList.add('ok');setNext()}else{a.classList.add('no');a.select()}return}
-  let ok,near=false,hit=null;
-  if(m==='ende'){const r=checkDE(val,it.de);ok=r.ok;near=r.near}else{hit=checkEN(val,answers(it,m,x));ok=!!hit}
+  if(Q.phase==='wrong'){const good=m==='ende'?checkDE(val,it.de).ok||deNorm(val)===c.target:!!checkEN(val,answers(it,m,x));if(good){a.classList.remove('no');a.classList.add('ok');setNext()}else{a.classList.add('no');a.select()}return}
+  let ok,hit=null,caseHit=null;
+  if(m==='ende'){const r=checkDE(val,it.de);ok=r.ok;caseHit=r.caseOnly||null}else{hit=checkEN(val,answers(it,m,x));ok=!!hit;caseHit=ok?null:checkEN.caseOnly}
   c.ok=ok;a.classList.add(ok?'ok':'no');
-  const low=val.toLowerCase(),target=m==='cloze'?gapWord(it,x):(enVariants(it.en).sort((p,q)=>lev(low,p.toLowerCase())[low.length][p.length]-lev(low,q.toLowerCase())[low.length][q.length])[0]||it.en);
+  const v0=apo(val).trim(),target=caseHit||(m==='cloze'?gapWord(it,x):m==='ende'?it.de:(enVariants(it.en).sort((p,q)=>lev(v0,p)[v0.length][p.length]-lev(v0,q)[v0.length][q.length])[0]||it.en));
+  c.target=target;
   const h=$('#bHint')||$('#bShow');if(h)h.remove();
   if(ok){const alt=hit&&m==='deen'&&!enVariants(it.en).includes(hit)?`<p>Auch richtig – hier ist aber gemeint: <b>${esc(it.en)}</b></p>`:'';
-    $('#fb').innerHTML=`<div class="fb ok"><h3>${near?'Fast richtig – zählt!':'Richtig!'}</h3>${near?`<p>Genau: <b>${esc(it.de)}</b></p>`:''}${alt}${info(it,x,m!=='ende')}</div>`;
+    $('#fb').innerHTML=`<div class="fb ok"><h3>Richtig!</h3>${alt}${info(it,x,m!=='ende')}</div>`;
     a.readOnly=true;setNext();if(ST.auto||m==='listen')speak(it.en)}
-  else if(m==='ende'){$('#fb').innerHTML=`<div class="fb no"><h3>Leider nicht</h3><p>Deine Antwort: ${esc(val)}</p>${info(it,x,false)}<div class="row"><button id="bOverride">Meine Antwort war richtig</button></div></div>`;a.readOnly=true;setNext()}
-  else{Q.phase='wrong';$('#fb').innerHTML=`<div class="fb no"><h3>Leider falsch</h3><p>Deine Antwort: <s>${esc(val)}</s></p><p style="margin:8px 0 0">Richtig:</p><div class="diff">${diffHTML(val,target)}</div>${info(it,x,true)}<p style="margin:10px 0 0"><b>Schreib das Wort jetzt einmal richtig ab.</b> <button class="ghost" id="bSkip">überspringen</button></p></div>`;
+  else if(m==='ende'&&!caseHit){$('#fb').innerHTML=`<div class="fb no"><h3>Leider nicht</h3><p>Deine Antwort: ${esc(val)}</p>${info(it,x,false)}<div class="row"><button id="bOverride">Meine Antwort war richtig</button></div></div>`;a.readOnly=true;setNext()}
+  else{Q.phase='wrong';$('#fb').innerHTML=`<div class="fb no"><h3>${caseHit?'Fast – aber nicht ganz richtig':'Leider falsch'}</h3>${caseHit?CASEMSG:''}<p>Deine Antwort: <s>${esc(val)}</s></p><p style="margin:8px 0 0">Richtig:</p><div class="diff">${diffHTML(val,target)}</div>${info(it,x,true)}<p style="margin:10px 0 0"><b>Schreib es jetzt einmal richtig ab.</b> <button class="ghost" id="bSkip">überspringen</button></p></div>`;
     a.value='';a.classList.remove('no');a.placeholder='Richtig abschreiben …';$('#bCheck').textContent='Prüfen';a.focus();if(ST.auto||m==='listen')speak(it.en)}
 }
 function pickOpt(k){const c=Q.cur;if(Q.phase!=='ask')return;const chosen=c.opts[k],ok=chosen===c.right;c.ok=ok;Q.phase='right';
@@ -430,11 +443,11 @@ function renderG(){
 function renderWTiles(){const c=Q.cur,t=c.task;$('#tiles').innerHTML=c.order.map(k=>`<button class="tile${c.built.includes(k)?' used':''}" data-wtile="${k}">${esc(t.words[k])}</button>`).join('');
   $('#built').innerHTML=c.built.map(k=>`<button class="tile" data-unwtile="${k}">${esc(t.words[k])}</button>`).join('')}
 function gFeedback(ok,val){const c=Q.cur,t=c.task;const full=t.ans[0];
-  $('#fb').innerHTML=`<div class="fb ${ok?'ok':'no'}"><h3>${ok?'Richtig!':'Leider falsch'}</h3>${!ok&&val?`<p>Deine Antwort: <s>${esc(val)}</s></p>`:''}<p class="sent" style="font-size:21px;margin:6px 0">${t.mode?esc(full):esc(t.q).replace('___',`<b>${esc(t.ans[0])}</b>`)}</p><div class="rule"><b>Regel:</b> ${esc(t.rule)}</div></div><div class="row"><button class="pri" id="bCheck">Weiter</button></div>`;
+  $('#fb').innerHTML=`<div class="fb ${ok?'ok':'no'}"><h3>${ok?'Richtig!':'Leider falsch'}</h3>${!ok&&c.caseHint?CASEMSG:''}${!ok&&val?`<p>Deine Antwort: <s>${esc(val)}</s></p>`:''}<p class="sent" style="font-size:21px;margin:6px 0">${t.mode?esc(full):esc(t.q).replace('___',`<b>${esc(t.ans[0])}</b>`)}</p><div class="rule"><b>Regel:</b> ${esc(t.rule)}</div></div><div class="row"><button class="pri" id="bCheck">Weiter</button></div>`;
   const b=$('#bCheck');if(b)b.focus();Q.phase='right'}
 function checkGram(){const c=Q.cur,t=c.task;if(Q.phase==='right'){commit();return}
   const a=$('#ans');const val=a.value;if(!val.trim()){a.focus();return}
-  const ok=checkG(val,t.ans,t.wrong);c.ok=ok;a.classList.add(ok?'ok':'no');a.readOnly=true;const row=$('#bCheck').parentElement;row.remove();gFeedback(ok,val)}
+  const ok=checkG(val,t.ans,t.wrong);c.ok=ok;c.caseHint=!ok&&checkG(val.toLowerCase().replace(/[’‘'`´]/g,''),t.ans.map(x=>x.toLowerCase().replace(/[’'‘]/g,'')));a.classList.add(ok?'ok':'no');a.readOnly=true;const row=$('#bCheck').parentElement;row.remove();gFeedback(ok,val)}
 function wtileDone(){const c=Q.cur,t=c.task,s=(t.pre?t.pre+' ':'')+c.built.map(k=>t.words[k]).join(' ');const ok=checkG(s,t.ans);c.ok=ok;
   $('#built').classList.add(ok?'ok':'no');$('#tiles').innerHTML='';const u=$('#bUndo');if(u)u.parentElement.remove();gFeedback(ok,ok?'':s+'.')}
 function gCommit(){const c=Q.cur,id=c.topic;
