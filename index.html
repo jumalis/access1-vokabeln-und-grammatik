@@ -86,6 +86,11 @@ details.set summary{font:600 20px Fredoka,sans-serif;cursor:pointer;min-height:4
 select{min-height:44px;border-radius:12px;border:1px solid var(--line);background:var(--paper);padding:6px 10px;font-size:16px}
 textarea{width:100%;min-height:90px;border-radius:12px;border:1px solid var(--line);background:var(--bg);padding:10px;font-size:14px;font-family:ui-monospace,monospace}
 .note2{color:var(--mut);font-size:14px;margin:0}
+.plan{margin-top:12px;display:grid;gap:10px}
+.plan h3{font-size:20px}.plan .goal{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.pbar{flex:1;min-width:140px;height:14px;background:var(--blue2);border-radius:99px;overflow:hidden}.pbar i{display:block;height:100%;background:var(--green)}
+.done-badge{color:var(--green);font-weight:700}
+.plan input[type=date]{min-height:48px;border-radius:12px;border:1px solid var(--line);background:var(--bg);padding:6px 10px;font-size:17px}
 </style>
 <section id="home" class="view on">
   <div class="top"><h1>Access 1 · Vokabeln und Grammatik</h1><small>Vokabeln Here we go bis Unit 5 · Grammatik nach dem Grammar File</small></div>
@@ -97,9 +102,12 @@ textarea{width:100%;min-height:90px;border-radius:12px;border:1px solid var(--li
     <div class="sum" id="sum"></div>
     <div class="acts">
       <button class="pri" id="bLearn">Lernen<small id="bLearnS"></small></button>
-      <button id="bTrain">Training: alles gemischt<small>alle ausgewählten Wörter, z. B. vor dem Test</small></button>
+      <button id="bTrain">Training: alles gemischt<small>alle ausgewählten Wörter, ohne Tagesgrenze</small></button>
+      <button id="bSent">Sätze übersetzen<small id="bSentS">Deutsch → Englisch, ganze Sätze</small></button>
+      <button id="bTest">Probe-Klassenarbeit<small>Wörter, Grammatik und Sätze – mit Note</small></button>
     </div>
   </div>
+  <div class="box plan" id="planBox"></div>
   <h2>Welche Vokabeln?</h2>
   <div class="units" id="units"></div>
   <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button id="bAll">Alles auswählen</button><button id="bNone">Nichts auswählen</button><button id="bList">Wortliste ansehen</button></div>
@@ -115,10 +123,12 @@ textarea{width:100%;min-height:90px;border-radius:12px;border:1px solid var(--li
   <div style="display:flex;gap:8px;flex-wrap:wrap;margin-top:10px"><button id="bGAll">Alle Themen</button><button id="bGNone">Keine</button></div>
   </div>
 
+  <div style="margin-top:22px"><button id="bParents" style="width:100%;min-height:56px">Für Eltern: Fortschritt und Arbeitsblatt</button></div>
   <details class="set"><summary>Einstellungen und Sicherung</summary>
     <div class="opts">
       <strong>Abfragearten für Vokabeln (wechseln pro Wort ab)</strong>
       <div class="mgrid" id="mgrid"></div>
+      <label>Neue Wörter pro Tag (Tagesziel) <select id="daily"><option>5</option><option>7</option><option>10</option><option>15</option><option>20</option></select></label>
       <label>Aufgaben pro Runde <select id="size"><option>10</option><option>20</option><option>30</option><option>50</option><option value="0">alle</option></select></label>
       <label><input type="checkbox" id="auto"> Englisches Wort nach der Antwort vorlesen</label>
       <strong style="margin-top:8px">Sicherung</strong>
@@ -204,6 +214,33 @@ td.p{color:var(--mut);font-size:14px}
   <table><thead><tr><th>Englisch</th><th>Deutsch</th><th class="p">Teil</th><th>Fach</th></tr></thead><tbody id="lbody"></tbody></table>
 </section>
 
+<style>
+.tr{list-style:none;padding:0;margin:12px 0;display:grid;gap:6px}
+.tr li{background:var(--paper);border:1px solid var(--line);border-left:6px solid var(--green);border-radius:12px;padding:10px 14px}
+.tr li.no{border-left-color:var(--red)}
+.tr .q{color:var(--mut);font-size:14px}.tr .y s{color:var(--red)}
+.grade{font:600 72px/1 Fredoka,sans-serif;color:var(--blue)}
+.pv h2{margin-top:22px}
+.pv table td.n,.pv table th.n{text-align:right;white-space:nowrap}
+.sheet{background:#fff;color:#111;border-radius:14px;padding:22px}
+.sheet h1{font-size:26px;color:#111}.sheet table{background:#fff}.sheet td{border-bottom:1px solid #bbb;height:42px;color:#111}
+.sheet .lsg td{height:auto;font-size:15px}
+@media print{body{background:#fff;padding:0}.wrap>*:not(#sheet){display:none!important}#sheet{display:block!important}.noprint{display:none!important}.sheet{padding:0}.pb{break-before:page}}
+</style>
+<section id="tres" class="view">
+  <div class="card"><div class="res"><h2 style="margin:0 0 6px">Probe-Klassenarbeit</h2><div class="grade" id="tGrade"></div><p class="sub" id="tScore"></p><p class="note2">Notenschlüssel: ab 92 % = 1, ab 81 % = 2, ab 67 % = 3, ab 50 % = 4, ab 30 % = 5. Die Schule kann anders bewerten.</p></div>
+  <ul class="tr" id="tList"></ul>
+  <div class="row"><button class="pri" id="bTHome">Zur Übersicht</button></div></div>
+</section>
+<section id="parents" class="view pv">
+  <div class="lt"><button id="bPBack">Zurück</button><button class="pri" id="bSheet">Arbeitsblatt mit Fehlerwörtern</button></div>
+  <div id="pBody"></div>
+</section>
+<section id="sheet" class="view">
+  <div class="lt noprint"><button id="bSBack">Zurück</button><button class="pri" id="bPrint">Drucken</button><span id="printMsg" class="note2"></span></div>
+  <div class="sheet" id="sheetBody"></div>
+</section>
+
 <p id="loading" class="sub" style="text-align:center">Vokabeln werden geladen …</p>
 </div>
 
@@ -252,7 +289,7 @@ const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;'
 const MODES={deen:['Deutsch → Englisch schreiben',1],cloze:['Lückensatz schreiben',1],listen:['Hören und schreiben (Diktat)',1],ende:['Englisch → Deutsch schreiben',1],mcde:['Auswahl: englisches Wort',0],mcen:['Auswahl: deutsche Bedeutung',0],mccloze:['Auswahl: Lückensatz',0],flash:['Karteikarte umdrehen',0]};
 let ST={};
 function loadST(){try{ST=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){ST={}}
-  ST.cards=ST.cards||{};ST.gram=ST.gram||{};ST.modes=Object.assign(Object.fromEntries(Object.keys(MODES).map(m=>[m,true])),ST.modes||{});if(ST.size==null)ST.size=20}
+  ST.cards=ST.cards||{};ST.gram=ST.gram||{};ST.days=ST.days||{};ST.sent=ST.sent||{};ST.tests=ST.tests||[];if(ST.daily==null)ST.daily=7;ST.modes=Object.assign(Object.fromEntries(Object.keys(MODES).map(m=>[m,true])),ST.modes||{});if(ST.size==null)ST.size=20}
 loadST();
 let saveOK=true;const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(ST));saveOK=true}catch(e){saveOK=false}};
 try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
@@ -263,7 +300,14 @@ const plus=n=>{const d=new Date();d.setDate(d.getDate()+n);return dstr(d)};
 const INT={1:1,2:2,3:4,4:8,5:16};
 const R=a=>a[Math.random()*a.length|0];
 function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.random()*(i+1)|0;[a[i],a[j]]=[a[j],a[i]]}return a}
-let DATA=[],UNITS=[],BYDE={},SEL=new Set(),GSEL=new Set();
+let DATA=[],UNITS=[],BYDE={},SEL=new Set(),GSEL=new Set(),SENT=[];
+const dayRec=(f,n=1)=>{const t=today(),d=ST.days[t]=ST.days[t]||{};d[f]=(d[f]||0)+n};
+const dayGet=f=>(ST.days[today()]||{})[f]||0;
+const dDiff=(a,b)=>Math.round((new Date(b+'T12:00')-new Date(a+'T12:00'))/864e5);
+const dAdd=(a,n)=>{const d=new Date(a+'T12:00');d.setDate(d.getDate()+n);return dstr(d)};
+const dNice=a=>new Date(a+'T12:00').toLocaleDateString('de-DE',{weekday:'short',day:'numeric',month:'numeric'});
+const examActive=()=>!!(ST.exam&&ST.exam.date&&today()<=ST.exam.date);
+const inExam=it=>examActive()&&ST.exam.secs.includes(it.u+'|'+it.p);
 const sk=it=>it.u+'|'+it.p;
 const st=it=>ST.cards[it.k];
 const SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
@@ -281,6 +325,7 @@ const isPast=it=>/^Vergangenheitsform/.test(it.de);
 const dictable=it=>{const w=headClean(it.en);return !/[\/…]|\.\.\./.test(it.en)&&w.split(' ').length<=3&&w.length>=2};
 const scrambleWord=it=>{const w=headClean(it.en);return /^[A-Za-z' -]{3,14}$/.test(w)&&w.split(' ').length<=2&&!/\//.test(it.en)?w:null};
 
+function alertMsg(m){const b=$('#planBox');if(b){const p=document.createElement('p');p.style.color='var(--red)';p.textContent=m;b.appendChild(p)}}
 function show(id){document.querySelectorAll('.view').forEach(v=>v.classList.toggle('on',v.id===id));window.scrollTo(0,0)}
 
 /* ---------- home: Vokabeln ---------- */
@@ -289,20 +334,38 @@ function renderHome(){
   for(const it of items){const s=st(it);if(!s||!s.b){cnt[0]++;continue}cnt[s.b]++;if(s.d<=t)due++}
   const max=Math.max(1,...cnt),labels=['Neu','Fach 1','Fach 2','Fach 3','Fach 4','Fach 5'];
   $('#kartei').innerHTML=cnt.map((c,i)=>`<div class="fach ${i?'f'+i:'neu'}"><div class="slot">${c?`<div class="stack" style="height:${Math.max(6,c/max*100)}%"></div>`:''}</div><b>${c}</b><span>${labels[i]}${i===5?' · sicher':''}</span></div>`).join('');
-  const nNew=cnt[0],size=ST.size||items.length,dueN=Math.min(due,size),learnN=Math.min(size,due+nNew);
+  const P=learnPlan(),nNew=cnt[0],dueN=Math.min(P.due.length,P.size),newN=Math.min(P.neu.length,Math.max(0,P.size-dueN)),learnN=dueN+newN;
   $('#sum').innerHTML=`<span><strong>${items.length}</strong> Wörter ausgewählt</span><span><strong>${due}</strong> heute fällig</span><span><strong>${nNew}</strong> noch neu</span>`+(saveOK?'':'<span style="color:var(--red)">Speichern nicht möglich – Sicherungscode nutzen!</span>');
-  $('#bLearnS').textContent=items.length?(learnN?`${dueN} fällige${learnN>dueN?` + ${learnN-dueN} neue`:''} Wörter`:'Für heute alles erledigt'):'Erst unten Teile auswählen';
-  $('#bLearn').disabled=!learnN;$('#bTrain').disabled=!items.length;
+  $('#bLearnS').textContent=items.length||examActive()?(learnN?`${dueN} fällige + ${newN} neue Wörter`:'Tagesziel erreicht – super!'):'Erst unten Teile auswählen';
+  $('#bLearn').disabled=!learnN;$('#bTrain').disabled=!items.length;$('#bTest').disabled=!items.length;
+  const su=selUnits(),ns=SENT.filter(x=>su.has(x.u)).length;$('#bSentS').textContent=ns?`${ns} Sätze aus den ausgewählten Units`:'Erst unten Teile auswählen';$('#bSent').disabled=!ns;
+  renderPlan(P);
   const openU=[...document.querySelectorAll('#units .unit.open')].map(x=>x.dataset.u);
   $('#units').innerHTML=UNITS.map((u,ui)=>{const all=u.parts.every(p=>SEL.has(u.name+'|'+p.name)),some=u.parts.some(p=>SEL.has(u.name+'|'+p.name));
     return `<div class="unit${openU.includes(String(ui))?' open':''}" data-u="${ui}"><div class="uh"><label><input type="checkbox" data-unit="${ui}" ${all?'checked':''} ${!all&&some?'data-some="1"':''}>${esc(u.name)} <span class="cnt">${u.n} Wörter</span></label><button data-open="${ui}" aria-expanded="false">Teile</button></div>
     <div class="parts">${u.parts.map(p=>`<label class="chip"><input type="checkbox" data-sec="${esc(u.name+'|'+p.name)}" ${SEL.has(u.name+'|'+p.name)?'checked':''}>${esc(p.name)} <span class="cnt">${p.n}</span></label>`).join('')}</div></div>`}).join('');
   document.querySelectorAll('[data-some]').forEach(c=>c.indeterminate=true);
   $('#mgrid').innerHTML=Object.entries(MODES).map(([m,[l]])=>`<label><input type="checkbox" data-m="${m}" ${ST.modes[m]?'checked':''}> ${l}</label>`).join('');
-  $('#size').value=String(ST.size);$('#auto').checked=!!ST.auto;
+  $('#size').value=String(ST.size);$('#daily').value=String(ST.daily);$('#auto').checked=!!ST.auto;
   renderGHome();
 }
 function setSel(){ST.sel=[...SEL];save();renderHome()}
+function selUnits(){const u=new Set(inSel().map(it=>it.u));if(examActive())ST.exam.secs.forEach(x=>u.add(x.split('|')[0]));return u}
+function renderPlan(P){const box=$('#planBox'),nt=dayGet('nw'),rv=dayGet('rv');
+  if(examActive()){const ex=DATA.filter(inExam),got=ex.filter(it=>st(it)&&st(it).b>=2).length,seen=ex.filter(it=>st(it)&&st(it).b).length,left=ex.length-seen,days=Math.max(1,dDiff(today(),ST.exam.date));
+    const units=[...new Set(ST.exam.secs.map(x=>x.split('|')[0]))].join(', ');const todayLeft=Math.max(0,Math.ceil((left+nt)/days)-nt);
+    box.innerHTML=`<h3>Klassenarbeit am ${dNice(ST.exam.date)} · ${esc(units)}</h3>
+      <div class="goal"><span><b>${seen}</b> von ${ex.length} Wörtern schon gelernt · <b>${got}</b> sitzen</span><div class="pbar"><i style="width:${ex.length?Math.round(seen/ex.length*100):0}%"></i></div></div>
+      <div>${today()===ST.exam.date?'Heute ist die Klassenarbeit – nur noch wiederholen. Viel Glück!':left?`Noch <b>${left}</b> neue Wörter, verteilt auf ${days} ${days===1?'Tag':'Tage'}: heute noch <b>${todayLeft}</b> neue${P.due.length?` und <b>${P.due.length}</b> Wiederholungen`:''}.`:`Alle Wörter sind einmal gelernt. ${P.due.length?`Heute noch <b>${P.due.length}</b> Wiederholungen.`:'<span class="done-badge">Für heute alles erledigt.</span>'} Tipp: Probe-Klassenarbeit schreiben!`}</div>
+      <div class="note2">Bis zur Arbeit kommt jedes gelernte Wort spätestens am Tag davor noch einmal dran. Danach gilt wieder das Tagesziel von ${ST.daily} neuen Wörtern.</div>
+      <div style="display:flex;gap:8px;flex-wrap:wrap"><button id="bExamEdit">Plan ändern</button><button class="ghost" id="bExamDel">Plan löschen</button></div>`;return}
+  const goal=ST.daily,done=nt>=goal&&!P.due.length;
+  box.innerHTML=`<h3>Tagesziel</h3><div class="goal"><span><b>${Math.min(nt,goal)}</b> von ${goal} neuen Wörtern · ${rv} Wiederholungen</span><div class="pbar"><i style="width:${Math.min(100,Math.round(nt/goal*100))}%"></i></div>${done?'<span class="done-badge">Geschafft!</span>':''}</div>
+    <div id="examForm"><button id="bExamEdit">Klassenarbeit eintragen</button></div>`}
+function examFormHTML(){const d=ST.exam&&ST.exam.date||dAdd(today(),2);
+  return `<div style="display:grid;gap:8px"><label>Datum der Klassenarbeit <input type="date" id="examDate" value="${d}" min="${today()}"></label>
+  <div class="note2">Es werden die unten ausgewählten Vokabel-Teile verwendet (gerade: ${esc([...new Set(inSel().map(it=>it.u))].join(', ')||'nichts ausgewählt')}).</div>
+  <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="pri" id="bExamSet">Plan starten</button><button class="ghost" id="bExamCancel">Abbrechen</button></div></div>`}
 
 /* ---------- home: Grammatik ---------- */
 const GIDS=Object.keys(G.T);
@@ -319,14 +382,22 @@ function setGSel(){ST.gsel=[...GSEL];save();renderGHome()}
 /* ---------- Vokabel-Runde ---------- */
 let Q=null;
 function start(items){if(!items.length)return;Q={kind:'v',queue:items.map(it=>({it})),i:0,total:items.length,right:0,wrong:new Map(),seen:new Set()};show('quiz');next(true)}
-function learn(){const t=today(),items=inSel(),size=ST.size||items.length;
-  const due=shuffle(items.filter(it=>st(it)&&st(it).b&&st(it).d<=t)).sort((a,b)=>st(a).b-st(b).b).slice(0,size);
-  const neu=shuffle(items.filter(it=>!st(it)||!st(it).b)).slice(0,Math.max(0,size-due.length));start(shuffle([...due,...neu]))}
+function learnPool(){return examActive()?DATA.filter(it=>SEL.has(sk(it))||inExam(it)):inSel()}
+function newAllowed(){const nt=dayGet('nw');
+  if(examActive()){const left=DATA.filter(it=>inExam(it)&&!(st(it)&&st(it).b)).length,days=Math.max(1,dDiff(today(),ST.exam.date));
+    const examLeft=Math.max(0,Math.ceil((left+nt)/days)-nt);const other=learnPool().filter(it=>!inExam(it)&&!(st(it)&&st(it).b)).length?Math.max(0,ST.daily-nt-examLeft):0;return examLeft+other}
+  return Math.max(0,ST.daily-nt)}
+function learnPlan(){const t=today(),pool=learnPool(),size=ST.size||pool.length;
+  const due=shuffle(pool.filter(it=>st(it)&&st(it).b&&st(it).d<=t)).sort((a,b)=>st(a).b-st(b).b);
+  const nw=pool.filter(it=>!st(it)||!st(it).b),ex=shuffle(nw.filter(inExam)),ot=shuffle(nw.filter(it=>!inExam(it)));
+  const allowed=newAllowed();return{due,neu:[...ex,...ot].slice(0,allowed),size}}
+function learn(){const p=learnPlan(),d=p.due.slice(0,p.size),n=p.neu.slice(0,Math.max(0,p.size-d.length));start(shuffle([...d,...n]))}
 function train(){const items=shuffle(inSel());start(ST.size?items.slice(0,ST.size):items)}
 const PROD=['deen','cloze','listen','ende'];
-function record(it,ok,mode){const s=ST.cards[it.k]||{b:0,r:0,w:0};
+function record(it,ok,mode){const s=ST.cards[it.k]||{b:0,r:0,w:0};dayRec(s.b?'rv':'nw');
   if(ok){s.r++;if(PROD.includes(mode)){s.b=s.b?Math.min(5,s.b+1):2;s.d=plus(INT[s.b])}else{if(s.b<2){s.b=s.b+1;s.d=plus(INT[s.b])}else s.d=plus(1)}}
   else{s.w++;s.b=1;s.d=today()}
+  if(inExam(it)){const cap=dAdd(ST.exam.date,-1)>today()?dAdd(ST.exam.date,-1):ST.exam.date;if(s.d>cap)s.d=cap}
   s.h=[mode,...(s.h||[])].slice(0,2);ST.cards[it.k]=s;save()}
 function applicable(it,m){if(!ST.modes[m])return false;if(m==='ende'&&isPast(it))return false;if(m==='listen')return canSpeak&&dictable(it);if(m==='scramble')return !!scrambleWord(it);return true}
 function pickMode(it){const s=st(it),low=!s||s.b<=1;
@@ -342,11 +413,12 @@ function next(first){
   if(!first)Q.i++;
   if(Q.i>=Q.queue.length)return finish();
   const c=Q.queue[Q.i];
-  if(Q.kind==='g'){if(!c.task){c.task=G.T[c.topic].gen();c.task.wrong=[...new Set((c.task.wrong||[]).filter(w=>!c.task.ans.some(x=>gnorm(x)===gnorm(w))))]}c.mode=c.task.mode||pickGMode(c.topic,c.task)}
+  if(Q.kind==='s'){}
+  else if(Q.kind==='g'){if(!c.task){c.task=G.T[c.topic].gen();c.task.wrong=[...new Set((c.task.wrong||[]).filter(w=>!c.task.ans.some(x=>gnorm(x)===gnorm(w))))]}c.mode=c.task.mode||pickGMode(c.topic,c.task)}
   else{c.mode=c.retry?(PROD.includes(c.mode)?c.mode:'deen'):pickMode(c.it);c.exi=pickEx(c.it)}
   Q.cur=c;Q.phase='ask';Q.hint=0;
   $('#barI').style.width=(Q.seen.size/Q.total*100)+'%';$('#qn').textContent=`${Math.min(Q.seen.size+1,Q.total)} / ${Q.total}`;
-  Q.kind==='g'?renderG():renderCard();
+  Q.kind==='g'?renderG():Q.kind==='s'?renderS():renderCard();
 }
 const inp=(ph,lang)=>`<input class="ans" id="ans" lang="${lang}" placeholder="${ph}" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" enterkeyhint="go">`;
 const checkRow=(extra)=>`<div class="row"><button class="pri" id="bCheck">Prüfen</button>${extra||''}</div>`;
@@ -384,6 +456,7 @@ function setNext(){Q.phase='right';const b=$('#bCheck');if(b){b.textContent='Wei
 const CASEMSG='<p><b>Achte auf Groß- und Kleinschreibung und Apostrophe!</b></p>';
 function check(){
   if(Q.kind==='g')return checkGram();
+  if(Q.kind==='s')return checkS();
   const c=Q.cur,it=c.it,m=c.mode,x=c.exi,a=$('#ans');if(Q.phase==='right'){commit();return}
   const val=a.value;if(!val.trim()){a.focus();return}
   if(Q.phase==='wrong'){const good=m==='ende'?checkDE(val,it.de).ok||deNorm(val)===c.target:!!checkEN(val,answers(it,m,x));if(good){a.classList.remove('no');a.classList.add('ok');setNext()}else{a.classList.add('no');a.select()}return}
@@ -409,6 +482,7 @@ function tileDone(){const c=Q.cur,w=c.built.map(k=>c.letters[k].ch).join(''),ok=
   $('#fb').innerHTML=`<div class="fb ${ok?'ok':'no'}"><h3>${ok?'Richtig!':'Leider falsch'}</h3>${ok?'':`<p>Richtig:</p><div class="diff">${diffHTML(w,c.target)}</div>`}${info(c.it,c.exi,true)}</div><div class="row"><button class="pri" id="bCheck">Weiter</button></div>`;$('#bCheck').focus();if(ST.auto)speak(c.it.en)}
 function commit(){const c=Q.cur;
   if(Q.kind==='g')return gCommit();
+  if(Q.kind==='s')return sCommit();
   const it=c.it;
   if(!Q.seen.has(it.k)){Q.seen.add(it.k);record(it,c.ok,c.mode);if(c.ok)Q.right++;else Q.wrong.set(it.k,it)}
   else if(!c.ok)record(it,false,c.mode);
@@ -416,7 +490,7 @@ function commit(){const c=Q.cur;
   next()}
 function finish(){show('done');const n=Q.total,r=Q.right;$('#score').textContent=`${r} / ${n}`;$('#scoreS').textContent=r===n?'Alles beim ersten Versuch richtig. Super!':'beim ersten Versuch richtig';
   const w=[...Q.wrong.values()];
-  $('#wrongBox').innerHTML=w.length?(Q.kind==='g'?`<h3 style="margin-top:14px">Diese Themen üben wir nochmal:</h3><ul class="wl">${w.map(id=>`<li><b>${esc(G.T[id].name)}</b><span>${G.T[id].gf}</span></li>`).join('')}</ul>`:`<h3 style="margin-top:14px">Diese Wörter üben wir nochmal:</h3><ul class="wl">${w.map(it=>`<li><b>${esc(it.en)}</b><span>${esc(it.de)}</span></li>`).join('')}</ul>`):'';
+  $('#wrongBox').innerHTML=w.length?(Q.kind==='s'?`<h3 style="margin-top:14px">Diese Sätze üben wir nochmal:</h3><ul class="wl">${w.map(x=>`<li><span>${esc(x.de)}</span><b>${esc(x.en[0])}</b></li>`).join('')}</ul>`:Q.kind==='g'?`<h3 style="margin-top:14px">Diese Themen üben wir nochmal:</h3><ul class="wl">${w.map(id=>`<li><b>${esc(G.T[id].name)}</b><span>${G.T[id].gf}</span></li>`).join('')}</ul>`:`<h3 style="margin-top:14px">Diese Wörter üben wir nochmal:</h3><ul class="wl">${w.map(it=>`<li><b>${esc(it.en)}</b><span>${esc(it.de)}</span></li>`).join('')}</ul>`):'';
   $('#bAgain').style.display=w.length?'':'none';renderHome()}
 
 /* ---------- Grammatik-Runde ---------- */
@@ -451,7 +525,7 @@ function checkGram(){const c=Q.cur,t=c.task;if(Q.phase==='right'){commit();retur
 function wtileDone(){const c=Q.cur,t=c.task,s=(t.pre?t.pre+' ':'')+c.built.map(k=>t.words[k]).join(' ');const ok=checkG(s,t.ans);c.ok=ok;
   $('#built').classList.add(ok?'ok':'no');$('#tiles').innerHTML='';const u=$('#bUndo');if(u)u.parentElement.remove();gFeedback(ok,ok?'':s+'.')}
 function gCommit(){const c=Q.cur,id=c.topic;
-  const g=ST.gram[id]=ST.gram[id]||{r:[]};g.r=[...g.r,c.ok?1:0].slice(-10);g.m=c.mode;save();
+  const g=ST.gram[id]=ST.gram[id]||{r:[]};g.r=[...g.r,c.ok?1:0].slice(-10);g.m=c.mode;g.n=(g.n||0)+1;if(!c.ok)g.w=(g.w||0)+1;dayRec('g');save();
   if(!Q.seen.has(c.id)){Q.seen.add(c.id);if(c.ok)Q.right++;else Q.wrong.set(id,id)}
   const n=(c.n||0)+1;if(!c.ok&&n<=2)Q.queue.splice(Math.min(Q.i+3,Q.queue.length),0,{topic:id,id:c.id,n});
   next()}
@@ -466,19 +540,113 @@ function importCode(code){const d=JSON.parse(decodeURIComponent(escape(atob(code
   for(const[k,v]of Object.entries(d.cards)){const o=ST.cards[k];if(!o||(v.r||0)+(v.w||0)>=(o.r||0)+(o.w||0))ST.cards[k]=v}
   for(const[k,v]of Object.entries(d.gram||{}))if(!ST.gram[k]||(v.r||[]).length>=(ST.gram[k].r||[]).length)ST.gram[k]=v;save()}
 
+
+/* ---------- Sätze übersetzen ---------- */
+function startS(list){if(!list){const su=selUnits(),pool=SENT.filter(x=>su.has(x.u));const sc=x=>{const r=ST.sent[x.id];return r?(r.w*2-r.r+Math.random()*2):-5+Math.random()*3};
+  list=pool.map(x=>[sc(x),x]).sort((a,b)=>b[0]-a[0]).slice(0,Math.min(ST.size||10,10)).map(x=>x[1]);shuffle(list)}
+  if(!list.length)return;Q={kind:'s',queue:list.map(x=>({sx:x})),i:0,total:list.length,right:0,wrong:new Map(),seen:new Set()};show('quiz');next(true)}
+function renderS(){const c=Q.cur,x=c.sx;
+  $('#card').innerHTML=`<div class="kind"><span>Übersetze ins Englische</span><span>${esc(x.u)}</span></div><div class="big" style="font-size:clamp(24px,4.4vw,34px)">${esc(x.de)}</div>${inp('Ganzer Satz auf Englisch …','en')}${checkRow()}<div id="fb"></div>`;
+  setTimeout(()=>{const a=$('#ans');a&&a.focus()},30)}
+function closest(val,list){const v=apo(val).trim();return list.slice().sort((p,q)=>lev(v,p)[v.length][p.length]-lev(v,q)[v.length][q.length])[0]}
+function checkS(){const c=Q.cur,x=c.sx,a=$('#ans');if(Q.phase==='right'){commit();return}
+  const val=a.value;if(!val.trim()){a.focus();return}
+  if(Q.phase==='wrong'){if(x.en.some(v=>checkG(val,[v]))){a.classList.remove('no');a.classList.add('ok');setNext()}else{a.classList.add('no');a.select()}return}
+  const ok=x.en.some(v=>checkG(val,[v]));c.ok=ok;a.classList.add(ok?'ok':'no');
+  const lowOk=!ok&&x.en.some(v=>checkG(val.toLowerCase().replace(/[’‘'`´]/g,''),[v.toLowerCase().replace(/'/g,'')]));
+  const tgt=closest(val,x.en),others=x.en.filter(v=>v!==tgt);
+  if(ok){$('#fb').innerHTML=`<div class="fb ok"><h3>Richtig!</h3>${others.length?`<p class="note2">Auch richtig: ${others.map(esc).join(' · ')}</p>`:''}</div>`;a.readOnly=true;setNext();if(ST.auto)speak(val);return}
+  Q.phase='wrong';$('#fb').innerHTML=`<div class="fb no"><h3>${lowOk?'Fast – aber nicht ganz richtig':'Leider falsch'}</h3>${lowOk?CASEMSG:''}<p>Deine Antwort: <s>${esc(val)}</s></p><p style="margin:8px 0 0">Richtig:</p><div class="diff" style="font-size:21px">${diffHTML(val,tgt)}</div>${others.length?`<p class="note2">Auch richtig: ${others.map(esc).join(' · ')}</p>`:''}
+    <p style="margin:10px 0 0"><b>Schreib den Satz jetzt einmal richtig ab.</b> <button class="ghost" id="bSkip">überspringen</button>${lowOk?'':' <button class="ghost" id="bOverride">Meine Lösung ist auch richtig</button>'}</p></div>`;
+  a.value='';a.classList.remove('no');a.placeholder='Richtig abschreiben …';a.focus();speak(tgt)}
+function sCommit(){const c=Q.cur,x=c.sx,r=ST.sent[x.id]=ST.sent[x.id]||{r:0,w:0};
+  if(!Q.seen.has(x.id)){Q.seen.add(x.id);c.ok?r.r++:r.w++;dayRec('s');if(c.ok)Q.right++;else Q.wrong.set(x.id,x)}
+  save();const n=(c.n||0)+1;if(!c.ok&&n<=1)Q.queue.splice(Math.min(Q.i+3,Q.queue.length),0,{sx:x,n});next()}
+
+/* ---------- Probe-Klassenarbeit ---------- */
+let TQ=null;
+const NOTE=p=>p>=92?1:p>=81?2:p>=67?3:p>=50?4:p>=30?5:6;
+function startTest(){const words=shuffle(examActive()?DATA.filter(inExam):inSel()).slice(0,12),su=selUnits();
+  let topics=GIDS.filter(id=>su.has(G.T[id].unit));if(!topics.length)topics=[...GSEL];if(!topics.length)topics=GIDS;
+  const items=words.map(it=>{const ms=['deen','deen','cloze','cloze'].concat(isPast(it)?[]:['ende']);return{k:'v',it,mode:R(ms),exi:Math.random()*it.ex.length|0}});
+  const tp=shuffle(topics.slice());for(let i=0;i<8;i++){const id=tp[i%tp.length],t=G.T[id].gen();t.wrong=(t.wrong||[]).filter(w=>!t.ans.some(x=>gnorm(x)===gnorm(w)));items.push({k:'g',id,t,mode:t.mode||'type'})}
+  shuffle(SENT.filter(x=>su.has(x.u))).slice(0,5).forEach(x=>items.push({k:'s',sx:x}));
+  if(!items.length)return;TQ={items,i:0};show('quiz');renderT()}
+function renderT(){const c=TQ.items[TQ.i];$('#barI').style.width=(TQ.i/TQ.items.length*100)+'%';$('#qn').textContent=`${TQ.i+1} / ${TQ.items.length}`;
+  const sec=c.k==='v'?'Teil A: Vokabeln':c.k==='g'?'Teil B: Grammatik':'Teil C: Sätze übersetzen';let h=`<div class="kind"><span>${sec} · Probe-Klassenarbeit</span><span>ohne Tipps</span></div>`;
+  if(c.k==='v'){const it=c.it;if(c.mode==='deen')h+=`<div class="sub" style="margin-top:12px">Schreib auf Englisch:</div><div class="big">${esc(it.de)}</div>`;
+    if(c.mode==='cloze')h+=clozePrompt(it,c.exi);if(c.mode==='ende')h+=`<div class="sub" style="margin-top:12px">Schreib auf Deutsch:</div><div class="big">${esc(it.en)}</div>`;h+=inp(c.mode==='ende'?'Deutsch …':'Englisch …',c.mode==='ende'?'de':'en')}
+  if(c.k==='g'){const t=c.t;if(c.mode==='tiles'){c.order=c.order||shuffle(t.words.map((w,i)=>i));c.built=c.built||[];h+=`<div class="sent" style="font-size:20px">${esc(t.task)}</div>${t.pre?`<div class="src">${esc(t.pre)} …</div>`:''}<div class="built" id="built"></div><div class="tiles" id="tiles"></div><div class="row"><button id="bTUndo">Zurück</button></div>`}
+    else if(c.mode==='transform')h+=`<div class="sent" style="font-size:20px">${esc(t.task)}</div><div class="src">${esc(t.src)}</div>${inp('Ganzer Satz …','en')}`;
+    else h+=`<div class="sent">${esc(t.q).replace('___','<span class="gap" style="min-width:5ch">&nbsp;</span>')} <span class="sub">${esc(t.hint)}</span></div>${inp('Fehlende Wörter …','en')}`}
+  if(c.k==='s')h+=`<div class="sub" style="margin-top:12px">Übersetze ins Englische:</div><div class="big" style="font-size:clamp(24px,4.4vw,34px)">${esc(c.sx.de)}</div>${inp('Ganzer Satz …','en')}`;
+  h+=`<div class="row"><button class="pri" id="bTNext">${TQ.i+1<TQ.items.length?'Weiter':'Abgeben'}</button></div>`;
+  $('#card').innerHTML=h;if(c.mode==='tiles')renderTT();setTimeout(()=>{const a=$('#ans');a&&a.focus()},30)}
+function renderTT(){const c=TQ.items[TQ.i],t=c.t;$('#tiles').innerHTML=c.order.map(k=>`<button class="tile${c.built.includes(k)?' used':''}" data-ttile="${k}">${esc(t.words[k])}</button>`).join('');$('#built').innerHTML=c.built.map(k=>`<button class="tile" data-unttile="${k}">${esc(t.words[k])}</button>`).join('')}
+function tNext(){const c=TQ.items[TQ.i],a=$('#ans');let val=a?a.value:'';
+  if(c.k==='g'&&c.mode==='tiles')val=(c.t.pre?c.t.pre+' ':'')+c.built.map(k=>c.t.words[k]).join(' ');
+  c.your=val.trim();
+  if(c.k==='v'){const it=c.it;if(c.mode==='ende'){c.ok=checkDE(val,it.de).ok;c.sol=it.de;c.q=it.en}else{c.ok=!!checkEN(val,answers(it,c.mode,c.exi));c.sol=c.mode==='cloze'?gapWord(it,c.exi):it.en;c.q=c.mode==='cloze'?exOf(it,c.exi).replace(/\{.+?\}/,'___')+' ('+it.de+')':it.de}}
+  if(c.k==='g'){const t=c.t;c.ok=!!checkG(val,t.ans,t.wrong);c.sol=t.ans[0];c.q=t.mode==='transform'?t.task+' '+t.src:t.mode==='tiles'?t.task:t.q+' '+t.hint}
+  if(c.k==='s'){c.ok=c.sx.en.some(v=>checkG(val,[v]));c.sol=c.sx.en[0];c.q=c.sx.de}
+  TQ.i++;if(TQ.i<TQ.items.length)renderT();else finishT()}
+function finishT(){const it=TQ.items,n=it.length,r=it.filter(c=>c.ok).length,p=Math.round(r/n*100),note=NOTE(p);
+  for(const c of it){if(c.k==='v')record(c.it,c.ok,c.mode);if(c.k==='g'){const g=ST.gram[c.id]=ST.gram[c.id]||{r:[]};g.r=[...g.r,c.ok?1:0].slice(-10);g.n=(g.n||0)+1;if(!c.ok)g.w=(g.w||0)+1}if(c.k==='s'){const x=ST.sent[c.sx.id]=ST.sent[c.sx.id]||{r:0,w:0};c.ok?x.r++:x.w++}}
+  ST.tests.push({d:today(),p,note,n,r});dayRec('t');save();
+  $('#tGrade').textContent='Note '+note;$('#tScore').textContent=`${r} von ${n} Aufgaben richtig (${p} %)`;
+  $('#tList').innerHTML=it.map((c,i)=>`<li class="${c.ok?'':'no'}"><div class="q">${i+1}. ${esc(c.q)}</div>${c.ok?`<div><b>${esc(c.your)}</b> ✓</div>`:`<div class="y">Deine Antwort: <s>${esc(c.your||'–')}</s></div><div>Richtig: <b>${esc(c.sol)}</b></div>`}</li>`).join('');
+  show('tres');TQ=null}
+
+/* ---------- Elternansicht ---------- */
+function problemWords(max){return DATA.filter(it=>st(it)&&st(it).w).sort((a,b)=>(st(b).w-st(b).r*.3)-(st(a).w-st(a).r*.3)).slice(0,max)}
+function renderParents(){const days=[];for(let i=13;i>=0;i--){const d=dAdd(today(),-i),x=ST.days[d]||{};days.push([d,x])}
+  const any=days.some(([,x])=>Object.keys(x).length);
+  const units=UNITS.map(u=>{const its=DATA.filter(it=>it.u===u.name),seen=its.filter(it=>st(it)&&st(it).b).length,sure=its.filter(it=>st(it)&&st(it).b>=3).length;return{u:u.name,n:its.length,seen,sure}});
+  const pw=problemWords(20),gs=GIDS.filter(id=>(ST.gram[id]||{}).r&&ST.gram[id].r.length).sort((a,b)=>gScore(a)-gScore(b));
+  const sw=SENT.filter(x=>ST.sent[x.id]&&ST.sent[x.id].w).sort((a,b)=>ST.sent[b.id].w-ST.sent[a.id].w).slice(0,10);
+  $('#pBody').innerHTML=`<h1 style="font-size:30px;color:var(--blue)">Fortschritt</h1>
+  ${examActive()?`<p>Klassenarbeits-Plan aktiv: <b>${dNice(ST.exam.date)}</b>.</p>`:''}
+  <h2>Die letzten 14 Tage</h2>${any?`<div class="scroll"><table><thead><tr><th>Tag</th><th class="n">neue Wörter</th><th class="n">Wiederholt</th><th class="n">Grammatik</th><th class="n">Sätze</th></tr></thead><tbody>${days.map(([d,x])=>`<tr><td>${dNice(d)}</td><td class="n">${x.nw||0}</td><td class="n">${x.rv||0}</td><td class="n">${x.g||0}</td><td class="n">${x.s||0}</td></tr>`).join('')}</tbody></table></div>`:'<p class="sub">Noch keine Übungstage gespeichert.</p>'}
+  <h2>Probe-Klassenarbeiten</h2>${ST.tests.length?`<table><thead><tr><th>Tag</th><th class="n">richtig</th><th class="n">Note</th></tr></thead><tbody>${ST.tests.slice(-10).reverse().map(t=>`<tr><td>${dNice(t.d)}</td><td class="n">${t.r}/${t.n} (${t.p} %)</td><td class="n"><b>${t.note}</b></td></tr>`).join('')}</tbody></table>`:'<p class="sub">Noch keine geschrieben.</p>'}
+  <h2>Vokabeln pro Unit</h2><table><thead><tr><th>Unit</th><th class="n">gelernt</th><th class="n">sitzen (ab Fach 3)</th><th></th></tr></thead><tbody>${units.map(x=>`<tr><td>${esc(x.u)}</td><td class="n">${x.seen}/${x.n}</td><td class="n">${x.sure}</td><td style="width:30%"><div class="pbar"><i style="width:${Math.round(x.seen/x.n*100)}%"></i></div></td></tr>`).join('')}</tbody></table>
+  <h2>Häufigste Fehlerwörter</h2>${pw.length?`<table><thead><tr><th>Englisch</th><th>Deutsch</th><th class="n">falsch</th><th class="n">richtig</th></tr></thead><tbody>${pw.map(it=>`<tr><td><b>${esc(it.en)}</b></td><td>${esc(it.de)}</td><td class="n">${st(it).w}</td><td class="n">${st(it).r}</td></tr>`).join('')}</tbody></table>`:'<p class="sub">Noch keine Fehler gespeichert.</p>'}
+  <h2>Grammatik</h2>${gs.length?`<table><thead><tr><th>Thema</th><th class="n">letzte 10</th><th class="n">geübt</th></tr></thead><tbody>${gs.map(id=>`<tr><td>${esc(G.T[id].name)} <span class="note2">${G.T[id].unit} · ${G.T[id].gf}</span></td><td class="n">${Math.round(gScore(id)*100)} %</td><td class="n">${ST.gram[id].n||ST.gram[id].r.length}×</td></tr>`).join('')}</tbody></table>`:'<p class="sub">Noch keine Grammatik geübt.</p>'}
+  <h2>Sätze mit Fehlern</h2>${sw.length?`<table><tbody>${sw.map(x=>`<tr><td>${esc(x.de)}</td><td><b>${esc(x.en[0])}</b></td><td class="n">${ST.sent[x.id].w}× falsch</td></tr>`).join('')}</tbody></table>`:'<p class="sub">Noch keine Sätze falsch.</p>'}`;show('parents')}
+function renderSheet(){let words=problemWords(25);const note=words.length<10?'Noch wenige Fehler gespeichert – ergänzt mit Wörtern aus den ausgewählten Teilen.':'';
+  if(words.length<20){const extra=shuffle(learnPool().filter(it=>!words.includes(it))).sort((a,b)=>((st(a)||{}).b||9)-((st(b)||{}).b||9)).slice(0,20-words.length);words=words.concat(extra)}
+  words=shuffle(words);const ss=SENT.filter(x=>ST.sent[x.id]&&ST.sent[x.id].w).slice(0,6);
+  $('#sheetBody').innerHTML=`<h1>Englisch üben – Arbeitsblatt</h1><p>Name: ______________________ &nbsp; Datum: ${new Date().toLocaleDateString('de-DE')}</p>${note?`<p class="note2 noprint">${note}</p>`:''}
+  <h3 style="margin-top:14px">1. Schreib das englische Wort.</h3><table><tbody>${words.map((it,i)=>`<tr><td style="width:2.5em">${i+1}.</td><td style="width:45%">${esc(it.de)}</td><td></td></tr>`).join('')}</tbody></table>
+  ${ss.length?`<h3 style="margin-top:18px">2. Übersetze ins Englische.</h3><table><tbody>${ss.map((x,i)=>`<tr><td style="width:2.5em">${i+1}.</td><td>${esc(x.de)}<br>&nbsp;</td></tr>`).join('')}</tbody></table>`:''}
+  <div class="pb"><h3 style="margin-top:22px">Lösungen</h3><table class="lsg"><tbody>${words.map((it,i)=>`<tr><td style="width:2.5em">${i+1}.</td><td>${esc(it.de)}</td><td><b>${esc(it.en)}</b></td></tr>`).join('')}${ss.map((x,i)=>`<tr><td>S${i+1}.</td><td>${esc(x.de)}</td><td><b>${esc(x.en[0])}</b></td></tr>`).join('')}</tbody></table></div>`;show('sheet')}
+
 /* ---------- Ereignisse ---------- */
 document.addEventListener('click',e=>{const t=e.target.closest('button,[data-unit],[data-sec],[data-m],[data-gt],[data-gunit]');if(!t)return;
   if(t.dataset.say!=null){speak(t.dataset.say);return}
   if(t.dataset.sayslow!=null){speak(t.dataset.sayslow,.6);return}
+  if(TQ&&t.id==='bCheck')return;
   if(t.dataset.open!=null){const u=t.closest('.unit');u.classList.toggle('open');t.setAttribute('aria-expanded',u.classList.contains('open'));return}
   if(t.dataset.opt!=null)return pickOpt(+t.dataset.opt);
   if(t.dataset.tile!=null){const c=Q.cur;c.built.push(+t.dataset.tile);renderTiles();if(c.built.length===c.letters.length)tileDone();return}
   if(t.dataset.untile!=null){const c=Q.cur;if(Q.phase!=='ask')return;c.built=c.built.filter(k=>k!==+t.dataset.untile);renderTiles();return}
   if(t.dataset.wtile!=null){const c=Q.cur;c.built.push(+t.dataset.wtile);renderWTiles();if(c.built.length===c.task.words.length)wtileDone();return}
+  if(t.dataset.ttile!=null){const c=TQ.items[TQ.i];c.built.push(+t.dataset.ttile);renderTT();return}
+  if(t.dataset.unttile!=null){const c=TQ.items[TQ.i];c.built=c.built.filter(k=>k!==+t.dataset.unttile);renderTT();return}
   if(t.dataset.unwtile!=null){const c=Q.cur;if(Q.phase!=='ask')return;c.built=c.built.filter(k=>k!==+t.dataset.unwtile);renderWTiles();return}
   switch(t.id){
   case'tabV':case'tabG':{const g=t.id==='tabG';$('#tabV').setAttribute('aria-selected',!g);$('#tabG').setAttribute('aria-selected',g);$('#paneV').hidden=g;$('#paneG').hidden=!g;ST.tab=g?'g':'v';save();return}
   case'bLearn':return learn();case'bTrain':return train();
+  case'bSent':return startS();case'bTest':return startTest();case'bTNext':return tNext();
+  case'bTUndo':{const c=TQ.items[TQ.i];c.built.pop();renderTT();return}
+  case'bTHome':show('home');renderHome();return;
+  case'bParents':return renderParents();case'bPBack':case'bSBack':show('home');return;
+  case'bSheet':return renderSheet();
+  case'bPrint':{try{if(window.self!==window.top)throw 0;window.print()}catch(err){$('#printMsg').textContent='Drucken geht in der GitHub-Version: Safari → Teilen → Drucken.'}return}
+  case'bExamEdit':{const f=$('#examForm')||$('#planBox');f.innerHTML=examFormHTML();return}
+  case'bExamCancel':renderHome();return;
+  case'bExamSet':{const d=$('#examDate').value;if(!d||d<today())return;const secs=[...SEL];if(!secs.length){alertMsg('Bitte erst unten die Teile für die Klassenarbeit auswählen.');return}ST.exam={date:d,secs};
+    for(const it of DATA.filter(inExam)){const s=st(it);if(s&&s.b){const cap=dAdd(d,-1)>today()?dAdd(d,-1):d;if(s.d>cap)s.d=cap}}save();renderHome();return}
+  case'bExamDel':delete ST.exam;save();renderHome();return;
   case'bGram':return startG([...GSEL]);
   case'bGramWeak':{const ids=GIDS.filter(id=>GSEL.has(id)||!GSEL.size).sort((a,b)=>(gScore(a)??.5)-(gScore(b)??.5)).slice(0,4);return startG(ids)}
   case'bAll':UNITS.forEach(u=>u.parts.forEach(p=>SEL.add(u.name+'|'+p.name)));return setSel();
@@ -486,8 +654,8 @@ document.addEventListener('click',e=>{const t=e.target.closest('button,[data-uni
   case'bGAll':GIDS.forEach(id=>GSEL.add(id));return setGSel();
   case'bGNone':GSEL.clear();return setGSel();
   case'bList':show('list');return renderList();case'bBack':show('home');return;
-  case'bQuit':show('home');renderHome();return;case'bHome':show('home');return;
-  case'bAgain':return Q.kind==='g'?startG([...Q.wrong.values()]):start(shuffle([...Q.wrong.values()]));
+  case'bQuit':TQ=null;show('home');renderHome();return;case'bHome':show('home');return;
+  case'bAgain':return Q.kind==='g'?startG([...Q.wrong.values()]):Q.kind==='s'?startS([...Q.wrong.values()]):start(shuffle([...Q.wrong.values()]));
   case'bCheck':return check();
   case'bSkip':Q.phase='right';return commit();
   case'bOverride':Q.cur.ok=true;return commit();
@@ -514,12 +682,15 @@ document.addEventListener('change',e=>{const t=e.target;
   else if(t.dataset.gunit){GIDS.filter(id=>G.T[id].unit===t.dataset.gunit).forEach(id=>t.checked?GSEL.add(id):GSEL.delete(id));setGSel()}
   else if(t.dataset.m){ST.modes[t.dataset.m]=t.checked;if(!Object.values(ST.modes).some(Boolean))ST.modes.deen=true;save();renderHome()}
   else if(t.id==='size'){ST.size=+t.value;save();renderHome()}
+  else if(t.id==='daily'){ST.daily=+t.value;save();renderHome()}
   else if(t.id==='auto'){ST.auto=t.checked;save()}});
 document.addEventListener('keydown',e=>{if(e.key!=='Enter'||!$('#quiz').classList.contains('on'))return;
+  if(TQ){if(e.target.id==='ans'||!e.target.closest('button')){e.preventDefault();tNext()}return}
   if(e.target.id==='ans'){e.preventDefault();check()}else if(Q&&Q.phase==='right'&&!e.target.closest('button')){e.preventDefault();commit()}});
 $('#q').addEventListener('input',renderList);
 window.addEventListener('pageshow',()=>{loadST()});
 
+fetch('uebersetzen.json').then(r=>r.json()).then(d=>{SENT=d;if(DATA.length)renderHome()}).catch(()=>{});
 fetch('vocab.json').then(r=>r.json()).then(d=>{
   DATA=d.map(it=>({...it,ex:Array.isArray(it.ex)?it.ex:[it.ex],k:it.en+'|'+it.de}));
   for(const it of DATA){(BYDE[it.de]=BYDE[it.de]||[]).push(it);let u=UNITS.find(x=>x.name===it.u);if(!u)UNITS.push(u={name:it.u,parts:[],n:0});u.n++;let p=u.parts.find(x=>x.name===it.p);if(!p)u.parts.push(p={name:it.p,n:0});p.n++}

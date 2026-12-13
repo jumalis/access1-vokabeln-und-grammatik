@@ -40,3 +40,24 @@ for p in problems:
 print(len(items), 'Wörter,', sum(len(i['ex']) for i in items), 'Sätze')
 print(Counter(i['u'] for i in items))
 json.dump(items, open('vocab.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))
+
+# Übersetzungssätze Deutsch → Englisch
+sent, unit, sp = [], None, []
+units = {i['u'] for i in items}
+for ln, line in enumerate(open('uebersetzen.txt', encoding='utf-8').read().splitlines(), 1):
+    line = line.strip()
+    if not line or line.startswith('#'):
+        continue
+    if line.startswith('@'):
+        unit = line[1:].strip()
+        if unit not in units:
+            sp.append((ln, 'unbekannte Unit', unit))
+        continue
+    if ' || ' not in line:
+        sp.append((ln, 'Format', line)); continue
+    de, en = line.split(' || ', 1)
+    sent.append({'id': len(sent), 'u': unit, 'de': de.strip(), 'en': [x.strip() for x in en.split(' | ') if x.strip()]})
+for p in sp:
+    print('PROBLEM uebersetzen.txt', p)
+print(len(sent), 'Übersetzungssätze')
+json.dump(sent, open('uebersetzen.json', 'w', encoding='utf-8'), ensure_ascii=False, separators=(',', ':'))

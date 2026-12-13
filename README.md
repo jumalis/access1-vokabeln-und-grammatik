@@ -10,6 +10,23 @@ Vokabel- und Grammatiktrainer für *Access 1* (Englisch, 5. Klasse), ähnlich wi
 - **Strenge Rechtschreibprüfung:** jeder Buchstabe zählt, ebenso Groß-/Kleinschreibung, Apostrophe, Bindestriche und Kommas (auch bei Deutsch). Nicht gewertet werden nur Satzzeichen am Satzende, Leerzeichen sowie „a/an“ und „(to)“ am Anfang; Kurz- und Langform (don't / do not) gelten beide. Bei Fehlern werden die falschen Buchstaben markiert, und das Wort muss einmal richtig abgeschrieben werden.
 - **Lernkartei mit 5 Fächern** (Wiederholung nach 1, 2, 4, 8, 16 Tagen). Leichte Abfragearten (Auswahl, Karteikarte) bringen ein Wort höchstens bis Fach 2 – weiter kommt es nur, wenn es richtig **geschrieben** wurde.
 
+## Tagesziel und Klassenarbeits-Plan
+
+- **Tagesziel:** standardmäßig 7 neue Wörter pro Tag (einstellbar) plus alle fälligen Wiederholungen.
+- **Klassenarbeits-Plan:** Datum eintragen, die Teile auswählen, fertig. Bis zum Termin werden alle neuen Wörter dieser Teile auf die verbleibenden Tage verteilt (ohne Tagesgrenze), und jedes gelernte Wort kommt spätestens am Tag vor der Arbeit noch einmal dran. Nach dem Termin gilt automatisch wieder das Tagesziel.
+
+## Sätze übersetzen
+
+184 Sätze (Here we go bis Unit 5) zum Übersetzen Deutsch → Englisch, passend zu Vokabeln und Grammatik der Units, oft mit mehreren richtigen Lösungen (`uebersetzen.txt`).
+
+## Probe-Klassenarbeit
+
+25 Aufgaben ohne Tipps und ohne Zwischenauswertung: 12 Wörter, 8 Grammatikaufgaben, 5 Sätze aus den ausgewählten Units. Am Ende Note (ab 92 % = 1, 81 % = 2, 67 % = 3, 50 % = 4, 30 % = 5) und alle Lösungen.
+
+## Für Eltern
+
+Übersicht der letzten 14 Tage, Probe-Klassenarbeiten, Fortschritt pro Unit, häufigste Fehlerwörter, Grammatikthemen und falsche Sätze. Daraus lässt sich ein **Arbeitsblatt** mit den Fehlerwörtern und -sätzen (Lösungen auf extra Seite) drucken.
+
 ## Grammatik
 
 22 Themen nach dem Grammar File (GF 1–17), z. B. be, there is/are, can, simple present, s-Genitiv, Häufigkeitsadverbien, simple past, Plural, present progressive, Wortstellung. Jede Aufgabe wird aus Vorlagen neu zusammengesetzt; Aufgabenformen: Lücke schreiben, Auswahl, „Welcher Satz ist richtig?“, Satz umformen, Wörter sortieren. Auch hier zählen Groß-/Kleinschreibung und Apostrophe (Abby's ≠ Abbys, Does ≠ does am Satzanfang).
@@ -28,6 +45,7 @@ Der Lernstand liegt **auf dem Gerät** (localStorage), nicht auf GitHub.
 | `index.html` | die App |
 | `grammar.js` | Grammatik-Aufgaben (Vorlagen und Regeln) |
 | `vocab.txt` | Wörter: `Englisch \| Deutsch \| Beispielsatz mit {Wort} \| Hinweis`; Abschnitte `@Unit 2 \| Part A` |
+| `uebersetzen.txt` | Übersetzungssätze `Deutsch \|\| Englisch \| Alternative`; erzeugt `uebersetzen.json` |
 | `saetze.txt` | je 4 weitere Beispielsätze pro Wort, gleiche Reihenfolge wie `vocab.txt` |
 | `build_data.py` | prüft beide Dateien und erzeugt `vocab.json` |
 | `vocab.json` | erzeugte Daten, wird von der App geladen |

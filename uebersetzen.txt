@@ -1,0 +1,192 @@
+# Sätze zum Übersetzen Deutsch → Englisch.  Format: Deutsch || Englisch | weitere richtige Lösung | ...
+# Kurz- und Langformen (I'm / I am) gelten automatisch. Abschnitte: @Unit-Name wie in vocab.txt.
+@Here we go
+Hallo, ich heiße Silky. || Hello, my name is Silky. | Hello, I'm Silky. | Hi, my name is Silky. | Hi, I'm Silky.
+Ich bin elf Jahre alt. || I'm eleven years old. | I'm eleven.
+Ich komme aus Plymouth. || I'm from Plymouth.
+Plymouth ist eine Stadt in England. || Plymouth is a town in England.
+Wie heißt du? || What's your name?
+Wie alt bist du? || How old are you?
+Woher kommst du? || Where are you from?
+Bist du ein Junge oder ein Mädchen? || Are you a boy or a girl?
+Meine Lieblingsfarbe ist Blau. || My favourite colour is blue.
+Ich mag Rot und Grün. || I like red and green.
+Lass uns nach England fahren! || Let's go to England!
+Ich kann die Burg sehen. || I can see the castle.
+Es gibt ein Boot auf dem Fluss. || There's a boat on the river.
+Es gibt viele Vögel im Baum. || There are lots of birds in the tree.
+Am Montag gehe ich zur Schule. || On Monday I go to school.
+Sieh mal, da ist eine Robbe! || Look, there's a seal!
+Ja, das ist richtig. || Yes, that's right.
+Nein, das ist falsch. || No, that's wrong.
+Mein Lieblingstier ist der Hund. || My favourite animal is the dog.
+Der Elefant ist groß und grau. || The elephant is big and grey.
+Eine Katze hat vier Beine. || A cat has four legs.
+Folgt mir! || Follow me!
+Das ist unser Klassenzimmer. || This is our classroom.
+Unser Lehrer ist sehr nett. || Our teacher is very nice.
+Meine Bücher sind in meiner Schultasche. || My books are in my school bag.
+Kann ich deinen Radiergummi haben, bitte? || Can I have your rubber, please?
+Öffne bitte das Fenster. || Open the window, please. | Please open the window.
+Fass die Schlange nicht an! || Don't touch the snake!
+Lass mich dir mein Zimmer zeigen. || Let me show you my room.
+Gib mir bitte das Lineal. || Give me the ruler, please. | Please give me the ruler.
+Ich kann bis hundert zählen. || I can count to a hundred. | I can count to one hundred.
+Wie spät ist es? || What time is it?
+Ich habe Englisch am Dienstag. || I have English on Tuesday.
+Bis bald! || See you!
+@Unit 1
+Heute ist der erste Tag an meiner neuen Schule. || Today is the first day at my new school.
+Ava ist ihre beste Freundin. || Ava is her best friend.
+Wir wohnen in einer Wohnung. || We live in a flat.
+Jake und Ava sind Freunde. || Jake and Ava are friends.
+Sie sind elf Jahre alt. || They're eleven years old. | They're eleven.
+Ich habe einen Bruder und zwei Schwestern. || I have one brother and two sisters. | I have a brother and two sisters.
+Mein Vater ist bei der Marine. || My father is in the navy. | My dad is in the navy.
+Maya ist keine Lehrerin, sie ist Schülerin. || Maya isn't a teacher, she's a student.
+Du bist zu spät! || You're late!
+Warte auf mich, bitte! || Wait for me, please! | Please wait for me!
+Freut mich, dich kennenzulernen. || Nice to meet you.
+Beeil dich! Der Bus ist da. || Hurry up! The bus is here.
+Vergiss deine Schultasche nicht! || Don't forget your school bag!
+Trag schwarze Schuhe, keine Turnschuhe. || Wear black shoes, not trainers.
+Ich mag Grün nicht. || I don't like green.
+Englisch ist eine Sprache. || English is a language.
+Kannst du mir helfen, bitte? || Can you help me, please?
+Ich kann Englisch sprechen, aber ich kann kein Französisch sprechen. || I can speak English, but I can't speak French.
+Die Schule beginnt um acht Uhr. || School starts at eight o'clock. | School starts at 8 o'clock.
+Mein Geburtstag ist im Dezember. || My birthday is in December.
+Wann ist dein Geburtstag? || When's your birthday? | When is your birthday?
+Wo wohnst du? || Where do you live?
+Kannst du das noch einmal sagen, bitte? || Can you say that again, please?
+Es ist Viertel nach zehn. || It's quarter past ten.
+Es ist halb elf. || It's half past ten.
+Mein Lieblingsfach ist Kunst. || My favourite subject is art.
+Wir essen zu Mittag in der Kantine. || We have lunch in the canteen.
+Wir haben Sport in der Turnhalle. || We have PE in the gym.
+Gibt es englische Schüler an deiner Schule? || Are there any English students at your school?
+Kannst du deinen Namen buchstabieren? || Can you spell your name?
+Meine Mama arbeitet in einem Krankenhaus. || My mum works in a hospital. | My mother works in a hospital.
+Was haben wir als Hausaufgabe auf? || What's for homework?
+Es gibt keine Katzen auf meinem Foto. || There aren't any cats in my photo.
+Was heißt „Hund“ auf Englisch? || What's "Hund" in English?
+Meine kleine Schwester ist eine gute Schwimmerin. || My little sister is a good swimmer.
+Bist du gut in Fußball? || Are you good at football?
+Papa ist wütend. || Dad is angry.
+Ich gehe immer mit dem Bus zur Schule. || I always go to school by bus.
+@Unit 2
+Unser Haus hat einen großen Garten. || Our house has a big garden.
+Mein Schlafzimmer ist oben. || My bedroom is upstairs.
+Die Küche ist unten. || The kitchen is downstairs.
+Wir sehen im Wohnzimmer fern. || We watch TV in the living room.
+Ich wache um sieben Uhr auf. || I wake up at seven o'clock. | I wake up at 7 o'clock.
+Ich frühstücke in der Küche. || I have breakfast in the kitchen.
+Nach dem Frühstück gehe ich zur Schule. || After breakfast I go to school.
+Nachmittags spielen wir immer Fußball. || In the afternoon we always play football.
+Silky schläft nachts auf einem Felsen. || Silky sleeps on a rock at night.
+Mein Hund schläft immer in seinem Korb. || My dog always sleeps in his basket.
+Meine Oma trinkt jeden Tag Tee. || My grandma drinks tea every day.
+Papa liest beim Frühstück die Zeitung. || Dad reads the paper at breakfast.
+Am Wochenende schlafe ich lange. || At the weekend I sleep long.
+Kann ich die Kaninchen füttern? || Can I feed the rabbits?
+Natürlich! || Of course!
+Sie geht mit dem Hund spazieren. || She goes for a walk with the dog.
+Er geht zur Plymstock School. || He goes to Plymstock School.
+Abby macht ihre Hausaufgaben in ihrem Zimmer. || Abby does her homework in her room.
+Er beeilt sich, weil er spät dran ist. || He hurries because he's late.
+Ich mag kein Kricket. || I don't like cricket.
+Er hat keine Zeit für Sport. || He doesn't have time for sport.
+Meine Katzen schlafen nachts nicht. || My cats don't sleep at night.
+Das ist Abbys Haus. || This is Abby's house. | That's Abby's house.
+Der Korb des Hundes steht in Abbys Zimmer. || The dog's basket is in Abby's room.
+Sie treffen sich im Haus der Blackwells. || They meet at the Blackwells' house.
+Mein Onkel ist der Bruder meiner Mutter. || My uncle is my mother's brother.
+Meine Cousine wohnt in London. || My cousin lives in London.
+Meine Großeltern haben einen Bauernhof. || My grandparents have a farm.
+Tom und Tim sind Zwillinge. || Tom and Tim are twins.
+Was gibt es zum Mittagessen? || What's for lunch?
+Ich hätte gern ein Sandwich, bitte. || I'd like a sandwich, please.
+Was möchtest du trinken? || What would you like to drink?
+Es ist heute sehr heiß. || It's very hot today.
+Ich esse Scones mit Sahne und Marmelade. || I eat scones with cream and jam.
+Plötzlich rennt der Hund weg. || Suddenly the dog runs away.
+Warum bist du traurig? || Why are you sad?
+Mein Bruder füttert nie unseren Hund. || My brother never feeds our dog.
+@Unit 3
+Mein Hobby ist Fußball. || My hobby is football.
+Der Filmclub trifft sich von drei bis vier Uhr. || The Film Club meets from three to four o'clock. | The Film Club meets from 3 to 4 pm. | The Film Club meets from three to four.
+Kannst du ein Instrument spielen? || Can you play an instrument?
+Mein Bruder spielt Schlagzeug. || My brother plays the drums.
+Spielst du Gitarre? || Do you play the guitar?
+Ja, das tue ich. || Yes, I do.
+Spielt Jake Basketball? || Does Jake play basketball?
+Nein, er nicht. || No, he doesn't.
+Wo arbeitest du, Papa? || Where do you work, Dad?
+Warum arbeitet Papa so viel? || Why does Dad work so much?
+Was machst du in deiner Freizeit? || What do you do in your free time?
+Wir spielen oft Karten. || We often play cards.
+Sam ist immer nett zu seiner Schwester. || Sam is always nice to his sister.
+Sie fahren meistens zum Smeaton's Tower. || They usually ride to Smeaton's Tower.
+Ich esse nie Scones zum Frühstück. || I never eat scones for breakfast.
+Kinder mögen meistens Eis. || Kids usually like ice cream.
+Ich muss mein Zimmer aufräumen. || I have to clean my room. | I have to tidy my room.
+Was ist los? || What's the matter?
+Mein Onkel ist sehr witzig. || My uncle is very funny.
+Ich stehe jeden Morgen um sechs Uhr auf. || I get up at six o'clock every morning. | I get up at 6 o'clock every morning.
+Ich höre gern Musik. || I like listening to music. | I like to listen to music.
+Ich fahre mit dem Rad zur Schule. || I ride my bike to school. | I ride a bike to school. | I go to school by bike.
+Das Meerschweinchen ist hinter dem Fernseher. || The guinea pig is behind the TV.
+Wie viel kostet die Karte? || How much is the ticket?
+Ich habe Durst. || I'm thirsty.
+@Unit 4
+Wir waren gestern am Strand. || We were at the beach yesterday. | Yesterday we were at the beach.
+Gestern war ich zu spät in der Schule. || Yesterday I was late for school.
+Wo warst du gestern? || Where were you yesterday?
+Ich war krank. || I was sick.
+Der Film war großartig. || The film was great.
+Waren Emily und Olivia dort? || Were Emily and Olivia there?
+Ja, sie waren dort. || Yes, they were.
+Letzten Samstag spielte ich mit meinen Freunden Hockey. || Last Saturday I played hockey with my friends.
+Am Sonntag besuchten wir meine Oma. || On Sunday we visited my grandma.
+Sams Mannschaft gewann das Spiel. || Sam's team won the match.
+Der Bus kam um sechs Uhr an. || The bus arrived at six o'clock. | The bus arrived at 6 o'clock.
+Wir fuhren mit dem Kleinbus nach Devonport. || We went to Devonport by minibus.
+Ich habe gestern meine Hausaufgaben gemacht. || I did my homework yesterday. | Yesterday I did my homework.
+Sie aß eine große Pizza. || She ate a big pizza.
+Wir sangen ein Lied für Mama. || We sang a song for Mum.
+Ich habe meine Schultasche vergessen. || I forgot my school bag.
+Sam rannte nicht. Er ging. || Sam didn't run. He walked.
+Ich habe gestern Abend nicht ferngesehen. || I didn't watch TV last night.
+Hat Sam die Fahrt auf dem Riesenrad gefallen? || Did Sam like the ride on the big wheel? | Did Sam like the ride on the Big Wheel?
+Nein, hat er nicht. || No, he didn't.
+Hattest du einen schönen Sonntag? || Did you have a good Sunday? | Did you have a nice Sunday?
+Was hast du gemacht? || What did you do?
+Ich sah drei Robben am Strand. || I saw three seals on the beach.
+Ich muss am Wochenende früh aufstehen. || I have to get up early at the weekend.
+Die Kinder wohnen in kleinen Häusern. || The children live in small houses.
+@Unit 5
+Wir wohnen am Meer. || We live by the sea.
+Ich lese gerade ein Buch. || I'm reading a book.
+Es ist acht Uhr. Olivia sieht fern. || It's eight o'clock. Olivia is watching TV. | It's 8 o'clock. Olivia is watching TV.
+Ihr Bruder sieht nicht fern, er putzt sein Fahrrad. || Her brother isn't watching TV, he's cleaning his bike.
+Ihre Eltern arbeiten im Garten. || Their parents are working in the garden.
+Sieh mal, die Fähre kommt gerade an. || Look, the ferry is arriving.
+Was machst du gerade? || What are you doing?
+Siehst du dir Videoclips an? || Are you watching video clips?
+Nein, ich arbeite. || No, I'm working.
+Ist er noch im Garten? || Is he still in the garden?
+Ja, das ist er. || Yes, he is.
+Ich stehe jeden Morgen um halb sieben auf. || I get up at half past six every morning.
+Meine Schwester spielt Hockey. || My sister plays hockey.
+Justin, du kannst mich und meine Schwester filmen. || Justin, you can film me and my sister.
+Sam spielt jeden Samstagnachmittag Basketball. || Sam plays basketball every Saturday afternoon. | Every Saturday afternoon Sam plays basketball.
+Maya mag Plymouth, weil sie das Meer mag. || Maya likes Plymouth because she likes the sea.
+Der Wal ist das größte Tier im Meer. || The whale is the biggest animal in the sea.
+Endlich kam der Bus. || At last the bus arrived. | At last, the bus arrived.
+Bist du noch nicht fertig? || Aren't you ready yet?
+Ich stimme dir zu. || I agree with you.
+Viel Glück! || Good luck!
+Sei vorsichtig, Robben können beißen. || Be careful, seals can bite.
+Das T-Shirt ist zu teuer. || The T-shirt is too expensive.
+Niemand hat meinen Geburtstag vergessen. || No one forgot my birthday. | Nobody forgot my birthday.
+Ich fotografiere die Boote. || I take photos of the boats. | I'm taking photos of the boats.
