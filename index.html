@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Access 1 Vokabeltrainer</title>
+<title>Access 1 – Vokabeln und Grammatik</title>
 <meta name="claude:search" content="Ein Vokabel- und Grammatiktrainer für Access 1 (Englisch, 5. Klasse), ähnlich wie Anki oder Quizlet. Wörter werden abwechselnd geschrieben, gehört, als Lückensatz, Buchstabensalat, Multiple Choice oder Karteikarte abgefragt; eine Lernkartei mit fünf Fächern merkt sich den Stand. Grammatikaufgaben nach dem Grammar File werden immer neu zusammengesetzt. Große Karten in Schulbuch-Blau, fürs iPad gemacht.">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Vokabeln">
+<meta name="apple-mobile-web-app-title" content="Vokabeln &amp; Grammatik">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="theme-color" content="#1b5bb8">
 <link rel="manifest" href="manifest.webmanifest">
@@ -88,7 +88,7 @@ textarea{width:100%;min-height:90px;border-radius:12px;border:1px solid var(--li
 .note2{color:var(--mut);font-size:14px;margin:0}
 </style>
 <section id="home" class="view on">
-  <div class="top"><h1>Access 1 · Englisch üben</h1><small>Vokabeln Here we go bis Unit 5 · Grammatik nach dem Grammar File</small></div>
+  <div class="top"><h1>Access 1 · Vokabeln und Grammatik</h1><small>Vokabeln Here we go bis Unit 5 · Grammatik nach dem Grammar File</small></div>
   <div class="tabs" role="tablist"><button role="tab" id="tabV" aria-selected="true">Vokabeln</button><button role="tab" id="tabG" aria-selected="false">Grammatik</button></div>
 
   <div id="paneV">
@@ -238,7 +238,7 @@ function checkG(input,ans,wrong){const n=gnorm(input);if(!n)return null;if(ans.s
 const KEY='access1-vokabeln-v1';
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const MODES={deen:['Deutsch → Englisch schreiben',1],cloze:['Lückensatz schreiben',1],listen:['Hören und schreiben (Diktat)',1],ende:['Englisch → Deutsch schreiben',1],scramble:['Buchstabensalat',0],mcde:['Auswahl: englisches Wort',0],mcen:['Auswahl: deutsche Bedeutung',0],mccloze:['Auswahl: Lückensatz',0],flash:['Karteikarte umdrehen',0]};
+const MODES={deen:['Deutsch → Englisch schreiben',1],cloze:['Lückensatz schreiben',1],listen:['Hören und schreiben (Diktat)',1],ende:['Englisch → Deutsch schreiben',1],mcde:['Auswahl: englisches Wort',0],mcen:['Auswahl: deutsche Bedeutung',0],mccloze:['Auswahl: Lückensatz',0],flash:['Karteikarte umdrehen',0]};
 let ST={};
 function loadST(){try{ST=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){ST={}}
   ST.cards=ST.cards||{};ST.gram=ST.gram||{};ST.modes=Object.assign(Object.fromEntries(Object.keys(MODES).map(m=>[m,true])),ST.modes||{});if(ST.size==null)ST.size=20}
@@ -310,7 +310,7 @@ let Q=null;
 function start(items){if(!items.length)return;Q={kind:'v',queue:items.map(it=>({it})),i:0,total:items.length,right:0,wrong:new Map(),seen:new Set()};show('quiz');next(true)}
 function learn(){const t=today(),items=inSel(),size=ST.size||items.length;
   const due=shuffle(items.filter(it=>st(it)&&st(it).b&&st(it).d<=t)).sort((a,b)=>st(a).b-st(b).b).slice(0,size);
-  const neu=items.filter(it=>!st(it)||!st(it).b).slice(0,Math.max(0,size-due.length));start(shuffle([...due,...neu]))}
+  const neu=shuffle(items.filter(it=>!st(it)||!st(it).b)).slice(0,Math.max(0,size-due.length));start(shuffle([...due,...neu]))}
 function train(){const items=shuffle(inSel());start(ST.size?items.slice(0,ST.size):items)}
 const PROD=['deen','cloze','listen','ende'];
 function record(it,ok,mode){const s=ST.cards[it.k]||{b:0,r:0,w:0};
@@ -319,7 +319,7 @@ function record(it,ok,mode){const s=ST.cards[it.k]||{b:0,r:0,w:0};
   s.h=[mode,...(s.h||[])].slice(0,2);ST.cards[it.k]=s;save()}
 function applicable(it,m){if(!ST.modes[m])return false;if(m==='ende'&&isPast(it))return false;if(m==='listen')return canSpeak&&dictable(it);if(m==='scramble')return !!scrambleWord(it);return true}
 function pickMode(it){const s=st(it),low=!s||s.b<=1;
-  const w=low?{flash:14,mcen:14,mcde:14,mccloze:12,scramble:12,deen:10,cloze:10,listen:8,ende:6}:{deen:22,cloze:22,listen:14,ende:10,scramble:6,mcde:6,mcen:4,mccloze:6,flash:4};
+  const w=low?{flash:14,mcen:14,mcde:14,mccloze:14,deen:12,cloze:12,listen:10,ende:8}:{deen:24,cloze:24,listen:14,ende:12,mcde:6,mcen:4,mccloze:6,flash:4};
   let on=Object.keys(w).filter(m=>applicable(it,m));if(!on.length)on=['deen'];
   const recent=(s&&s.h)||[];const fresh=on.filter(m=>!recent.includes(m));if(fresh.length)on=fresh;
   let r=Math.random()*on.reduce((a,m)=>a+w[m],0);for(const m of on){if((r-=w[m])<0)return m}return on[0]}
@@ -344,7 +344,7 @@ function renderCard(){
   const head=t=>`<div class="kind"><span>${t}</span><span>${where}</span></div>`;
   let h='';
   if(m==='deen')h=head('Schreib auf Englisch')+`<div class="big">${esc(it.de)}</div><div id="hintBox"></div>${inp('Englisches Wort …','en')}${checkRow('<button id="bHint">Tipp</button>')}`;
-  if(m==='cloze')h=head('Setz das fehlende Wort ein')+`<div class="sent">${gapHTML(it,x)}</div><div class="sub">gesucht: ${esc(it.de)}</div><div id="hintBox"></div>${inp('Fehlendes Wort …','en')}${checkRow('<button id="bHint">Tipp</button>')}`;
+  if(m==='cloze')h=head('Setz das fehlende englische Wort ein')+clozePrompt(it,x)+`<div id="hintBox"></div>${inp('Fehlendes Wort …','en')}${checkRow('<button id="bHint">Tipp</button>')}`;
   if(m==='listen')h=head('Hör zu und schreib das Wort')+`<button class="listen" data-say="${esc(it.en)}">${SPK} Anhören</button><button class="ghost" data-sayslow="${esc(it.en)}">langsam</button><div id="hintBox"></div>${inp('Was hörst du? …','en')}${checkRow('<button id="bHint">Tipp</button>')}`;
   if(m==='ende')h=head('Was heißt das auf Deutsch?')+`<div class="big">${esc(it.en)}${sayBtn(it.en)}</div><div class="sent" style="font-size:19px">${sentHTML(it,x)}</div>${inp('Deutsches Wort …','de')}${checkRow('<button id="bShow">Weiß ich nicht</button>')}`;
   if(m==='flash'){c.dir=c.dir||(Math.random()<.6?'en':'de');h=head('Karteikarte – weißt du es?')+(c.dir==='en'?`<div class="big">${esc(it.en)}${sayBtn(it.en)}</div><div class="sent">${sentHTML(it,x)}</div>`:`<div class="big">${esc(it.de)}</div><div class="sub">Wie heißt das auf Englisch? Sag es laut, dann dreh um.</div>`)+`<div id="back"></div><button class="pri flipbtn" id="bFlip">Umdrehen</button>`}
@@ -353,13 +353,15 @@ function renderCard(){
   if(m==='mcde'||m==='mcen'||m==='mccloze'){const ds=distract(it,3);let prompt,opts,right;
     if(m==='mcde'){prompt=head('Welches englische Wort passt?')+`<div class="big">${esc(it.de)}</div>`;right=it.en;opts=[it.en,...ds.map(o=>o.en)]}
     if(m==='mcen'){prompt=head('Was heißt das auf Deutsch?')+`<div class="big">${esc(it.en)}${sayBtn(it.en)}</div><div class="sent" style="font-size:19px">${sentHTML(it,x)}</div>`;right=it.de;opts=[it.de,...ds.map(o=>o.de)]}
-    if(m==='mccloze'){prompt=head('Welches Wort gehört in die Lücke?')+`<div class="sent">${gapHTML(it,x)}</div>`;right=gapWord(it,x);opts=[right,...ds.map(o=>headClean(o.en))]}
+    if(m==='mccloze'){prompt=head('Welches Wort gehört in die Lücke?')+clozePrompt(it,x);right=gapWord(it,x);opts=[right,...ds.map(o=>headClean(o.en))]}
     c.right=right;c.opts=shuffle([...new Set(opts)]);h=prompt+`<div class="opts2">${c.opts.map((o,i)=>`<button class="opt" data-opt="${i}">${esc(o)}</button>`).join('')}</div>`}
   $('#card').innerHTML=h+'<div id="fb"></div>';
   if(m==='scramble')renderTiles();
   if(m==='listen'){speak(it.en)}
   const a=$('#ans');if(a)setTimeout(()=>a.focus(),30);
 }
+function clozePrompt(it,x){const g=gapWord(it,x),same=!!checkEN(g,enVariants(it.en));
+  return `<div class="sub" style="margin-top:12px">Gesucht ist:</div><div class="big" style="font-size:clamp(24px,4vw,32px);margin-top:2px">${esc(it.de)}</div><div class="sent">${gapHTML(it,x)}</div>`+(same?'':`<div class="hint">Achtung: Das Wort steht hier in passender Form (z. B. Mehrzahl, mit -s, -ing oder in der Vergangenheit).</div>`)}
 function renderTiles(){const c=Q.cur;$('#tiles').innerHTML=c.letters.map((l,k)=>`<button class="tile${c.built.includes(k)?' used':''}" data-tile="${k}">${l.ch===' '?'␣':esc(l.ch)}</button>`).join('');
   $('#built').innerHTML=c.built.map(k=>`<button class="tile" data-untile="${k}">${c.letters[k].ch===' '?'␣':esc(c.letters[k].ch)}</button>`).join('')}
 const info=(it,x,showEn=true)=>`<div class="info">${showEn?`<div class="e">${esc(it.en)}${sayBtn(it.en)}</div>`:''}<div class="d">${esc(it.de)}</div><div class="x">${sentHTML(it,x)}</div>${it.n?`<div class="note">! ${esc(it.n)}</div>`:''}</div>`;

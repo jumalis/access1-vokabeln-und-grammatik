@@ -1,6 +1,6 @@
 {
-  "name": "Access 1 – Englisch üben",
-  "short_name": "Vokabeln",
+  "name": "Access 1 – Vokabeln und Grammatik",
+  "short_name": "Vokabeln & Grammatik",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
