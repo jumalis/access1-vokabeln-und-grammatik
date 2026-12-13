@@ -305,7 +305,7 @@ function checkG(input,ans,wrong){const n=gnorm(input);if(!n)return null;if(ans.s
 const KEY='access1-vokabeln-v1';
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const MODES={deen:['Deutsch → Englisch schreiben',1],cloze:['Lückensatz schreiben',1],listen:['Hören und schreiben (Diktat)',1],ende:['Englisch → Deutsch schreiben',1],mcde:['Auswahl: englisches Wort',0],mcen:['Auswahl: deutsche Bedeutung',0],mccloze:['Auswahl: Lückensatz',0],flash:['Karteikarte umdrehen',0]};
+const MODES={deen:['Deutsch → Englisch schreiben',1],cloze:['Lückensatz schreiben',1],listen:['Hören und schreiben (Diktat)',1],sdict:['Satz-Diktat: ganzen Satz schreiben',1],ende:['Englisch → Deutsch schreiben',1],mcde:['Auswahl: englisches Wort',0],mcen:['Auswahl: deutsche Bedeutung',0],mccloze:['Auswahl: Lückensatz',0],flash:['Karteikarte umdrehen',0]};
 let ST={};
 function loadST(){try{ST=JSON.parse(localStorage.getItem(KEY))||{}}catch(e){ST={}}
   ST.cards=ST.cards||{};ST.gram=ST.gram||{};ST.days=ST.days||{};ST.sent=ST.sent||{};ST.tests=ST.tests||[];ST.badges=ST.badges||{};if(ST.daily==null)ST.daily=7;ST.modes=Object.assign(Object.fromEntries(Object.keys(MODES).map(m=>[m,true])),ST.modes||{});if(ST.size==null)ST.size=20}
@@ -433,18 +433,23 @@ function learnPlan(){const t=today(),pool=learnPool(),size=ST.size||pool.length;
   const allowed=newAllowed();return{due,neu:[...ex,...ot].slice(0,allowed),size}}
 function learn(){const p=learnPlan(),d=p.due.slice(0,p.size),n=p.neu.slice(0,Math.max(0,p.size-d.length));start(shuffle([...d,...n]))}
 function train(){const items=shuffle(inSel());start(ST.size?items.slice(0,ST.size):items)}
-const PROD=['deen','cloze','listen','ende'];
+const PROD=['deen','cloze','listen','ende','sdict'];
+const WRITE=['deen','cloze','listen','ende','sdict'];
+const fullSent=(it,i)=>exOf(it,i).replace(/\{(.+?)\}/,'$1');
+const sdIdx=it=>it.ex.map((e,i)=>i).filter(i=>{const w=fullSent(it,i).split(/\s+/).length;return w>=3&&w<=12});
+const isNewW=it=>{const s=st(it);return !s||!s.b};
 function record(it,ok,mode){const s=ST.cards[it.k]||{b:0,r:0,w:0};dayRec(s.b?'rv':'nw');
   if(ok){s.r++;if(PROD.includes(mode)){s.b=s.b?Math.min(5,s.b+1):2;s.d=plus(INT[s.b])}else{if(s.b<2){s.b=s.b+1;s.d=plus(INT[s.b])}else s.d=plus(1)}}
   else{s.w++;s.b=1;s.d=today()}
   if(inExam(it)){const cap=dAdd(ST.exam.date,-1)>today()?dAdd(ST.exam.date,-1):ST.exam.date;if(s.d>cap)s.d=cap}
   s.h=[mode,...(s.h||[])].slice(0,2);ST.cards[it.k]=s;save()}
-function applicable(it,m){if(!ST.modes[m])return false;if(m==='ende'&&isPast(it))return false;if(m==='listen')return canSpeak&&dictable(it);if(m==='scramble')return !!scrambleWord(it);return true}
+function applicable(it,m){if(!ST.modes[m])return false;if(m==='ende'&&isPast(it))return false;if(m==='listen')return canSpeak&&dictable(it);if(m==='sdict')return canSpeak&&sdIdx(it).length>0;if(m==='scramble')return !!scrambleWord(it);return true}
 function pickMode(it){const s=st(it),low=!s||s.b<=1;
-  const w=low?{flash:14,mcen:14,mcde:14,mccloze:14,deen:12,cloze:12,listen:10,ende:8}:{deen:24,cloze:24,listen:14,ende:12,mcde:6,mcen:4,mccloze:6,flash:4};
+  const w=low?{deen:26,cloze:26,listen:14,ende:12,sdict:10,mcde:4,mcen:3,mccloze:3,flash:2}:{deen:26,cloze:24,listen:12,ende:14,sdict:16,mcde:3,mcen:1,mccloze:3,flash:1};
   let on=Object.keys(w).filter(m=>applicable(it,m));if(!on.length)on=['deen'];
   const recent=(s&&s.h)||[];const fresh=on.filter(m=>!recent.includes(m));if(fresh.length)on=fresh;
   let r=Math.random()*on.reduce((a,m)=>a+w[m],0);for(const m of on){if((r-=w[m])<0)return m}return on[0]}
+function pickWrite(it){const on=WRITE.filter(m=>m!=='sdict'&&applicable(it,m)&&m!=='ende');const ms=on.length?on:['deen'];return R(ms)}
 function pickEx(it){const s=st(it),n=it.ex.length;if(n<2)return 0;let i;do{i=Math.random()*n|0}while(s&&i===s.lx&&n>1);if(s)s.lx=i;return i}
 function cat(it){return isPast(it)?'past':/^\(to\)/.test(it.en)?'verb':it.en.split(' ').length>2?'phrase':'word'}
 function distract(it,n){const c=cat(it);let pool=DATA.filter(o=>o!==it&&o.u===it.u&&cat(o)===c&&o.de!==it.de&&headClean(o.en)!==headClean(it.en));
@@ -455,7 +460,12 @@ function next(first){
   const c=Q.queue[Q.i];
   if(Q.kind==='s'){}
   else if(Q.kind==='g'){if(!c.task){c.task=G.T[c.topic].gen();c.task.wrong=[...new Set((c.task.wrong||[]).filter(w=>!c.task.ans.some(x=>gnorm(x)===gnorm(w))))]}c.mode=c.task.mode||pickGMode(c.topic,c.task)}
-  else{c.mode=c.retry?(PROD.includes(c.mode)?c.mode:'deen'):pickMode(c.it);c.exi=pickEx(c.it)}
+  else{Q.introduced=Q.introduced||new Set();
+    if(c.retry)c.mode=PROD.includes(c.mode)?c.mode:'deen';
+    else if(c.intro2)c.mode=pickWrite(c.it);
+    else if(isNewW(c.it)&&!Q.introduced.has(c.it.k))c.mode='intro';
+    else c.mode=pickMode(c.it);
+    c.exi=c.mode==='sdict'?R(sdIdx(c.it)):pickEx(c.it)}
   Q.cur=c;Q.phase='ask';Q.hint=0;
   $('#barI').style.width=(Q.seen.size/Q.total*100)+'%';$('#qn').textContent=`${Math.min(Q.seen.size+1,Q.total)} / ${Q.total}`;
   Q.kind==='g'?renderG():Q.kind==='s'?renderS():renderCard();
@@ -468,6 +478,8 @@ function renderCard(){
   let h='';
   if(m==='deen')h=head('Schreib auf Englisch')+`<div class="big">${esc(it.de)}</div><div id="hintBox"></div>${inp('Englisches Wort …','en')}${checkRow('<button id="bHint">Tipp</button>')}`;
   if(m==='cloze')h=head('Setz das fehlende englische Wort ein')+clozePrompt(it,x)+`<div id="hintBox"></div>${inp('Fehlendes Wort …','en')}${checkRow('<button id="bHint">Tipp</button>')}`;
+  if(m==='intro')h=head('Neues Wort – schau es dir genau an')+`<div class="big">${esc(it.en)}${sayBtn(it.en)}</div><div class="big" style="font-size:26px;color:var(--mut);margin-top:4px">${esc(it.de)}</div><div class="sent">${sentHTML(it,x)} ${sayBtn(fullSent(it,x))}</div>${it.n?`<div class="note">! ${esc(it.n)}</div>`:''}<p class="sub">Gleich musst du es schreiben – merk dir, wie es geschrieben wird.</p><div class="row"><button class="pri" id="bIntro">Verstanden</button></div>`;
+  if(m==='sdict')h=head('Satz-Diktat: Schreib den ganzen Satz')+`<button class="listen" data-say="${esc(fullSent(it,x))}">${SPK} Anhören</button><button class="ghost" data-sayslow="${esc(fullSent(it,x))}">langsam</button>${inp('Ganzer Satz auf Englisch …','en')}${checkRow()}<div id="fb"></div>`;
   if(m==='listen')h=head('Hör zu und schreib das Wort')+`<button class="listen" data-say="${esc(it.en)}">${SPK} Anhören</button><button class="ghost" data-sayslow="${esc(it.en)}">langsam</button><div id="hintBox"></div>${inp('Was hörst du? …','en')}${checkRow('<button id="bHint">Tipp</button>')}`;
   if(m==='ende')h=head('Was heißt das auf Deutsch?')+`<div class="big">${esc(it.en)}${sayBtn(it.en)}</div><div class="sent" style="font-size:19px">${sentHTML(it,x)}</div>${inp('Deutsches Wort …','de')}${checkRow('<button id="bShow">Weiß ich nicht</button>')}`;
   if(m==='flash'){c.dir=c.dir||(Math.random()<.6?'en':'de');h=head('Karteikarte – weißt du es?')+(c.dir==='en'?`<div class="big">${esc(it.en)}${sayBtn(it.en)}</div><div class="sent">${sentHTML(it,x)}</div>`:`<div class="big">${esc(it.de)}</div><div class="sub">Wie heißt das auf Englisch? Sag es laut, dann dreh um.</div>`)+`<div id="back"></div><button class="pri flipbtn" id="bFlip">Umdrehen</button>`}
@@ -481,6 +493,8 @@ function renderCard(){
   $('#card').innerHTML=h+'<div id="fb"></div>';
   if(m==='scramble')renderTiles();
   if(m==='listen'){speak(it.en)}
+  if(m==='intro'){speak(it.en);setTimeout(()=>{const b=$('#bIntro');b&&b.focus()},30)}
+  if(m==='sdict'){speak(fullSent(it,x))}
   const a=$('#ans');if(a)setTimeout(()=>a.focus(),30);
 }
 function clozePrompt(it,x){const g=gapWord(it,x),same=!!checkEN(g,enVariants(it.en));
@@ -498,6 +512,7 @@ function check(){
   if(Q.kind==='g')return checkGram();
   if(Q.kind==='s')return checkS();
   const c=Q.cur,it=c.it,m=c.mode,x=c.exi,a=$('#ans');if(Q.phase==='right'){commit();return}
+  if(m==='sdict')return checkSD();
   const val=a.value;if(!val.trim()){a.focus();return}
   if(Q.phase==='wrong'){const good=m==='ende'?checkDE(val,it.de).ok||deNorm(val)===c.target:!!checkEN(val,answers(it,m,x));if(good){a.classList.remove('no');a.classList.add('ok');setNext()}else{a.classList.add('no');a.select()}return}
   let ok,hit=null,caseHit=null;
@@ -539,7 +554,7 @@ function startG(ids){const size=ST.size||20;let list=[];
   for(let k=0;k<size;k++){let r=Math.random()*weights.reduce((a,b)=>a+b,0);for(let j=0;j<ids.length;j++){if((r-=weights[j])<0){list.push(ids[j]);break}}}
   if(ids.length>1)for(let k=1;k<list.length;k++)if(list[k]===list[k-1]){const j=list.findIndex((x,i)=>i>k&&x!==list[k]);if(j>0)[list[k],list[j]]=[list[j],list[k]]}
   Q={kind:'g',queue:list.map((topic,i)=>({topic,id:i})),i:0,total:list.length,right:0,wrong:new Map(),seen:new Set()};show('quiz');next(true)}
-function pickGMode(id,t){const last=(ST.gram[id]||{}).m;const ms=['type','type','mc','pick'].filter(m=>m!==last&&(m!=='mc'&&m!=='pick'||t.wrong.length>=1));const m=R(ms.length?ms:['type']);return m}
+function pickGMode(id,t){const sc=gScore(id),weak=sc==null||sc<.5,pT=weak?.7:.9;if(!t.wrong||!t.wrong.length||Math.random()<pT)return'type';const last=(ST.gram[id]||{}).m;return last==='mc'?'pick':last==='pick'?'mc':R(['mc','pick'])}
 function renderG(){
   const c=Q.cur,t=c.task,tp=G.T[c.topic],m=c.mode;
   const head=`<div class="kind"><span>${esc(tp.name)}</span><span>${tp.unit} · ${tp.gf}</span></div>`;
@@ -581,6 +596,14 @@ function importCode(code){const d=JSON.parse(decodeURIComponent(escape(atob(code
   for(const[k,v]of Object.entries(d.gram||{}))if(!ST.gram[k]||(v.r||[]).length>=(ST.gram[k].r||[]).length)ST.gram[k]=v;save()}
 
 
+
+function checkSD(){const c=Q.cur,it=c.it,a=$('#ans'),tgt=fullSent(it,c.exi),val=a.value;if(!val.trim()){a.focus();return}
+  if(Q.phase==='wrong'){if(checkG(val,[tgt])){a.classList.remove('no');a.classList.add('ok');setNext()}else{a.classList.add('no');a.select()}return}
+  const ok=!!checkG(val,[tgt]);c.ok=ok;a.classList.add(ok?'ok':'no');
+  if(ok){$('#fb').innerHTML=`<div class="fb ok"><h3>Richtig!</h3><p>${esc(tgt)}</p></div>`;a.readOnly=true;setNext();return}
+  const lowOk=!!checkG(val.toLowerCase().replace(/[’‘'`´]/g,''),[tgt.toLowerCase().replace(/'/g,'')]);
+  Q.phase='wrong';$('#fb').innerHTML=`<div class="fb no"><h3>${lowOk?'Fast – aber nicht ganz richtig':'Leider falsch'}</h3>${lowOk?CASEMSG:''}<p>Deine Antwort: <s>${esc(val)}</s></p><p style="margin:8px 0 0">Richtig:</p><div class="diff" style="font-size:21px">${diffHTML(val,tgt)}</div><p style="margin:10px 0 0"><b>Schreib den Satz jetzt einmal richtig ab.</b> <button class="ghost" id="bSkip">überspringen</button></p></div>`;
+  a.value='';a.classList.remove('no');a.placeholder='Richtig abschreiben …';a.focus();speak(tgt)}
 /* ---------- Sätze übersetzen ---------- */
 function startS(list){if(!list){const su=selUnits(),pool=SENT.filter(x=>su.has(x.u));const sc=x=>{const r=ST.sent[x.id];return r?(r.w*2-r.r+Math.random()*2):-5+Math.random()*3};
   list=pool.map(x=>[sc(x),x]).sort((a,b)=>b[0]-a[0]).slice(0,Math.min(ST.size||10,10)).map(x=>x[1]);shuffle(list)}
@@ -756,6 +779,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('button,[data-uni
     $('#hintBox').innerHTML=(c.mode==='cloze'?'':gapLine)+((Q.hint>1||c.mode==='cloze')?letters:'')+(c.mode==='listen'&&Q.hint>1?`<div class="hint">Deutsch: ${esc(it.de)}</div>`:'');
     if(c.mode==='cloze'||Q.hint>1)t.remove();$('#ans').focus();return}
   case'bFlip':{const c=Q.cur,it=c.it;$('#back').innerHTML=`<div class="fb" style="background:var(--blue2)">${c.dir==='en'?`<div class="big" style="margin:0;font-size:30px">${esc(it.de)}</div>`:`<div class="big" style="margin:0;font-size:30px">${esc(it.en)}${sayBtn(it.en)}</div><div class="x" style="font-size:18px">${sentHTML(it,c.exi)}</div>`}${it.n?`<div class="note">! ${esc(it.n)}</div>`:''}</div><div class="row"><button class="pri" id="bKnew" style="background:var(--green)">Wusste ich</button><button class="danger" id="bNot" style="flex:1;min-height:56px">Wusste ich nicht</button></div>`;t.remove();if(c.dir==='de')speak(it.en);$('#bKnew').focus();return}
+  case'bIntro':{const c=Q.cur;Q.introduced.add(c.it.k);Q.queue.splice(Math.min(Q.i+3,Q.queue.length),0,{it:c.it,intro2:true});return next()}
   case'bKnew':Q.cur.ok=true;return commit();case'bNot':Q.cur.ok=false;return commit();
   case'bUndo':{const c=Q.cur;if(Q.phase!=='ask'||!c.built.length)return;c.built.pop();Q.kind==='g'?renderWTiles():renderTiles();return}
   case'bGive':{const c=Q.cur;c.built=[];const used=new Set();for(const ch of c.target){const k=c.letters.findIndex((l,i)=>l.ch===ch&&!used.has(i));used.add(k);c.built.push(k)}renderTiles();c.ok=false;tileDone();Q.cur.ok=false;return}
