@@ -144,6 +144,10 @@ textarea{width:100%;min-height:90px;border-radius:12px;border:1px solid var(--li
       <label>Neue Wörter pro Tag (Tagesziel) <select id="daily"><option>5</option><option>7</option><option>10</option><option>15</option><option>20</option></select></label>
       <label>Aufgaben pro Runde <select id="size"><option>10</option><option>20</option><option>30</option><option>50</option><option value="0">alle</option></select></label>
       <label><input type="checkbox" id="auto"> Englisches Wort nach der Antwort vorlesen</label>
+      <label>Stimme <select id="voice" style="max-width:100%"></select></label>
+      <label>Sprechtempo <select id="rate"><option value="0.75">langsam</option><option value="0.85">mittel</option><option value="0.95">normal</option></select></label>
+      <div><button id="bVoiceTest">Stimme testen</button></div>
+      <p class="note2" id="voiceTip">Tipp für bessere Aussprache: Auf dem iPad unter Einstellungen → Bedienungshilfen → Gesprochene Inhalte → Stimmen → Englisch eine Stimme mit „Erweitert“ oder „Premium“ laden (z. B. Daniel, Serena oder Kate, britisches Englisch). Danach hier auswählen.</p>
       <strong style="margin-top:8px">Sicherung</strong>
       <p class="note2">Der Lernstand wird auf diesem Gerät gespeichert. Am besten die App über das Symbol auf dem Home-Bildschirm öffnen (Safari → Teilen → Zum Home-Bildschirm). Zur Sicherheit ab und zu den Sicherungscode kopieren und aufheben.</p>
       <div style="display:flex;gap:8px;flex-wrap:wrap"><button id="bExport">Sicherungscode anzeigen</button><button id="bCopy" hidden>Kopieren</button><button id="bImport">Code einfügen und laden</button></div>
@@ -334,8 +338,18 @@ const sk=it=>it.u+'|'+it.p;
 const st=it=>ST.cards[it.k];
 const SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
 const canSpeak=!!window.speechSynthesis;
-const spoken=t=>t.replace(/\(=[^)]*\)/g,'').replace(/\((to|or:[^)]*|kurz auch:[^)]*|bei Frauen oft:[^)]*)\)/g,'').replace(/\b(sth|sb)\./g,'').replace(/\.\.\.|[{}]/g,'');
-function speak(t,rate){try{const s=window.speechSynthesis;if(!s)return;s.cancel();const u=new SpeechSynthesisUtterance(spoken(t));u.lang='en-GB';u.rate=rate||.9;const v=s.getVoices().find(v=>/en[-_]GB/i.test(v.lang));if(v)u.voice=v;s.speak(u)}catch(e){}}
+const spoken=t=>t.replace(/\(=[^)]*\)/g,'').replace(/\((to|or:[^)]*|kurz auch:[^)]*|bei Frauen oft:[^)]*)\)/g,'').replace(/\bsth\./g,'something').replace(/\bsb\./g,'somebody').replace(/\s*\/\s*/g,' or ').replace(/\.\.\.|…|[{}]/g,'').replace(/\s+/g,' ').trim();
+const BADV=/\b(eddy|flo|grandma|grandpa|reed|rocko|sandy|shelley|albert|bad news|bahh|bells|boing|bubbles|cellos|good news|jester|organ|superstar|trinoids|whisper|wobble|zarvox|fred|junior|kathy|ralph)\b/i;
+const GOODV=/\b(daniel|kate|serena|arthur|martha|stephanie|oliver|jamie|samantha|ava|karen|moira|tessa|evan|zoe|allison|susan|tom|nathan|noelle)\b/i;
+function vScore(v){let s=/en[-_]GB/i.test(v.lang)?30:/en[-_]US/i.test(v.lang)?20:/^en/i.test(v.lang)?10:-999;const n=v.name+' '+v.voiceURI;
+  if(/premium/i.test(n))s+=50;else if(/enhanced|erweitert|neural|natural/i.test(n))s+=40;else if(/siri/i.test(n))s+=45;if(BADV.test(v.name))s-=60;if(GOODV.test(v.name))s+=15;if(/google/i.test(n))s+=12;return s}
+function enVoices(){try{return speechSynthesis.getVoices().filter(v=>/^en/i.test(v.lang)).sort((a,b)=>vScore(b)-vScore(a))}catch(e){return[]}}
+function pickVoice(){const vs=enVoices();return (ST&&ST.voice&&vs.find(v=>v.voiceURI===ST.voice))||vs[0]||null}
+function voiceLabel(v){const n=v.name.split(' (')[0].trim(),q=/premium/i.test(v.name+v.voiceURI)?' · Premium':/enhanced|erweitert/i.test(v.name+v.voiceURI)?' · Erweitert':'';return `${n} (${/GB/i.test(v.lang)?'britisch':/US/i.test(v.lang)?'amerikanisch':v.lang})${q}`}
+function renderVoices(){const sel=$('#voice');if(!sel)return;const vs=enVoices(),cur=pickVoice();
+  sel.innerHTML=vs.length?vs.map(v=>`<option value="${esc(v.voiceURI)}"${cur&&v.voiceURI===cur.voiceURI?' selected':''}>${esc(voiceLabel(v))}${BADV.test(v.name)?' – klingt roboterhaft':''}</option>`).join(''):'<option>keine englische Stimme gefunden</option>';
+  $('#rate').value=String(ST.rate||0.85)}
+function speak(t,rate){try{const s=window.speechSynthesis;if(!s)return;s.cancel();const u=new SpeechSynthesisUtterance(spoken(t));const v=pickVoice();u.lang=v?v.lang:'en-GB';if(v)u.voice=v;u.rate=rate||ST.rate||.85;u.pitch=1;s.speak(u)}catch(e){}}
 const sayBtn=t=>`<button class="say" data-say="${esc(t)}" aria-label="Vorlesen">${SPK}</button>`;
 const exOf=(it,i)=>it.ex[i]||it.ex[0];
 const sentHTML=(it,i)=>esc(exOf(it,i)).replace(/\{(.+?)\}/,'<b>$1</b>');
@@ -368,7 +382,7 @@ function renderHome(){
     <div class="parts">${u.parts.map(p=>`<label class="chip"><input type="checkbox" data-sec="${esc(u.name+'|'+p.name)}" ${SEL.has(u.name+'|'+p.name)?'checked':''}>${esc(p.name)} <span class="cnt">${p.n}</span></label>`).join('')}</div></div>`}).join('');
   document.querySelectorAll('[data-some]').forEach(c=>c.indeterminate=true);
   $('#mgrid').innerHTML=Object.entries(MODES).map(([m,[l]])=>`<label><input type="checkbox" data-m="${m}" ${ST.modes[m]?'checked':''}> ${l}</label>`).join('');
-  $('#size').value=String(ST.size);$('#daily').value=String(ST.daily);$('#auto').checked=!!ST.auto;
+  $('#size').value=String(ST.size);$('#daily').value=String(ST.daily);renderVoices();$('#auto').checked=!!ST.auto;
   renderGHome();
 }
 function setSel(){ST.sel=[...SEL];save();renderHome()}
@@ -766,6 +780,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('button,[data-uni
   case'bTUndo':{const c=TQ.items[TQ.i];c.built.pop();renderTT();return}
   case'bTHome':show('home');renderHome();return;
   case'bParents':return renderParents();
+  case'bVoiceTest':return speak('Hello, I am Abby. I live in Plymouth with my family.');
   case'bBadges':return renderBadges();case'bBBack':show('home');renderHome();return;case'bPBack':case'bSBack':show('home');return;
   case'bSheet':return renderSheet();
   case'bPrint':{try{if(window.self!==window.top)throw 0;window.print()}catch(err){$('#printMsg').textContent='Drucken geht in der GitHub-Version: Safari → Teilen → Drucken.'}return}
@@ -812,6 +827,8 @@ document.addEventListener('change',e=>{const t=e.target;
   else if(t.dataset.m){ST.modes[t.dataset.m]=t.checked;if(!Object.values(ST.modes).some(Boolean))ST.modes.deen=true;save();renderHome()}
   else if(t.id==='size'){ST.size=+t.value;save();renderHome()}
   else if(t.id==='daily'){ST.daily=+t.value;save();renderHome()}
+  else if(t.id==='voice'){ST.voice=t.value;save();speak('Hello! This is my voice. Can you understand me?')}
+  else if(t.id==='rate'){ST.rate=+t.value;save();speak('This is the new speed.')}
   else if(t.id==='auto'){ST.auto=t.checked;save()}});
 document.addEventListener('keydown',e=>{if(e.key!=='Enter'||!$('#quiz').classList.contains('on'))return;
   if(TQ){if(e.target.id==='ans'||!e.target.closest('button')){e.preventDefault();tNext()}return}
@@ -827,7 +844,7 @@ fetch('vocab.json').then(r=>r.json()).then(d=>{
   GSEL=new Set(Array.isArray(ST.gsel)?ST.gsel.filter(id=>G.T[id]):GIDS);
   $('#loading').remove();renderHome();if(ST.tab==='g')$('#tabG').click();
 }).catch(()=>{$('#loading').textContent='Die Vokabeln konnten nicht geladen werden. Bitte Seite neu laden.'});
-if(canSpeak)speechSynthesis.getVoices();
+if(canSpeak){speechSynthesis.getVoices();try{speechSynthesis.addEventListener('voiceschanged',renderVoices)}catch(e){}setTimeout(renderVoices,500)}
 if('serviceWorker' in navigator&&/github\.io$/.test(location.hostname)){try{navigator.serviceWorker.register('sw.js').catch(()=>{})}catch(e){}}
 }
 </script>
