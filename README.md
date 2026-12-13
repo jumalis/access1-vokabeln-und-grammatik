@@ -13,7 +13,8 @@ Vokabel- und Grammatiktrainer für *Access 1* (Englisch, 5. Klasse), ähnlich wi
 ## Tagesziel und Klassenarbeits-Plan
 
 - **Tagesziel:** standardmäßig 7 neue Wörter pro Tag (einstellbar) plus alle fälligen Wiederholungen.
-- **Klassenarbeits-Plan:** Datum eintragen, die Teile auswählen, fertig. Bis zum Termin werden alle neuen Wörter dieser Teile auf die verbleibenden Tage verteilt (ohne Tagesgrenze), und jedes gelernte Wort kommt spätestens am Tag vor der Arbeit noch einmal dran. Nach dem Termin gilt automatisch wieder das Tagesziel.
+- **Plan für Klassenarbeit oder Vokabeltest:** Art wählen (Klassenarbeit = Vokabeln + Grammatik, Vokabeltest = nur Vokabeln), Datum eintragen, Teile auswählen. Bei einer Klassenarbeit zeigt der Plan zusätzlich die Grammatikthemen der Units, ein tägliches Aufgabenziel und welche Themen sitzen (mindestens 8 der letzten 10 richtig). Der Probe-Test passt sich an (Vokabeltest: 20 Wörter).
+- **Ablauf:** Datum eintragen, die Teile auswählen, fertig. Bis zum Termin werden alle neuen Wörter dieser Teile auf die verbleibenden Tage verteilt (ohne Tagesgrenze), und jedes gelernte Wort kommt spätestens am Tag vor der Arbeit noch einmal dran. Nach dem Termin gilt automatisch wieder das Tagesziel.
 
 ## Sätze übersetzen
 

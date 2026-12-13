@@ -228,7 +228,7 @@ td.p{color:var(--mut);font-size:14px}
 @media print{body{background:#fff;padding:0}.wrap>*:not(#sheet){display:none!important}#sheet{display:block!important}.noprint{display:none!important}.sheet{padding:0}.pb{break-before:page}}
 </style>
 <section id="tres" class="view">
-  <div class="card"><div class="res"><h2 style="margin:0 0 6px">Probe-Klassenarbeit</h2><div class="grade" id="tGrade"></div><p class="sub" id="tScore"></p><p class="note2">Notenschlüssel: ab 92 % = 1, ab 81 % = 2, ab 67 % = 3, ab 50 % = 4, ab 30 % = 5. Die Schule kann anders bewerten.</p></div>
+  <div class="card"><div class="res"><h2 style="margin:0 0 6px" id="tHead">Probe-Klassenarbeit</h2><div class="grade" id="tGrade"></div><p class="sub" id="tScore"></p><p class="note2">Notenschlüssel: ab 92 % = 1, ab 81 % = 2, ab 67 % = 3, ab 50 % = 4, ab 30 % = 5. Die Schule kann anders bewerten.</p></div>
   <ul class="tr" id="tList"></ul>
   <div class="row"><button class="pri" id="bTHome">Zur Übersicht</button></div></div>
 </section>
@@ -308,6 +308,9 @@ const dAdd=(a,n)=>{const d=new Date(a+'T12:00');d.setDate(d.getDate()+n);return 
 const dNice=a=>new Date(a+'T12:00').toLocaleDateString('de-DE',{weekday:'short',day:'numeric',month:'numeric'});
 const examActive=()=>!!(ST.exam&&ST.exam.date&&today()<=ST.exam.date);
 const inExam=it=>examActive()&&ST.exam.secs.includes(it.u+'|'+it.p);
+const examKA=()=>examActive()&&ST.exam.type!=='vt';
+const examName=()=>ST.exam&&ST.exam.type==='vt'?'Vokabeltest':'Klassenarbeit';
+const examUnits=()=>[...new Set(ST.exam.secs.map(x=>x.split('|')[0]))];
 const sk=it=>it.u+'|'+it.p;
 const st=it=>ST.cards[it.k];
 const SPK='<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M11 5 6 9H3v6h3l5 4z"/><path d="M15.5 8.5a5 5 0 0 1 0 7M18.5 5.5a9 9 0 0 1 0 13"/></svg>';
@@ -337,7 +340,7 @@ function renderHome(){
   const P=learnPlan(),nNew=cnt[0],dueN=Math.min(P.due.length,P.size),newN=Math.min(P.neu.length,Math.max(0,P.size-dueN)),learnN=dueN+newN;
   $('#sum').innerHTML=`<span><strong>${items.length}</strong> Wörter ausgewählt</span><span><strong>${due}</strong> heute fällig</span><span><strong>${nNew}</strong> noch neu</span>`+(saveOK?'':'<span style="color:var(--red)">Speichern nicht möglich – Sicherungscode nutzen!</span>');
   $('#bLearnS').textContent=items.length||examActive()?(learnN?`${dueN} fällige + ${newN} neue Wörter`:'Tagesziel erreicht – super!'):'Erst unten Teile auswählen';
-  $('#bLearn').disabled=!learnN;$('#bTrain').disabled=!items.length;$('#bTest').disabled=!items.length;
+  $('#bLearn').disabled=!learnN;$('#bTrain').disabled=!items.length;$('#bTest').disabled=!items.length&&!examActive();{const vt=examActive()&&ST.exam.type==='vt';$('#bTest').firstChild.textContent=vt?'Probe-Vokabeltest':'Probe-Klassenarbeit';$('#bTest').querySelector('small').textContent=vt?'20 Wörter ohne Tipps – mit Note':'Wörter, Grammatik und Sätze – mit Note'}
   const su=selUnits(),ns=SENT.filter(x=>su.has(x.u)).length;$('#bSentS').textContent=ns?`${ns} Sätze aus den ausgewählten Units`:'Erst unten Teile auswählen';$('#bSent').disabled=!ns;
   renderPlan(P);
   const openU=[...document.querySelectorAll('#units .unit.open')].map(x=>x.dataset.u);
@@ -354,22 +357,36 @@ function selUnits(){const u=new Set(inSel().map(it=>it.u));if(examActive())ST.ex
 function renderPlan(P){const box=$('#planBox'),nt=dayGet('nw'),rv=dayGet('rv');
   if(examActive()){const ex=DATA.filter(inExam),got=ex.filter(it=>st(it)&&st(it).b>=2).length,seen=ex.filter(it=>st(it)&&st(it).b).length,left=ex.length-seen,days=Math.max(1,dDiff(today(),ST.exam.date));
     const units=[...new Set(ST.exam.secs.map(x=>x.split('|')[0]))].join(', ');const todayLeft=Math.max(0,Math.ceil((left+nt)/days)-nt);
-    box.innerHTML=`<h3>Klassenarbeit am ${dNice(ST.exam.date)} · ${esc(units)}</h3>
+    const et=examTopics();let gram='';
+    if(et.length){const gd=dayGet('g'),gg=gramGoal(),sits=et.filter(gSits).length;
+      gram=`<h3 style="font-size:18px;margin-top:6px">Grammatik</h3>
+      <div class="goal"><span>Heute <b>${Math.min(gd,gg)}</b> von ${gg} Aufgaben · <b>${sits}</b> von ${et.length} Themen sitzen</span><div class="pbar"><i style="width:${Math.min(100,Math.round(gd/gg*100))}%"></i></div>${gd>=gg?'<span class="done-badge">Geschafft!</span>':''}</div>
+      <div style="display:flex;flex-wrap:wrap;gap:6px">${et.map(id=>{const sc=gScore(id),ok=gSits(id);return `<span class="chip" style="padding:4px 10px;border-radius:99px;font-size:14px;background:${ok?'#e3f4ea':sc==null?'var(--blue2)':'#fdecec'};color:${ok?'var(--green)':sc==null?'var(--mut)':'var(--red)'}">${ok?'✓ ':''}${esc(G.T[id].name)}${sc==null?' · neu':ok?'':' · '+Math.round(sc*100)+' %'}</span>`}).join('')}</div>
+      <div><button class="pri" id="bGramExam">Grammatik für die Arbeit üben</button></div>
+      <div class="note2">Ein Thema sitzt, wenn mindestens 8 der letzten 10 Aufgaben richtig waren (mindestens 6 Aufgaben).</div>`}
+    box.innerHTML=`<h3>${examName()} am ${dNice(ST.exam.date)} · ${esc(units)}</h3>
+      <h3 style="font-size:18px;margin-top:6px">Vokabeln</h3>
       <div class="goal"><span><b>${seen}</b> von ${ex.length} Wörtern schon gelernt · <b>${got}</b> sitzen</span><div class="pbar"><i style="width:${ex.length?Math.round(seen/ex.length*100):0}%"></i></div></div>
-      <div>${today()===ST.exam.date?'Heute ist die Klassenarbeit – nur noch wiederholen. Viel Glück!':left?`Noch <b>${left}</b> neue Wörter, verteilt auf ${days} ${days===1?'Tag':'Tage'}: heute noch <b>${todayLeft}</b> neue${P.due.length?` und <b>${P.due.length}</b> Wiederholungen`:''}.`:`Alle Wörter sind einmal gelernt. ${P.due.length?`Heute noch <b>${P.due.length}</b> Wiederholungen.`:'<span class="done-badge">Für heute alles erledigt.</span>'} Tipp: Probe-Klassenarbeit schreiben!`}</div>
-      <div class="note2">Bis zur Arbeit kommt jedes gelernte Wort spätestens am Tag davor noch einmal dran. Danach gilt wieder das Tagesziel von ${ST.daily} neuen Wörtern.</div>
+      <div>${today()===ST.exam.date?`Heute ist der ${examName()} – nur noch wiederholen. Viel Glück!`:left?`Noch <b>${left}</b> neue Wörter, verteilt auf ${days} ${days===1?'Tag':'Tage'}: heute noch <b>${todayLeft}</b> neue${P.due.length?` und <b>${P.due.length}</b> Wiederholungen`:''}.`:`Alle Wörter sind einmal gelernt. ${P.due.length?`Heute noch <b>${P.due.length}</b> Wiederholungen.`:'<span class="done-badge">Für heute alles erledigt.</span>'} Tipp: ${ST.exam.type==='vt'?'Probe-Vokabeltest':'Probe-Klassenarbeit'} schreiben!`}</div>
+      <div class="note2">Jedes gelernte Wort kommt spätestens am Tag davor noch einmal dran. Danach gilt wieder das Tagesziel von ${ST.daily} neuen Wörtern.</div>${gram}
       <div style="display:flex;gap:8px;flex-wrap:wrap"><button id="bExamEdit">Plan ändern</button><button class="ghost" id="bExamDel">Plan löschen</button></div>`;return}
   const goal=ST.daily,done=nt>=goal&&!P.due.length;
   box.innerHTML=`<h3>Tagesziel</h3><div class="goal"><span><b>${Math.min(nt,goal)}</b> von ${goal} neuen Wörtern · ${rv} Wiederholungen</span><div class="pbar"><i style="width:${Math.min(100,Math.round(nt/goal*100))}%"></i></div>${done?'<span class="done-badge">Geschafft!</span>':''}</div>
-    <div id="examForm"><button id="bExamEdit">Klassenarbeit eintragen</button></div>`}
+    <div id="examForm"><button id="bExamEdit">Klassenarbeit oder Vokabeltest eintragen</button></div>`}
 function examFormHTML(){const d=ST.exam&&ST.exam.date||dAdd(today(),2);
-  return `<div style="display:grid;gap:8px"><label>Datum der Klassenarbeit <input type="date" id="examDate" value="${d}" min="${today()}"></label>
-  <div class="note2">Es werden die unten ausgewählten Vokabel-Teile verwendet (gerade: ${esc([...new Set(inSel().map(it=>it.u))].join(', ')||'nichts ausgewählt')}).</div>
+  const ty=ST.exam&&ST.exam.type||'ka';
+  return `<div style="display:grid;gap:8px"><label>Was wird geschrieben? <select id="examType"><option value="ka"${ty==='ka'?' selected':''}>Klassenarbeit (Vokabeln und Grammatik)</option><option value="vt"${ty==='vt'?' selected':''}>Vokabeltest (nur Vokabeln)</option></select></label>
+  <label>Datum <input type="date" id="examDate" value="${d}" min="${today()}"></label>
+  <div class="note2">Es werden die unten ausgewählten Vokabel-Teile verwendet, bei einer Klassenarbeit zusätzlich die Grammatik dieser Units (gerade: ${esc([...new Set(inSel().map(it=>it.u))].join(', ')||'nichts ausgewählt')}).</div>
   <div style="display:flex;gap:8px;flex-wrap:wrap"><button class="pri" id="bExamSet">Plan starten</button><button class="ghost" id="bExamCancel">Abbrechen</button></div></div>`}
 
 /* ---------- home: Grammatik ---------- */
 const GIDS=Object.keys(G.T);
 const gScore=id=>{const h=(ST.gram[id]||{}).r||[];return h.length?h.reduce((a,b)=>a+b,0)/h.length:null};
+const gSits=id=>{const h=(ST.gram[id]||{}).r||[];return h.length>=6&&gScore(id)>=.8};
+const examTopics=()=>examKA()?GIDS.filter(id=>examUnits().includes(G.T[id].unit)):[];
+function gramGoal(){const open=examTopics().filter(id=>!gSits(id)).length,days=Math.max(1,dDiff(today(),ST.exam.date));
+  return open?Math.min(60,Math.max(10,Math.ceil(open*8/days))):10}
 function renderGHome(){
   const units=[...new Set(GIDS.map(id=>G.T[id].unit))];
   $('#gunits').innerHTML=units.map(u=>`<div class="unit"><div class="uh" style="margin-bottom:4px"><label><input type="checkbox" data-gunit="${esc(u)}" ${GIDS.filter(id=>G.T[id].unit===u).every(id=>GSEL.has(id))?'checked':''}>${esc(u)}</label></div>
@@ -566,14 +583,14 @@ function sCommit(){const c=Q.cur,x=c.sx,r=ST.sent[x.id]=ST.sent[x.id]||{r:0,w:0}
 /* ---------- Probe-Klassenarbeit ---------- */
 let TQ=null;
 const NOTE=p=>p>=92?1:p>=81?2:p>=67?3:p>=50?4:p>=30?5:6;
-function startTest(){const words=shuffle(examActive()?DATA.filter(inExam):inSel()).slice(0,12),su=selUnits();
+function startTest(){const vt=examActive()&&ST.exam.type==='vt',words=shuffle(examActive()?DATA.filter(inExam):inSel()).slice(0,vt?20:12),su=selUnits();
   let topics=GIDS.filter(id=>su.has(G.T[id].unit));if(!topics.length)topics=[...GSEL];if(!topics.length)topics=GIDS;
   const items=words.map(it=>{const ms=['deen','deen','cloze','cloze'].concat(isPast(it)?[]:['ende']);return{k:'v',it,mode:R(ms),exi:Math.random()*it.ex.length|0}});
-  const tp=shuffle(topics.slice());for(let i=0;i<8;i++){const id=tp[i%tp.length],t=G.T[id].gen();t.wrong=(t.wrong||[]).filter(w=>!t.ans.some(x=>gnorm(x)===gnorm(w)));items.push({k:'g',id,t,mode:t.mode||'type'})}
-  shuffle(SENT.filter(x=>su.has(x.u))).slice(0,5).forEach(x=>items.push({k:'s',sx:x}));
-  if(!items.length)return;TQ={items,i:0};show('quiz');renderT()}
+  const tp=shuffle(topics.slice());if(!vt)for(let i=0;i<8;i++){const id=tp[i%tp.length],t=G.T[id].gen();t.wrong=(t.wrong||[]).filter(w=>!t.ans.some(x=>gnorm(x)===gnorm(w)));items.push({k:'g',id,t,mode:t.mode||'type'})}
+  if(!vt)shuffle(SENT.filter(x=>su.has(x.u))).slice(0,5).forEach(x=>items.push({k:'s',sx:x}));
+  if(!items.length)return;TQ={items,i:0,vt};show('quiz');renderT()}
 function renderT(){const c=TQ.items[TQ.i];$('#barI').style.width=(TQ.i/TQ.items.length*100)+'%';$('#qn').textContent=`${TQ.i+1} / ${TQ.items.length}`;
-  const sec=c.k==='v'?'Teil A: Vokabeln':c.k==='g'?'Teil B: Grammatik':'Teil C: Sätze übersetzen';let h=`<div class="kind"><span>${sec} · Probe-Klassenarbeit</span><span>ohne Tipps</span></div>`;
+  const sec=c.k==='v'?'Teil A: Vokabeln':c.k==='g'?'Teil B: Grammatik':'Teil C: Sätze übersetzen';let h=`<div class="kind"><span>${sec} · ${TQ.vt?'Probe-Vokabeltest':'Probe-Klassenarbeit'}</span><span>ohne Tipps</span></div>`;
   if(c.k==='v'){const it=c.it;if(c.mode==='deen')h+=`<div class="sub" style="margin-top:12px">Schreib auf Englisch:</div><div class="big">${esc(it.de)}</div>`;
     if(c.mode==='cloze')h+=clozePrompt(it,c.exi);if(c.mode==='ende')h+=`<div class="sub" style="margin-top:12px">Schreib auf Deutsch:</div><div class="big">${esc(it.en)}</div>`;h+=inp(c.mode==='ende'?'Deutsch …':'Englisch …',c.mode==='ende'?'de':'en')}
   if(c.k==='g'){const t=c.t;if(c.mode==='tiles'){c.order=c.order||shuffle(t.words.map((w,i)=>i));c.built=c.built||[];h+=`<div class="sent" style="font-size:20px">${esc(t.task)}</div>${t.pre?`<div class="src">${esc(t.pre)} …</div>`:''}<div class="built" id="built"></div><div class="tiles" id="tiles"></div><div class="row"><button id="bTUndo">Zurück</button></div>`}
@@ -592,7 +609,7 @@ function tNext(){const c=TQ.items[TQ.i],a=$('#ans');let val=a?a.value:'';
   TQ.i++;if(TQ.i<TQ.items.length)renderT();else finishT()}
 function finishT(){const it=TQ.items,n=it.length,r=it.filter(c=>c.ok).length,p=Math.round(r/n*100),note=NOTE(p);
   for(const c of it){if(c.k==='v')record(c.it,c.ok,c.mode);if(c.k==='g'){const g=ST.gram[c.id]=ST.gram[c.id]||{r:[]};g.r=[...g.r,c.ok?1:0].slice(-10);g.n=(g.n||0)+1;if(!c.ok)g.w=(g.w||0)+1}if(c.k==='s'){const x=ST.sent[c.sx.id]=ST.sent[c.sx.id]||{r:0,w:0};c.ok?x.r++:x.w++}}
-  ST.tests.push({d:today(),p,note,n,r});dayRec('t');save();
+  $('#tHead').textContent=TQ.vt?'Probe-Vokabeltest':'Probe-Klassenarbeit';ST.tests.push({d:today(),p,note,n,r,vt:TQ.vt||undefined});dayRec('t');save();
   $('#tGrade').textContent='Note '+note;$('#tScore').textContent=`${r} von ${n} Aufgaben richtig (${p} %)`;
   $('#tList').innerHTML=it.map((c,i)=>`<li class="${c.ok?'':'no'}"><div class="q">${i+1}. ${esc(c.q)}</div>${c.ok?`<div><b>${esc(c.your)}</b> ✓</div>`:`<div class="y">Deine Antwort: <s>${esc(c.your||'–')}</s></div><div>Richtig: <b>${esc(c.sol)}</b></div>`}</li>`).join('');
   show('tres');TQ=null}
@@ -607,7 +624,7 @@ function renderParents(){const days=[];for(let i=13;i>=0;i--){const d=dAdd(today
   $('#pBody').innerHTML=`<h1 style="font-size:30px;color:var(--blue)">Fortschritt</h1>
   ${examActive()?`<p>Klassenarbeits-Plan aktiv: <b>${dNice(ST.exam.date)}</b>.</p>`:''}
   <h2>Die letzten 14 Tage</h2>${any?`<div class="scroll"><table><thead><tr><th>Tag</th><th class="n">neue Wörter</th><th class="n">Wiederholt</th><th class="n">Grammatik</th><th class="n">Sätze</th></tr></thead><tbody>${days.map(([d,x])=>`<tr><td>${dNice(d)}</td><td class="n">${x.nw||0}</td><td class="n">${x.rv||0}</td><td class="n">${x.g||0}</td><td class="n">${x.s||0}</td></tr>`).join('')}</tbody></table></div>`:'<p class="sub">Noch keine Übungstage gespeichert.</p>'}
-  <h2>Probe-Klassenarbeiten</h2>${ST.tests.length?`<table><thead><tr><th>Tag</th><th class="n">richtig</th><th class="n">Note</th></tr></thead><tbody>${ST.tests.slice(-10).reverse().map(t=>`<tr><td>${dNice(t.d)}</td><td class="n">${t.r}/${t.n} (${t.p} %)</td><td class="n"><b>${t.note}</b></td></tr>`).join('')}</tbody></table>`:'<p class="sub">Noch keine geschrieben.</p>'}
+  <h2>Probe-Klassenarbeiten</h2>${ST.tests.length?`<table><thead><tr><th>Tag</th><th class="n">richtig</th><th class="n">Note</th></tr></thead><tbody>${ST.tests.slice(-10).reverse().map(t=>`<tr><td>${dNice(t.d)}${t.vt?' · Vokabeltest':''}</td><td class="n">${t.r}/${t.n} (${t.p} %)</td><td class="n"><b>${t.note}</b></td></tr>`).join('')}</tbody></table>`:'<p class="sub">Noch keine geschrieben.</p>'}
   <h2>Vokabeln pro Unit</h2><table><thead><tr><th>Unit</th><th class="n">gelernt</th><th class="n">sitzen (ab Fach 3)</th><th></th></tr></thead><tbody>${units.map(x=>`<tr><td>${esc(x.u)}</td><td class="n">${x.seen}/${x.n}</td><td class="n">${x.sure}</td><td style="width:30%"><div class="pbar"><i style="width:${Math.round(x.seen/x.n*100)}%"></i></div></td></tr>`).join('')}</tbody></table>
   <h2>Häufigste Fehlerwörter</h2>${pw.length?`<table><thead><tr><th>Englisch</th><th>Deutsch</th><th class="n">falsch</th><th class="n">richtig</th></tr></thead><tbody>${pw.map(it=>`<tr><td><b>${esc(it.en)}</b></td><td>${esc(it.de)}</td><td class="n">${st(it).w}</td><td class="n">${st(it).r}</td></tr>`).join('')}</tbody></table>`:'<p class="sub">Noch keine Fehler gespeichert.</p>'}
   <h2>Grammatik</h2>${gs.length?`<table><thead><tr><th>Thema</th><th class="n">letzte 10</th><th class="n">geübt</th></tr></thead><tbody>${gs.map(id=>`<tr><td>${esc(G.T[id].name)} <span class="note2">${G.T[id].unit} · ${G.T[id].gf}</span></td><td class="n">${Math.round(gScore(id)*100)} %</td><td class="n">${ST.gram[id].n||ST.gram[id].r.length}×</td></tr>`).join('')}</tbody></table>`:'<p class="sub">Noch keine Grammatik geübt.</p>'}
@@ -644,10 +661,11 @@ document.addEventListener('click',e=>{const t=e.target.closest('button,[data-uni
   case'bPrint':{try{if(window.self!==window.top)throw 0;window.print()}catch(err){$('#printMsg').textContent='Drucken geht in der GitHub-Version: Safari → Teilen → Drucken.'}return}
   case'bExamEdit':{const f=$('#examForm')||$('#planBox');f.innerHTML=examFormHTML();return}
   case'bExamCancel':renderHome();return;
-  case'bExamSet':{const d=$('#examDate').value;if(!d||d<today())return;const secs=[...SEL];if(!secs.length){alertMsg('Bitte erst unten die Teile für die Klassenarbeit auswählen.');return}ST.exam={date:d,secs};
+  case'bExamSet':{const d=$('#examDate').value;if(!d||d<today())return;const secs=[...SEL];if(!secs.length){alertMsg('Bitte erst unten die Vokabel-Teile auswählen.');return}ST.exam={date:d,secs,type:$('#examType').value};
     for(const it of DATA.filter(inExam)){const s=st(it);if(s&&s.b){const cap=dAdd(d,-1)>today()?dAdd(d,-1):d;if(s.d>cap)s.d=cap}}save();renderHome();return}
   case'bExamDel':delete ST.exam;save();renderHome();return;
   case'bGram':return startG([...GSEL]);
+  case'bGramExam':{const et=examTopics(),open=et.filter(id=>!gSits(id));return startG(open.length?open:et)}
   case'bGramWeak':{const ids=GIDS.filter(id=>GSEL.has(id)||!GSEL.size).sort((a,b)=>(gScore(a)??.5)-(gScore(b)??.5)).slice(0,4);return startG(ids)}
   case'bAll':UNITS.forEach(u=>u.parts.forEach(p=>SEL.add(u.name+'|'+p.name)));return setSel();
   case'bNone':SEL.clear();return setSel();
