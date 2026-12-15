@@ -20,6 +20,7 @@ Vokabel- und Grammatiktrainer für *Access 1* (Englisch, 5. Klasse), ähnlich wi
 
 - **Neue Wörter:** erst eine Vorstellungskarte (Englisch, Deutsch, Beispielsatz, vorgelesen), wenige Aufgaben später in derselben Runde schreiben.
 - **Danach:** rund 90 % Schreibaufgaben (Deutsch → Englisch, Lückensatz, Diktat, Englisch → Deutsch, Satz-Diktat), Auswahl nur noch selten.
+- **Kein Satz-Auswendiglernen:** Die 5 Beispielsätze eines Wortes kommen gleichmäßig reihum dran. Ab der 10. Abfrage kommen zusätzlich bis zu 12 Sätze aus anderen Wörtern und den Übersetzungssätzen dazu, in denen das Wort vorkommt (nicht bei Wörtern mit mehreren Bedeutungen).
 - **Satz-Diktat:** der ganze Beispielsatz wird vorgelesen und komplett geschrieben (Sätze mit 3–12 Wörtern), streng geprüft.
 - **Grammatik:** 70 % Schreiben bei neuen oder schwachen Themen, sonst 90 %.
 

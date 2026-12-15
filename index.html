@@ -351,7 +351,21 @@ function renderVoices(){const sel=$('#voice');if(!sel)return;const vs=enVoices()
   $('#rate').value=String(ST.rate||0.85)}
 function speak(t,rate){try{const s=window.speechSynthesis;if(!s)return;s.cancel();const u=new SpeechSynthesisUtterance(spoken(t));const v=pickVoice();u.lang=v?v.lang:'en-GB';if(v)u.voice=v;u.rate=rate||ST.rate||.85;u.pitch=1;s.speak(u)}catch(e){}}
 const sayBtn=t=>`<button class="say" data-say="${esc(t)}" aria-label="Vorlesen">${SPK}</button>`;
-const exOf=(it,i)=>it.ex[i]||it.ex[0];
+const exOf=(it,i)=>i<it.ex.length?it.ex[i]:((it.xx||[])[i-it.ex.length]||it.ex[0]);
+const EXTRA_AFTER=10;
+function buildExtra(){if(!DATA.length)return;const all=[];const fill=e=>e.replace(/\{(.+?)\}/,'$1');
+  DATA.forEach((it,i)=>it.ex.forEach(e=>all.push([i,fill(e)])));SENT.forEach(x=>x.en.slice(0,1).forEach(e=>all.push([-1,e])));
+  const idx={};all.forEach(([,t],j)=>{for(const w of new Set(t.toLowerCase().match(/[a-z']+/g)||[]))(idx[w]=idx[w]||[]).push(j)});
+  const fOf=it=>[...new Set(it.ex.map(e=>(e.match(/\{(.+?)\}/)||[])[1]).filter(f=>f&&f.length>=3))];
+  const owners={};DATA.forEach(it=>{const k=headClean(it.en).toLowerCase();(owners[k]=owners[k]||new Set()).add(it.de)});
+  DATA.forEach((it,i)=>{const forms=fOf(it).filter(f=>![...(owners[f.toLowerCase()]||[])].some(d=>d!==it.de)),own=new Set(it.ex.map(fill)),out=[],seen=new Set();
+    for(const f of forms){const first=(f.toLowerCase().match(/[a-z']+/)||[])[0];if(!first)continue;
+      const re=new RegExp("(^|[^\\w'-])("+f.replace(/[.*+?^${}()|[\]\\]/g,'\\$&')+")(?![\\w'-])",'i');
+      for(const j of idx[first]||[]){const [o,t]=all[j];if(o===i||own.has(t)||seen.has(t))continue;const m=t.match(re);if(!m)continue;
+        const hit=m[2];if(hit!==f&&!(m.index===0&&hit===f[0].toUpperCase()+f.slice(1)))continue;
+        seen.add(t);out.push(t.slice(0,m.index+m[1].length)+'{'+hit+'}'+t.slice(m.index+m[0].length));if(out.length>=12)break}
+      if(out.length>=12)break}
+    it.xx=out})}
 const sentHTML=(it,i)=>esc(exOf(it,i)).replace(/\{(.+?)\}/,'<b>$1</b>');
 const gapHTML=(it,i)=>{const g=gapWord(it,i);return esc(exOf(it,i)).replace(/\{(.+?)\}/,`<span class="gap" style="min-width:${Math.max(3,g.length)}ch">&nbsp;</span>`)};
 const gapWord=(it,i)=>(exOf(it,i).match(/\{(.+?)\}/)||[])[1]||'';
@@ -464,7 +478,11 @@ function pickMode(it){const s=st(it),low=!s||s.b<=1;
   const recent=(s&&s.h)||[];const fresh=on.filter(m=>!recent.includes(m));if(fresh.length)on=fresh;
   let r=Math.random()*on.reduce((a,m)=>a+w[m],0);for(const m of on){if((r-=w[m])<0)return m}return on[0]}
 function pickWrite(it){const on=WRITE.filter(m=>m!=='sdict'&&applicable(it,m)&&m!=='ende');const ms=on.length?on:['deen'];return R(ms)}
-function pickEx(it){const s=st(it),n=it.ex.length;if(n<2)return 0;let i;do{i=Math.random()*n|0}while(s&&i===s.lx&&n>1);if(s)s.lx=i;return i}
+function pickEx(it){const s=st(it),n=it.ex.length,xn=(it.xx||[]).length,asked=s?(s.r||0)+(s.w||0):0;
+  let c=[...Array(n).keys()];if(asked>=EXTRA_AFTER&&xn)c=c.concat([...Array(xn).keys()].map(k=>n+k));
+  if(c.length<2){if(s)s.lx=0;return 0}if(s&&c.length>1)c=c.filter(i=>i!==s.lx);
+  const u=s&&s.u||{},min=Math.min(...c.map(i=>u[i]||0)),pool=c.filter(i=>(u[i]||0)===min),i=pool[Math.random()*pool.length|0];
+  if(s){s.lx=i;s.u=s.u||{};s.u[i]=(s.u[i]||0)+1}return i}
 function cat(it){return isPast(it)?'past':/^\(to\)/.test(it.en)?'verb':it.en.split(' ').length>2?'phrase':'word'}
 function distract(it,n){const c=cat(it);let pool=DATA.filter(o=>o!==it&&o.u===it.u&&cat(o)===c&&o.de!==it.de&&headClean(o.en)!==headClean(it.en));
   if(pool.length<n)pool=DATA.filter(o=>o!==it&&cat(o)===c&&o.de!==it.de&&headClean(o.en)!==headClean(it.en));return shuffle(pool).slice(0,n)}
@@ -836,9 +854,9 @@ document.addEventListener('keydown',e=>{if(e.key!=='Enter'||!$('#quiz').classLis
 $('#q').addEventListener('input',renderList);
 window.addEventListener('pageshow',()=>{loadST()});
 
-fetch('uebersetzen.json').then(r=>r.json()).then(d=>{SENT=d;if(DATA.length)renderHome()}).catch(()=>{});
+fetch('uebersetzen.json').then(r=>r.json()).then(d=>{SENT=d;if(DATA.length){buildExtra();renderHome()}}).catch(()=>{});
 fetch('vocab.json').then(r=>r.json()).then(d=>{
-  DATA=d.map(it=>({...it,ex:Array.isArray(it.ex)?it.ex:[it.ex],k:it.en+'|'+it.de}));
+  DATA=d.map(it=>({...it,ex:Array.isArray(it.ex)?it.ex:[it.ex],k:it.en+'|'+it.de}));setTimeout(buildExtra,0);
   for(const it of DATA){(BYDE[it.de]=BYDE[it.de]||[]).push(it);let u=UNITS.find(x=>x.name===it.u);if(!u)UNITS.push(u={name:it.u,parts:[],n:0});u.n++;let p=u.parts.find(x=>x.name===it.p);if(!p)u.parts.push(p={name:it.p,n:0});p.n++}
   const valid=new Set(DATA.map(sk));SEL=new Set(Array.isArray(ST.sel)?ST.sel.filter(s=>valid.has(s)):[...valid]);
   GSEL=new Set(Array.isArray(ST.gsel)?ST.gsel.filter(id=>G.T[id]):GIDS);
