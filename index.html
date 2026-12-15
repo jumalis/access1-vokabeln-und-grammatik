@@ -90,6 +90,8 @@ textarea{width:100%;min-height:90px;border-radius:12px;border:1px solid var(--li
 .plan h3{font-size:20px}.plan .goal{display:flex;align-items:center;gap:12px;flex-wrap:wrap}
 .pbar{flex:1;min-width:140px;height:14px;background:var(--blue2);border-radius:99px;overflow:hidden}.pbar i{display:block;height:100%;background:var(--green)}
 .done-badge{color:var(--green);font-weight:700}
+.luck{background:linear-gradient(135deg,#fff4c2,#ffe08a);color:#3a2a00;border-radius:18px;padding:16px 18px;margin:0 0 12px;text-align:center;box-shadow:0 4px 14px rgba(0,0,0,.08)}
+.luck h2{font:600 26px Fredoka,sans-serif;margin:0 0 4px;color:#3a2a00}.luck p{margin:0;font-size:17px}
 .stats{display:flex;gap:10px;flex-wrap:wrap;margin:0 0 12px}
 .stats>*{display:flex;align-items:center;gap:8px;background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:8px 14px;font-size:17px;min-height:48px;color:var(--ink)}
 .stats b{font:600 22px Fredoka,sans-serif}.stats small{color:var(--mut);font-size:13px}
@@ -106,6 +108,7 @@ textarea{width:100%;min-height:90px;border-radius:12px;border:1px solid var(--li
 </style>
 <section id="home" class="view on">
   <div class="top"><h1>Access 1 · Vokabeln und Grammatik</h1><small>Vokabeln Here we go bis Unit 5 · Grammatik nach dem Grammar File</small></div>
+  <div id="luck"></div>
   <div class="stats" id="stats"></div>
   <div class="box plan" id="planBox" style="margin:0 0 14px"></div>
   <div class="tabs" role="tablist"><button role="tab" id="tabV" aria-selected="true">Vokabeln</button><button role="tab" id="tabG" aria-selected="false">Grammatik</button></div>
@@ -756,7 +759,14 @@ function BADGES(){const sk=streak().best,gs=GIDS.filter(gSits).length,best=ST.te
   ['t2','🎯','Gut vorbereitet','Probe-Test mit Note 2 oder besser',best<=2?1:0,1],['t1','🥇','Volltreffer','Probe-Test mit Note 1',best<=1?1:0,1]];
   return L.map(([id,ic,name,desc,v,goal])=>({id,ic,name,desc,v:Math.min(v,goal),goal,got:!!ST.badges[id]||v>=goal}))}
 function checkBadges(){const nw=[];for(const b of BADGES())if(b.got&&!ST.badges[b.id]){ST.badges[b.id]=today();nw.push(b)}if(nw.length)save();return nw}
-function renderStats(){updateStreak();const sk=streak(),bs=BADGES(),got=bs.filter(b=>b.got).length;
+function renderLuck(){const box=$('#luck');if(!box)return;const t=today();
+  let ex=ST.exam&&ST.exam.date&&t<=ST.exam.date?ST.exam:(t<='2026-12-16'?{date:'2026-12-16',type:'ka'}:null);
+  const dd=ex?dDiff(t,ex.date):99,nm=ex&&ex.type==='vt'?'der Vokabeltest':'die Klassenarbeit';
+  if(dd>1){box.innerHTML='';return}
+  const learned=ex.secs?DATA.filter(inExam).filter(it=>st(it)&&st(it).b).length:seenN();
+  box.innerHTML=`<div class="luck"><h2>🍀 Viel Glück${dd===0?' heute':' morgen'}, Kinan! 🍀</h2><p>${dd===0?`Heute ist ${nm}.`:`Morgen ist ${nm}.`} ${learned?`Du hast schon <b>${learned}</b> Wörter gelernt und fleißig geübt`:'Du hast fleißig geübt'} – du schaffst das! 💪</p>${dd===1?'<p style="margin-top:6px;font-size:15px">Tipp: Heute Abend nur noch kurz wiederholen und dann gut schlafen. 😴</p>':''}</div>`;
+  const d=ST.days[t]=ST.days[t]||{};if(!d.luck){d.luck=1;save();setTimeout(()=>{confetti();chime()},400)}}
+function renderStats(){renderLuck();updateStreak();const sk=streak(),bs=BADGES(),got=bs.filter(b=>b.got).length;
   $('#stats').innerHTML=`<div>🔥 <b>${sk.n}</b> <span>${sk.n===1?'Tag':'Tage'} Serie<br><small>${sk.todayDone?'heute schon geübt':sk.n?'heute noch üben!':'heute anfangen!'}</small></span></div>
   <div title="Streak-Freeze">❄️ <b>${sk.frz}</b> <span>Freeze<br><small>${sk.frz?'rettet einen verpassten Tag':'gewinnen: 7 Tage Serie oder Probe-Test Note 1–2'}</small></span></div>
   <button id="bBadges">🏅 <b>${got}</b> <span>von ${bs.length} Abzeichen</span></button>`}
