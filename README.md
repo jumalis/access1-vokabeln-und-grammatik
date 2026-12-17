@@ -27,6 +27,7 @@ Vokabel- und Grammatiktrainer für *Access 1* (Englisch, 5. Klasse), ähnlich wi
 ## Motivation
 
 - **Lernserie mit Streak-Freeze (wie bei Duolingo):** zählt die Tage hintereinander mit Übung. Ein verpasster Tag lässt die Serie reißen – außer ein Streak-Freeze ist vorhanden, dann wird er automatisch verbraucht. Freezes gewinnt man durch je 7 Tage Serie oder einen Probe-Test mit Note 1–2 (höchstens 2 auf Vorrat, 1 zum Start).
+- **Wochenende:** Samstag und Sonntag pausiert die Serie (sie wächst nicht und reißt nicht), es gibt kein Tagesziel und keine Tagesaufgaben. Stattdessen zeigt die App ab Freitag eine Wochenend-Mission ohne iPad (z. B. „Nenne 10 Dinge in eurer Küche auf Englisch“), die am Montag abgehakt werden kann (+30 XP). In den Sommerferien pausiert die Serie ebenso.
 - **Bereit für die Arbeit:** Prozentwert im Plan aus Vokabeln (Fach 1 = 30 %, Fach 2 = 70 %, ab Fach 3 = 100 %) und bei Klassenarbeiten Grammatik (65 % Vokabeln, 35 % Grammatik), mit Vergleich zum letzten Übungstag.
 - **Abzeichen:** 31 Abzeichen für gelernte Wörter, komplette Units, Fach 5, Comeback-Wörter, fehlerfreie Runden, fleißige Tage, Grammatik, Serien, Satz-Diktate, Übersetzungen und Probe-Tests.
 - **Feiern:** Konfetti und kurzer Ton, wenn ein Tagesziel geschafft oder ein Abzeichen neu ist.
