@@ -31,6 +31,24 @@ Vokabel- und Grammatiktrainer für *Access 1* (Englisch, 5. Klasse), ähnlich wi
 - **Abzeichen:** 31 Abzeichen für gelernte Wörter, komplette Units, Fach 5, Comeback-Wörter, fehlerfreie Runden, fleißige Tage, Grammatik, Serien, Satz-Diktate, Übersetzungen und Probe-Tests.
 - **Feiern:** Konfetti und kurzer Ton, wenn ein Tagesziel geschafft oder ein Abzeichen neu ist.
 
+## Spiel und Events
+
+Belohnungen schalten sich datumsgesteuert als Events frei (Teaser „🔒 Neu ab …“ auf der Startseite, Konfetti am Starttag):
+
+| Ab | Event |
+|---|---|
+| 17.12.2026 | XP und Level (Titel Starter → Royal Master), Combo ab 5 richtigen Antworten, 3 Tagesaufgaben pro Tag |
+| 1.1.2027 | Schatztruhe mit Sammelkarten (UK-Set + jeden Monat ein eigenes Set), Album |
+| 1.2.2027 | wöchentliche Boss-Runde gegen die 10 schwersten Wörter (ab 80 % besiegt: 100 XP + 3 Truhen) |
+| 1.3.2027 | Farbwelten, freigeschaltet über das Level |
+| 22.3.–18.4.2027 | Oster-Eiersuche: goldene Eier, 10 Eier = Oster-Truhe |
+| 1.5.2027 | Reise durch UK: Plymouth → London → Oxford → York → Edinburgh nach sicheren Wörtern |
+| 8.6.–7.7.2027 | Sommer-Endspurt: 30-Tage-Challenge |
+| ab 7.7.2027 | druckbare Urkunde zum Schuljahresende |
+| 8.7.–18.8.2027 | Ferienmodus: Tagesziel 3 neue Wörter, die Serie reißt nicht |
+
+Die Sammelkarten stehen in `cards.js`. Zusätzliche Beispielsätze für Wörter ohne Kontextsätze aus dem übrigen Wortschatz stehen in `saetze2.txt` (kommen ab der 10. Abfrage).
+
 ## Sätze übersetzen
 
 184 Sätze (Here we go bis Unit 5) zum Übersetzen Deutsch → Englisch, passend zu Vokabeln und Grammatik der Units, oft mit mehreren richtigen Lösungen (`uebersetzen.txt`).

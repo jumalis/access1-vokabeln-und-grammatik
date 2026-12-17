@@ -29,8 +29,29 @@ def add_sentences(items, problems, path='saetze.txt'):
             problems.append((0, 'Reihenfolge', en + ' ≠ ' + it['en'])); break
         it['ex'] += [x.strip() for x in rest.split(' | ') if x.strip()]
 
+def add_sentences2(items, problems, path='saetze2.txt'):
+    # Zusätzliche Sätze für Wörter, zu denen der übrige Wortschatz keine Kontextsätze liefert.
+    # Sie kommen in das Feld x2 und werden in der App erst ab der 10. Abfrage eines Wortes gezeigt.
+    idx = {(it['en'], it['de']): it for it in items}
+    n = 0
+    for l in open(path, encoding='utf-8').read().splitlines():
+        if not l.strip() or l.startswith('#'):
+            continue
+        key, rest = l.split(' || ', 1)
+        en, de = [x.strip() for x in key.split(' | ', 1)]
+        it = idx.get((en, de))
+        if not it:
+            problems.append((0, 'saetze2: unbekanntes Wort', key)); continue
+        it['x2'] = [x.strip() for x in rest.split(' | ') if x.strip()]
+        n += len(it['x2'])
+        for x in it['x2']:
+            if x.count('{') != 1 or x.count('}') != 1:
+                problems.append((0, 'Klammern saetze2', en + ': ' + x))
+    print(n, 'Zusatzsätze aus saetze2.txt')
+
 items, problems = load_vocab()
 add_sentences(items, problems)
+add_sentences2(items, problems)
 for it in items:
     for s in it['ex']:
         if s.count('{') != 1 or s.count('}') != 1:
