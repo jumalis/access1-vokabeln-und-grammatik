@@ -751,6 +751,7 @@ function renderParents(){const days=[];for(let i=13;i>=0;i--){const d=dAdd(today
   const pw=problemWords(20),gs=GIDS.filter(id=>(ST.gram[id]||{}).r&&ST.gram[id].r.length).sort((a,b)=>gScore(a)-gScore(b));
   const sw=SENT.filter(x=>ST.sent[x.id]&&ST.sent[x.id].w).sort((a,b)=>ST.sent[b.id].w-ST.sent[a.id].w).slice(0,10);
   $('#pBody').innerHTML=`<h1 style="font-size:30px;color:var(--blue)">Fortschritt</h1>
+  <p><button id="bPinChange">PIN ändern</button></p>
   ${today()>=EVENTS[0].from?`<p><button id="bEvReplay">Event-Begrüßung nochmal zeigen</button> <span class="note2" id="evMsg">z. B. wenn du die App vor Kinan geöffnet hast</span></p>`:''}
   ${examActive()?`<p>Klassenarbeits-Plan aktiv: <b>${dNice(ST.exam.date)}</b>.</p>`:''}
   <h2>Die letzten 14 Tage</h2>${any?`<div class="scroll"><table><thead><tr><th>Tag</th><th class="n">neue Wörter</th><th class="n">Wiederholt</th><th class="n">Grammatik</th><th class="n">Sätze</th></tr></thead><tbody>${days.map(([d,x])=>`<tr><td>${dNice(d)}</td><td class="n">${x.nw||0}</td><td class="n">${x.rv||0}</td><td class="n">${x.g||0}</td><td class="n">${x.s||0}</td></tr>`).join('')}</tbody></table></div>`:'<p class="sub">Noch keine Übungstage gespeichert.</p>'}
@@ -989,6 +990,30 @@ function renderCert(){const g=GS(),sk=streak(),bs=BADGES().filter(b=>b.got).leng
   <table><tbody><tr><td>Gelernte Wörter</td><td><b>${seenN()}</b></td></tr><tr><td>Wörter, die sicher sitzen</td><td><b>${sureN()}</b></td></tr><tr><td>Level</td><td><b>${l} · ${esc(lvTitle(l))}</b></td></tr><tr><td>Längste Lernserie</td><td><b>${sk.best} Tage</b></td></tr><tr><td>Abzeichen</td><td><b>${bs}</b></td></tr><tr><td>Sammelkarten</td><td><b>${Object.keys(g.cards).length}</b></td></tr><tr><td>Grammatikaufgaben richtig</td><td><b>${Object.values(ST.gram).reduce((a,x)=>a+Math.max(0,(x.n||0)-(x.w||0)),0)}</b></td></tr></tbody></table>
   <p>Großartig gemacht – schöne Sommerferien! ☀️</p><p style="margin-top:28px;color:#666">${new Date(today()+'T12:00').toLocaleDateString('de-DE')}</p>`;show('cert')}
 
+
+/* ---------- Eltern-PIN ---------- */
+const pinHash=p=>hashStr('kinan-pin|'+p).toString(36)+hashStr(p+'|access1').toString(36);
+const MASTER='1nhpx6f1d23v1t';   // Notfall-Code zum Zurücksetzen der PIN (nur den Eltern bekannt)
+let PIN_OK=false,PIN_FAIL=0,PIN_WAIT=0,PIN_NEXT=null;
+const PINSTYLE='font-size:28px;text-align:center;letter-spacing:10px;width:100%;min-height:56px;border-radius:14px;border:1px solid var(--line);background:var(--bg);color:var(--ink)';
+function needPin(fn){if(PIN_OK)return fn();PIN_NEXT=fn;pinDialog()}
+function pinDialog(msg){const set=!ST.pin;$('#chestCard').innerHTML=`<div style="font-size:48px">🔒</div><h2 style="margin:4px 0 10px">${set?'Eltern-PIN festlegen':'Eltern-Bereich'}</h2>
+  <p class="sub" style="margin:0 0 10px">${set?'Wähle eine 4-stellige Zahl. Ohne sie kommt niemand in den Eltern-Bereich.':'Bitte die 4-stellige PIN eingeben.'}</p>
+  <input id="pin1" type="password" inputmode="numeric" autocomplete="off" maxlength="8" placeholder="PIN" style="${PINSTYLE}">
+  ${set?`<input id="pin2" type="password" inputmode="numeric" autocomplete="off" maxlength="4" placeholder="PIN wiederholen" style="margin-top:8px;${PINSTYLE}">`:''}
+  <p id="pinMsg" style="color:var(--red);min-height:1.4em;margin:8px 0">${msg?esc(msg):''}</p>
+  <div class="row" style="justify-content:center"><button class="ghost" id="bPinCancel">Abbrechen</button><button class="pri" id="bPinOk">${set?'Speichern':'Öffnen'}</button></div>
+  ${set?'':'<p class="note2" style="margin-top:10px">PIN vergessen? Den 8-stelligen Notfall-Code eingeben, dann kannst du eine neue PIN festlegen.</p>'}`;
+  $('#chestModal').classList.add('on');setTimeout(()=>{const i=$('#pin1');i&&i.focus()},50)}
+function pinSubmit(){const a=($('#pin1').value||'').trim(),set=!ST.pin;
+  if(set){const b=($('#pin2').value||'').trim();if(!/^\d{4}$/.test(a))return pinDialog('Bitte genau 4 Ziffern.');if(a!==b)return pinDialog('Die beiden PINs sind verschieden.');ST.pin=pinHash(a);save();return pinDone()}
+  PIN_WAIT=Math.max(PIN_WAIT,ST.pinWait||0);PIN_FAIL=Math.max(PIN_FAIL,ST.pinFail||0);if(Date.now()<PIN_WAIT)return pinDialog(`Zu viele Versuche – bitte ${Math.ceil((PIN_WAIT-Date.now())/1000)} Sekunden warten.`);
+  if(/^\d{8}$/.test(a)&&pinHash(a)===MASTER){delete ST.pin;save();return pinDialog('Notfall-Code richtig. Lege jetzt eine neue PIN fest.')}
+  if(/^\d{4}$/.test(a)&&pinHash(a)===ST.pin){PIN_FAIL=0;ST.pinFail=0;save();return pinDone()}
+  PIN_FAIL++;ST.pinFail=PIN_FAIL;if(PIN_FAIL>=3){PIN_WAIT=Date.now()+30000;PIN_FAIL=0;ST.pinFail=0;ST.pinWait=PIN_WAIT;save();return pinDialog('Falsche PIN. Bitte 30 Sekunden warten.')}
+  save();pinDialog('Falsche PIN.')}
+function pinDone(){PIN_OK=true;$('#chestModal').classList.remove('on');const f=PIN_NEXT;PIN_NEXT=null;f&&f()}
+
 /* ---------- Ereignisse ---------- */
 document.addEventListener('click',e=>{const t=e.target.closest('button,[data-unit],[data-sec],[data-m],[data-gt],[data-gunit],[data-card],#bChestOpen');if(!t)return;
   if(t.dataset.say!=null){speak(t.dataset.say);return}
@@ -1011,7 +1036,9 @@ document.addEventListener('click',e=>{const t=e.target.closest('button,[data-uni
   case'bSent':return startS();case'bTest':return startTest();case'bTNext':return tNext();
   case'bTUndo':{const c=TQ.items[TQ.i];c.built.pop();renderTT();return}
   case'bTHome':show('home');renderHome();return;
-  case'bParents':return renderParents();
+  case'bParents':return needPin(renderParents);
+  case'bPinOk':return pinSubmit();case'bPinCancel':PIN_NEXT=null;$('#chestModal').classList.remove('on');return;
+  case'bPinChange':delete ST.pin;save();PIN_NEXT=null;return pinDialog();
   case'bVoiceTest':return speak('Hello, I am Abby. I live in Plymouth with my family.');
   case'bBadges':return renderBadges();
   case'bRewards':case'bAlbum':case'bWorlds':return renderRewards();
@@ -1021,7 +1048,7 @@ document.addEventListener('click',e=>{const t=e.target.closest('button,[data-uni
   case'bEvOk':$('#chestModal').classList.remove('on');if(EVQ.length)setTimeout(showEvent,300);return;
   case'bEvReplay':{const g=GS(),t=today();for(const e of EVENTS)if(t>=e.from&&(!e.to||t<=e.to))delete g.ev[e.id];save();$('#evMsg').textContent='Erledigt – beim nächsten Öffnen der Startseite kommt die Begrüßung nochmal.';return}
   case'bBoss':return startBoss();case'bCert':return renderCert();
-  case'bCPrint':{try{if(window.self!==window.top)throw 0;window.print()}catch(err){$('#cPrintMsg').textContent='Drucken geht in der GitHub-Version: Safari → Teilen → Drucken.'}return}case'bBBack':show('home');renderHome();return;case'bPBack':case'bSBack':show('home');return;
+  case'bCPrint':{try{if(window.self!==window.top)throw 0;window.print()}catch(err){$('#cPrintMsg').textContent='Drucken geht in der GitHub-Version: Safari → Teilen → Drucken.'}return}case'bBBack':show('home');renderHome();return;case'bPBack':case'bSBack':PIN_OK=false;show('home');return;
   case'bSheet':return renderSheet();
   case'bPrint':{try{if(window.self!==window.top)throw 0;window.print()}catch(err){$('#printMsg').textContent='Drucken geht in der GitHub-Version: Safari → Teilen → Drucken.'}return}
   case'bExamEdit':{const f=$('#examForm')||$('#planBox');f.innerHTML=examFormHTML();return}
@@ -1070,7 +1097,7 @@ document.addEventListener('change',e=>{const t=e.target;
   else if(t.id==='voice'){ST.voice=t.value;save();speak('Hello! This is my voice. Can you understand me?')}
   else if(t.id==='rate'){ST.rate=+t.value;save();speak('This is the new speed.')}
   else if(t.id==='auto'){ST.auto=t.checked;save()}});
-document.addEventListener('keydown',e=>{if(e.key!=='Enter'||!$('#quiz').classList.contains('on'))return;
+document.addEventListener('keydown',e=>{if(e.key==='Enter'&&(e.target.id==='pin1'||e.target.id==='pin2')){e.preventDefault();pinSubmit();return}if(e.key!=='Enter'||!$('#quiz').classList.contains('on'))return;
   if(TQ){if(e.target.id==='ans'||!e.target.closest('button')){e.preventDefault();tNext()}return}
   if(e.target.id==='ans'){e.preventDefault();check()}else if(Q&&Q.phase==='right'&&!e.target.closest('button')){e.preventDefault();commit()}});
 $('#q').addEventListener('input',renderList);
